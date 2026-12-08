@@ -10,7 +10,7 @@ Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohn
   - **Heinz-Dieter** (`makeHeinz`) – Ortsvorsteher, Glatze mit grauem Haarkranz, Brille, Schnauzer, Weste. Ordnungsfanatiker mit Halteverbotsschild (`hvSign`).
   - **Jimmys Mama** (`makeMama`) – rosa Schürze, Lockenwickler, fährt den rosa Panzer mit Laubbläser (`makeTank`). Der Corsa ist tot.
   - **Herr Kaltenbach** – Prüfer (Polizist/Prüfer: `makeCop`).
-- Bisherige Folgen (nicht wiederholen): 1 Prüfungsfrage/Prüfung, 2 Kreisverkehr, 3 Rakete, 4 U-Boot („Unterwasserbeförderungseinheit“), 5 Panzer/Altglas (blaues Glas → Grünglas, Container im Orbit), 6 Weihnachtsbaum (Ladung § 22 StVO, Heinz als Stern, Mama macht neue Tür). **Neue Folgen unten in „Episodenliste“ eintragen.**
+- Bisherige Folgen (nicht wiederholen): 1 Prüfungsfrage/Prüfung, 2 Kreisverkehr, 3 Rakete, 4 U-Boot („Unterwasserbeförderungseinheit“), 5 Panzer/Altglas (blaues Glas → Grünglas, Container im Orbit), 6 Weihnachtsbaum (Ladung § 22 StVO, Heinz als Stern, Mama macht neue Tür), 7 Winterreifen (§ 2 Abs. 3a StVO, Heinz als Schneemann). **Neue Folgen unten in „Episodenliste“ eintragen.**
 - Humor: alltäglicher Anlass („Jimmy will nur …“) → absurde Eskalation in 3–4 Stufen → echte Rechtsnorm mit bürokratischer Bezeichnung. Running Gags dürfen wiederkehren (Panzer, Heinz-Dieter fliegt, Ordnung muss sein).
 - **Fakten:** Jede genannte Rechtsnorm muss stimmen. Vor dem Skript per WebSearch prüfen (Paragraf, Zahl). Formulierung „(sinngemäß)“ auf §-Karten.
 - **Keine echten Personen**, keine Marken-Figuren. Saisonal passend (Datum beachten).
@@ -44,3 +44,4 @@ Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohn
 |---|---|---|---|
 | 074 | 5 | ep05-panzer.mp4 | Altglas, § 32 StVZO Breite 2,55 m, Blauglas → Grünglas |
 | 075 | 6 | ep06-weihnachtsbaum.mp4 | Weihnachtsbaum, § 22 Abs. 4 StVO Ladung/Überstand, rote Fahne |
+| 076 | 7 | ep07-winterreifen.mp4 | Brötchen holen im Schnee, § 2 Abs. 3a StVO Winterreifenpflicht, Alpine-Symbol, 60 € + 1 Punkt; Edding-Schneeflocken auf Ketten, Heinz-Dieter wird Schneemann |

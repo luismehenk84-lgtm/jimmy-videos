@@ -42,3 +42,17 @@ function letItSnow(t, c, r = 30) { const p = snG.attributes.position.array; for 
 // dust puffs
 function makePuffs(n = 10, col = '#8a8078') { const a = []; for (let i = 0; i < n; i++) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.4, 8, 6), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0 })); scene.add(s); a.push(s); } return a; }
 function puff(arr, t, t0, at, spread = 2.5) { arr.forEach((s, i) => { const k = clamp((t - t0) / 1.6); s.visible = k > 0 && k < 1; s.position.set(at.x + (rnd(i) - 0.5) * spread * k * 2, at.y + rnd(i + 1) * spread * k, at.z + (rnd(i + 2) - 0.5) * spread * k * 2); s.scale.setScalar(1 + k * 3); s.material.opacity = 0.7 * (1 - k); }); }
+// snowman (3 balls), returns {g, head}; optional face extras via callback
+function makeSnowman(s = 1, parent = scene) {
+  const g = new THREE.Group(); parent.add(g); const m = mat('#f7fbff', { r: 0.95 });
+  const b = (r, y) => { const x = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), m); x.position.y = y; x.castShadow = x.receiveShadow = true; g.add(x); return x; };
+  b(0.75 * s, 0.6 * s); b(0.55 * s, 1.55 * s); const head = b(0.4 * s, 2.3 * s);
+  const nose = new THREE.Mesh(new THREE.ConeGeometry(0.06 * s, 0.3 * s, 8), mat('#f07a1a')); nose.rotation.x = Math.PI / 2; nose.position.set(0, 2.28 * s, 0.48 * s); g.add(nose);
+  for (const x of [-0.13, 0.13]) box(0.07 * s, 0.07 * s, 0.03, mat('#111'), x * s, 2.42 * s, 0.37 * s, g);
+  return { g, head };
+}
+// snow shovel held in a person's arm
+function makeShovel(arm) { const s = new THREE.Group(); arm.add(s); s.position.set(0, -0.68, 0.05); cyl(0.025, 0.025, 1.3, mat('#8a5a2a'), 0, -0.2, 0, s, 6); box(0.5, 0.04, 0.4, mat('#1d5bd8'), 0, -0.86, 0.12, s); return s; }
+// stream of snow chunks from a world point along a direction (call each frame); n reusable spheres
+function makeStream(n = 70) { const a = []; const m = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 1, transparent: true, opacity: 0.9 }); for (let i = 0; i < n; i++) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.18, 7, 5), m); s.visible = false; scene.add(s); a.push(s); } return a; }
+function blowStream(arr, t, from, dir, len = 14, spread = 1.6, on = true) { arr.forEach((s, i) => { if (!on) { s.visible = false; return; } const k = ((t * 1.3 + rnd(i)) % 1); s.visible = true; const d = len * k; s.position.set(from.x + dir.x * d + (rnd(i + 3) - 0.5) * spread * k, from.y + dir.y * d + (rnd(i + 5) - 0.3) * spread * k - 1.5 * k * k, from.z + dir.z * d + (rnd(i + 7) - 0.5) * spread * k); s.scale.setScalar(0.6 + k * 2.2); }); }
