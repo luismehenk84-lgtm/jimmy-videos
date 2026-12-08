@@ -11,7 +11,13 @@ Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohn
   - **Jimmys Mama** (`makeMama`) – rosa Schürze, Lockenwickler, fährt den rosa Panzer mit Laubbläser (`makeTank`). Der Corsa ist tot.
   - **Herr Kaltenbach** – Prüfer (Polizist/Prüfer: `makeCop`).
 - Bisherige Folgen (nicht wiederholen): 1 Prüfungsfrage/Prüfung, 2 Kreisverkehr, 3 Rakete, 4 U-Boot („Unterwasserbeförderungseinheit“), 5 Panzer/Altglas (blaues Glas → Grünglas, Container im Orbit), 6 Weihnachtsbaum (Ladung § 22 StVO, Heinz als Stern, Mama macht neue Tür), 7 Winterreifen (§ 2 Abs. 3a StVO, Heinz als Schneemann). **Neue Folgen unten in „Episodenliste“ eintragen.**
-- Humor: alltäglicher Anlass („Jimmy will nur …“) → absurde Eskalation in 3–4 Stufen → echte Rechtsnorm mit bürokratischer Bezeichnung. Running Gags dürfen wiederkehren (Panzer, Heinz-Dieter fliegt, Ordnung muss sein).
+- Humor: alltäglicher Anlass („Jimmy will nur …“) → absurde Eskalation in 3–4 Stufen → echte Rechtsnorm mit bürokratischer Bezeichnung.
+
+## JEDE FOLGE STEHT FÜR SICH (Wunsch von Luis, 08.12.) – Pflicht
+- **Keine fortlaufende Geschichte.** Folgen bauen NICHT aufeinander auf, keine Rückbezüge auf frühere Folgen („Heinz-Dieter kommt zurück“, „Mamas Panzer“ usw. sind verboten).
+- **Der Panzer ist gesperrt.** Kein Panzer, kein Laubbläser, kein „Heinz-Dieter fliegt durch die Luft“, kein Container im Orbit – diese Gags sind verbraucht.
+- **Jedes Mal neue Gags, neue Fahrzeuge, neue Requisiten, neue Orte.** Kein Gag, kein Fahrzeug und kein Requisit aus einer früheren Folge darf die Pointe tragen. Vorher die Episodenliste lesen und bewusst etwas völlig anderes wählen.
+- Jimmy bleibt die Hauptfigur. Heinz-Dieter, Mama und Herr Kaltenbach dürfen gelegentlich als Nebenfiguren auftauchen, aber in einer neuen Rolle und nicht in jeder Folge.
 
 ## HUMOR-STANDARD (Wunsch von Luis, 08.12.: „abgespacter und lustiger“) – Pflicht für jede Folge
 Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
@@ -42,7 +48,7 @@ Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
 2. `EP/script.py` schreiben wie `episodes/ep06-weihnachtsbaum/script.py` (LINES = (szene, Untertitel, None); TTS = Sprechtext, Zahlen ausgeschrieben, `[deadpan]` am Anfang, `[pause]` vor Pointen).
 3. Stimme: ElevenLabs `creative_generate_speech`, model `eleven_v3`, voice_id `JiW03c2Gt43XNUQAumRP` (Helmut), **generations_count 1**, nie wiederholen. Dann `creative_get_generations` → preview_url mit curl als `EP/el.mp3` laden.
 4. `tools/voice_prep.sh $EP && python3 tools/transcribe.py $EP && python3 tools/timing.py $EP` (bei falsch erkannten Zeilenanfängen Override `'{"8":"Zu"}'`). Wichtige Wortzeiten aus `elwords.json` notieren.
-5. `EP/ep.js` schreiben (Vorlage: `episodes/ep06-weihnachtsbaum/ep.js`; Kit-API: `S.<szene>` = Startzeit der Szene, `L[i]` Zeilenstart, `shot(t, [[t,pos,target,fov],...])`, `makeOverlay()` chip/stamp/title/para/quiz, `finishOverlay(t,o,cuts)`). Requisiten wiederverwenden (`kit/props.js`): makeTank, inHatch, hvSign, flyPose, makeFir, letItSnow, makePuffs/puff. Neue wiederverwendbare Requisiten in `kit/props.js` ergänzen.
+5. `EP/ep.js` schreiben (Vorlage: `episodes/ep06-weihnachtsbaum/ep.js`; Kit-API: `S.<szene>` = Startzeit der Szene, `L[i]` Zeilenstart, `shot(t, [[t,pos,target,fov],...])`, `makeOverlay()` chip/stamp/title/para/quiz, `finishOverlay(t,o,cuts)`). Technische Helfer aus `kit/props.js` (makeFir, letItSnow, makePuffs/puff, flyPose) dürfen genutzt werden; makeTank/hvSign NICHT (Story-Elemente früherer Folgen). Für jede Folge neue Requisiten bauen; allgemein nützliche in `kit/props.js` ergänzen.
 6. `tools/build.sh $EP 0NN`, dann `PORT=8901 python3 tools/shoot.py $EP $EP/test t1 t2 …`, Kontaktabzug: `ffmpeg -pattern_type glob -i "$EP/test/t*.jpg" -vf "scale=200:-1,tile=9x2" -frames:v 1 $EP/sheet.jpg` → ansehen (Read). Häufige Fehler: Kamera in Hauswand (Häuser bei z=±10/±11), Figur verdeckt, Schild falsch herum.
 7. Voll rendern, 2 Prozesse parallel: `PORT=8911 python3 tools/render.py $EP 0 1 2 3 &` und `PORT=8912 python3 tools/render.py $EP 4 5 6 7 8 &` (300 Frames je Segment, ~4 min pro 4 Segmente). Ton: `episodes/ep06-weihnachtsbaum/mix.py` nach `$EP` kopieren, Cue-Zeiten anpassen, im EP-Ordner ausführen.
 8. `tools/finish.sh $EP "/home/claude/out/Jimmy <Titel>.mp4"`, 2–3 Stichproben-Frames ansehen.
