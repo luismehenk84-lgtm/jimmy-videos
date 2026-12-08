@@ -12,6 +12,19 @@ Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohn
   - **Herr Kaltenbach** – Prüfer (Polizist/Prüfer: `makeCop`).
 - Bisherige Folgen (nicht wiederholen): 1 Prüfungsfrage/Prüfung, 2 Kreisverkehr, 3 Rakete, 4 U-Boot („Unterwasserbeförderungseinheit“), 5 Panzer/Altglas (blaues Glas → Grünglas, Container im Orbit), 6 Weihnachtsbaum (Ladung § 22 StVO, Heinz als Stern, Mama macht neue Tür), 7 Winterreifen (§ 2 Abs. 3a StVO, Heinz als Schneemann). **Neue Folgen unten in „Episodenliste“ eintragen.**
 - Humor: alltäglicher Anlass („Jimmy will nur …“) → absurde Eskalation in 3–4 Stufen → echte Rechtsnorm mit bürokratischer Bezeichnung. Running Gags dürfen wiederkehren (Panzer, Heinz-Dieter fliegt, Ordnung muss sein).
+
+## HUMOR-STANDARD (Wunsch von Luis, 08.12.: „abgespacter und lustiger“) – Pflicht für jede Folge
+Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
+- **Eskalation bis ins Unmögliche.** Spätestens in der zweiten Hälfte verlässt die Geschichte die Realität komplett: Weltall, Zeitreise, Paralleluniversum, Erdkern, Mittelalter, Dinosaurier, das ganze Dorf hebt ab, Unterwamberg wird zur eigenen Nation, der Mond bekommt eine Parkuhr. Jede Stufe muss größer sein als die vorige (Dorf → Landkreis → Planet → Universum → Zeit selbst).
+- **Gag-Dichte:** alle 4–6 Sekunden eine Pointe (Bild ODER Satz). Kein Satz nur zur Erklärung – jede Info trägt einen Witz.
+- **Deadpan-Präzision:** Der Sprecher bleibt todernst und bürokratisch genau, während das Absurdeste passiert. Exakte Zahlen für Unsinn („Bremsweg: 3 Lichtjahre“, „Parkscheibe auf 14 Milliarden Jahre“, „Gebühr: 12,50 € plus Mehrwertsteuer im Orbit“). Absurde Amtsbegriffe („vertikal startende Weizenkleingebäck-Beschaffungseinheit“).
+- **Konsequenzen-Kette:** Jimmys Tat löst eine Kettenreaktion aus, die das ganze Dorf/Universum betrifft – und die Figuren reagieren völlig unbeeindruckt (Heinz-Dieter verkauft Bratwurst am Rand des Schwarzen Lochs; Mama fragt nur, ob jemand an Pfand gedacht hat).
+- **Kontrast-Pointe am Schluss:** Nach der größten Eskalation ein winziger, banaler letzter Satz („Die Brötchen waren trotzdem aus.“).
+- **Quiz-Antworten:** genau eine richtige, drei herrlich absurde, die direkt auf Gags der Folge verweisen (Callbacks).
+- **Visuell:** mindestens 2 wirklich irre Bilder (z. B. Panzer im Orbit, Heinz-Dieter auf einem Dinosaurier, das Dorf als Raumschiff). Im Hook gleich das irrste davon zeigen.
+- Vorbilder, die gut liefen: Kreisverkehr (Jimmy findet die Ausfahrt nicht, Campingstühle, Heinz-Dieter verkauft Bratwurst), Rakete (Parkscheibe auf 14 Milliarden Jahre).
+
+**Arbeitsschritt vor dem Skript (Pflicht):** 8 Prämissen notieren, die absurdeste auswählen. Für jede Szene 3 Pointen-Varianten schreiben, die überraschendste nehmen. Dann prüfen: Würde man das jemandem weiterschicken? Würde jemand laut lachen? Wenn nein: härter eskalieren.
 - **Fakten:** Jede genannte Rechtsnorm muss stimmen. Vor dem Skript per WebSearch prüfen (Paragraf, Zahl). Formulierung „(sinngemäß)“ auf §-Karten.
 - **Keine echten Personen**, keine Marken-Figuren. Saisonal passend (Datum beachten).
 
