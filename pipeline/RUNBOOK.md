@@ -10,7 +10,7 @@ Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohn
   - **Heinz-Dieter** (`makeHeinz`) – Ortsvorsteher, Glatze mit grauem Haarkranz, Brille, Schnauzer, Weste. Ordnungsfanatiker mit Halteverbotsschild (`hvSign`).
   - **Jimmys Mama** (`makeMama`) – rosa Schürze, Lockenwickler, fährt den rosa Panzer mit Laubbläser (`makeTank`). Der Corsa ist tot.
   - **Herr Kaltenbach** – Prüfer (Polizist/Prüfer: `makeCop`).
-- Bisherige Folgen (nicht wiederholen): 1 Prüfungsfrage/Prüfung, 2 Kreisverkehr, 3 Rakete, 4 U-Boot („Unterwasserbeförderungseinheit“), 5 Panzer/Altglas (blaues Glas → Grünglas, Container im Orbit), 6 Weihnachtsbaum (Ladung § 22 StVO, Heinz als Stern, Mama macht neue Tür), 7 Winterreifen (§ 2 Abs. 3a StVO, Heinz als Schneemann), 8 Nebel (§ 17 Abs. 3 StVO, Rasenmäher mit 400 Rücklichtern, Mittelalter, T-Rex). **Neue Folgen unten in „Episodenliste“ eintragen.**
+- Bisherige Folgen (nicht wiederholen): 1 Prüfungsfrage/Prüfung, 2 Kreisverkehr, 3 Rakete, 4 U-Boot („Unterwasserbeförderungseinheit“), 5 Panzer/Altglas (blaues Glas → Grünglas, Container im Orbit), 6 Weihnachtsbaum (Ladung § 22 StVO, Heinz als Stern, Mama macht neue Tür), 7 Winterreifen (§ 2 Abs. 3a StVO, Heinz als Schneemann), 8 Nebel (§ 17 Abs. 3 StVO, Rasenmäher mit 400 Rücklichtern, Mittelalter, T-Rex), 9 Hupe (§ 16 StVO, Eiswagen mit Kirchenorgel, Mars hupt zurück, Ufo). **Neue Folgen unten in „Episodenliste“ eintragen.**
 - Humor: alltäglicher Anlass („Jimmy will nur …“) → absurde Eskalation in 3–4 Stufen → echte Rechtsnorm mit bürokratischer Bezeichnung.
 
 ## JEDE FOLGE STEHT FÜR SICH (Wunsch von Luis, 08.12.) – Pflicht
@@ -65,3 +65,4 @@ Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
 | 075 | 6 | ep06-weihnachtsbaum.mp4 | Weihnachtsbaum, § 22 Abs. 4 StVO Ladung/Überstand, rote Fahne |
 | 076 | 7 | ep07-winterreifen.mp4 | Brötchen holen im Schnee, § 2 Abs. 3a StVO Winterreifenpflicht, Alpine-Symbol, 60 € + 1 Punkt; Edding-Schneeflocken auf Ketten, Heinz-Dieter wird Schneemann |
 | 077 | 8 | ep08-nebel.mp4 | Kaugummi holen im Nebel, § 17 Abs. 3 StVO Nebelschlussleuchte nur bei Sicht < 50 m, § 3 Abs. 1 max. 50 km/h, 20 €; Aufsitzrasenmäher mit 400 Fahrradrücklichtern, Ritter-Verkehrskontrolle 1347 (20 € = 1 Ziege), T-Rex mit Nebelschlussleuchte in der Kreidezeit, Tanke hat nur Lakritz |
+| 078 | 9 | ep09-hupe.mp4 | Oma frohe Weihnachten hupen, § 16 Abs. 1 StVO Schallzeichen nur bei Gefahr/außerorts beim Überholen, Grüßen 5 €, Melodie 10 €; Eiswagen (saisonbedingt leer) mit Kirchenorgel (48 Pfeifen), alle Christbaumkugeln fallen ab, Mars hupt zurück, Ufo-Verkehrskontrolle (Porto zum Mars 4 Mio.), Oma: Hörgerät war aus |
