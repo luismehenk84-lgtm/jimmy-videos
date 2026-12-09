@@ -11,7 +11,16 @@ Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohn
   - **Jimmys Mama** (`makeMama`) – rosa Schürze, Lockenwickler, fährt den rosa Panzer mit Laubbläser (`makeTank`). Der Corsa ist tot.
   - **Herr Kaltenbach** – Prüfer (Polizist/Prüfer: `makeCop`).
 - Bisherige Folgen (nicht wiederholen): 1 Prüfungsfrage/Prüfung, 2 Kreisverkehr, 3 Rakete, 4 U-Boot („Unterwasserbeförderungseinheit“), 5 Panzer/Altglas (blaues Glas → Grünglas, Container im Orbit), 6 Weihnachtsbaum (Ladung § 22 StVO, Heinz als Stern, Mama macht neue Tür), 7 Winterreifen (§ 2 Abs. 3a StVO, Heinz als Schneemann), 8 Nebel (§ 17 Abs. 3 StVO, Rasenmäher mit 400 Rücklichtern, Mittelalter, T-Rex), 9 Hupe (§ 16 StVO, Eiswagen mit Kirchenorgel, Mars hupt zurück, Ufo). **Neue Folgen unten in „Episodenliste“ eintragen.**
-- Humor: alltäglicher Anlass („Jimmy will nur …“) → absurde Eskalation in 3–4 Stufen → echte Rechtsnorm mit bürokratischer Bezeichnung.
+- Humor: Jimmy macht irgendwas → daraus ergibt sich etwas komplett Verrücktes → eine echte deutsche Regel wird dabei auf Joke-Basis auseinandergenommen.
+
+## ABWECHSLUNG BEI DEN SZENARIEN (Luis, 09.12.) – Pflicht
+Es muss NICHT immer „Jimmy hat ein Problem und will es lösen“ sein. Die Formel „Jimmy will nur …“ höchstens jede dritte Folge. Szenarien wechseln, z. B.:
+- **Jimmy macht etwas ganz Normales, und ihm passiert etwas:** grillt im Garten, geht ins Fitnessstudio, sitzt im Wartezimmer, fährt in den Urlaub nach Malle, macht Sperrmüll, feiert Geburtstag, geht zum Jobcenter, tankt, kauft beim Discounter, hat einen Termin beim Amt, wird geblitzt, bekommt Post vom Ordnungsamt.
+- **Jimmy entdeckt/kauft/gewinnt etwas** (Kleinanzeigen, Lotto, Fundstück, Erbschaft) und es läuft aus dem Ruder.
+- **Jemand will was von Jimmy** (Nachbar, Amt, Polizei, Außerirdische, Zeitreisende) und Jimmy reagiert auf Assi-Art.
+- **Ein Tag/Ereignis** (Silvester, Sonntag, Feiertag, Hitzewelle, Stromausfall) und Jimmy macht das Beste daraus.
+- **Jimmy erklärt/testet etwas** wie ein Experte („Kenn isch“) und liegt komplett daneben.
+Hook-Satz jeweils passend und neu formulieren (nicht immer gleich anfangen). Vor dem Schreiben die letzten 5 Folgen der Episodenliste ansehen und ein anderes Szenario-Muster wählen.
 
 ## GRUNDIDEE DER SERIE (Luis, 09.12. – so soll es sich anfühlen)
 Wir nehmen **deutsche Gesetze auf Joke-Basis auseinander**. Jimmy ist der **stereotypische deutsche Assi** – und genau das muss man in jeder Folge spüren: Jogginghose, Badelatschen mit Tennissocken, Dosenbier, Energy-Drink, Bauchtasche, Kippe hinterm Ohr, Kleinanzeigen-Deals („80 € VB“), Tuning-Stolz, Sparfuchs-Logik, große Klappe, „Kenn isch, hab isch gesehen“-Selbstbewusstsein, Discounter-Prospekt, Shisha, Mitternachtsgrillen. **Visuell** in jeder Folge mindestens 2 Assi-Requisiten an/um Jimmy zeigen (neu bauen, wechseln): Trainingsanzug mit Streifen ist Pflicht, dazu z. B. Goldkette, Dosenbier/Energy-Drink in der Hand, Sonnenbrille auf dem Kopf, Kippe, Plastiktüte vom Discounter, Campingstuhl, Musikbox auf der Schulter, tiefergelegter Golf mit Spoiler. Er löst jedes Problem auf die dümmste, billigste, lauteste Art – aber mit voller Überzeugung und kreativer Assi-Ingenieurskunst.
@@ -45,7 +54,7 @@ Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
 - **Keine echten Personen**, keine Marken-Figuren. Saisonal passend (Datum beachten).
 
 ## Lehren aus den Zahlen (nicht verhandelbar)
-- Hook in Sekunde 0: Satz „Jimmy will nur …“ + Flash-Forward-Bild vom absurdesten Moment + Titelkarte + Chip „👀 QUIZ AM ENDE“.
+- Hook in Sekunde 0: ein starker erster Satz (wechselnd formuliert, siehe „Abwechslung“) + Flash-Forward-Bild vom absurdesten Moment + Titelkarte + Chip „👀 QUIZ AM ENDE“.
 - Länge **60–80 s** (Sprechtext ~800–900 Zeichen).
 - Quiz-Frage gern als echte Wissensfrage, deren Antwort im Video vorkam.
 - Stimme **nie schneiden oder beschleunigen** – unbearbeitete Aufnahme, das Video wird an die Stimme angepasst (`tools/timing.py`).
