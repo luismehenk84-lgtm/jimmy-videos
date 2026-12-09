@@ -6,9 +6,11 @@ TIM.lines.forEach((l) => {
   const words = l.cap.split(/\s+/).filter(Boolean);
   const wt = words.map(w => w.replace(/[^\p{L}\p{N}]/gu, '').length + 2.2 + (/[.,:?]$/.test(w) ? 2 : 0));
   const tot = wt.reduce((a, b) => a + b, 0); let acc = 0; const ts = wt.map(x => { const s = l.start + l.dur * acc / tot; acc += x; return s; });
-  let cur = []; words.forEach((w, i) => { cur.push({ w, t: ts[i] }); if (cur.length >= 3 || /[.:?!]$/.test(w) || i === words.length - 1 || w.length > 16) { chunks.push(cur); cur = []; } });
+  // real per-word times from the voice (timing.py) when available, else estimated
+  const real = l.wt && l.wt.length === words.length;
+  let cur = []; words.forEach((w, i) => { cur.push({ w, t: real ? l.wt[i][0] - 0.04 : ts[i], end: real ? l.wt[i][1] : ts[i] + 0.4 }); if (cur.length >= 3 || /[.:?!]$/.test(w) || i === words.length - 1 || w.length > 16) { chunks.push(cur); cur = []; } });
 });
-chunks.forEach((c, i) => { c.s = c[0].t; c.e = i + 1 < chunks.length ? Math.min(chunks[i + 1][0].t, c[c.length - 1].t + 1.6) : c[c.length - 1].t + 1.6; });
+chunks.forEach((c, i) => { c.s = c[0].t; const hold = c[c.length - 1].end + 0.45; c.e = i + 1 < chunks.length ? Math.min(chunks[i + 1][0].t, hold) : hold + 1.0; });
 function caption(t) {
   const c = chunks.find(c => t >= c.s && t < c.e); if (!c) { capEl.innerHTML = ''; return; }
   capEl.innerHTML = c.filter(x => x.t <= t + 0.02).map(x => { const k = x.w.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, ''); return RED.has(k) || RED.has(k.replace(/-/g, '')) ? `<span class="r">${x.w}</span>` : x.w; }).join(' ');
