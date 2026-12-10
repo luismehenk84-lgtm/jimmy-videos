@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:AB;src:url(node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:IN;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+html,body{margin:0;width:720px;height:1280px;overflow:hidden;background:#000;font-family:IN}
+#c{position:absolute;inset:0;width:720px;height:1280px}
+#ui{position:absolute;inset:0;pointer-events:none}
+.top{position:absolute;left:22px;right:22px;top:46px;background:#fff;border-radius:10px;border-left:7px solid #1f8a4c;padding:10px 16px 12px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.top .k{font:800 13px IN;letter-spacing:1.5px;color:#1f8a4c}
+.top .q{font:900 27px IN;color:#111;margin-top:2px}
+.badge{position:absolute;right:30px;top:120px;width:74px;height:74px;border-radius:50%;background:#d7262e;border:4px solid #fff;color:#fff;text-align:center;font:900 30px/1 IN;padding-top:9px;box-sizing:border-box;box-shadow:0 3px 10px rgba(0,0,0,.4)}
+.badge small{display:block;font:800 10px/1.05 IN;letter-spacing:.3px}
+#cap{position:absolute;left:50px;right:50px;top:900px;text-align:center;font:800 40px/1.2 IN;color:#f2f2f2;
+ -webkit-text-stroke:8px #000;paint-order:stroke fill;letter-spacing:.2px}
+.vf{position:absolute;width:56px;height:56px;border-color:rgba(255,255,255,.85);border-style:solid;border-width:0}
+.rec{position:absolute;left:58px;top:70px;font:800 24px IN;color:#fff;text-shadow:0 2px 6px #000;letter-spacing:1px}
+.rec i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#ff2a2a;margin-right:10px;vertical-align:1px}
+.tc{position:absolute;right:58px;top:70px;font:800 24px IN;color:#fff;text-shadow:0 2px 6px #000;letter-spacing:1px}
+.species{position:absolute;left:44px;top:200px;border-left:6px solid #ffd21a;padding:6px 16px;background:rgba(0,0,0,.55)}
+.species .n{font:900 34px IN;color:#fff}.species .l{font:italic 700 22px IN;color:#ffd21a;margin-top:2px}
+.series{position:absolute;left:0;right:0;top:120px;text-align:center;font:900 22px IN;letter-spacing:3px;color:#ffd21a;text-shadow:0 2px 8px #000}
+.ttl{position:absolute;left:50px;right:50px;top:250px;text-align:center;font:900 44px/1.15 IN;color:#fff;text-shadow:0 0 18px #000,0 0 4px #000}
+.ttl b{color:#ff3b3b}
+.paper{position:absolute;left:90px;right:90px;top:300px;background:#f3efe4;color:#222;font:700 26px/1.35 IN;padding:28px 30px;box-shadow:0 10px 30px rgba(0,0,0,.7);transform:rotate(-2deg)}
+.paper h4{margin:0 0 10px;font:900 22px IN;letter-spacing:2px;color:#555}
+.grain{position:absolute;inset:0;opacity:.10;background-size:3px 3px;background-image:radial-gradient(#fff 0.6px,transparent 0.7px)}
+#cap .r{color:#ff3b3b}
+.chip{position:absolute;background:#fff;color:#111;border-radius:9px;padding:9px 16px;font:900 26px IN;box-shadow:0 4px 14px rgba(0,0,0,.45);white-space:nowrap;transform-origin:center}
+.chip.red{background:#e3262f;color:#fff}
+.chip.yel{background:#ffd21a;color:#111}
+.chip small{display:block;font:800 13px IN;letter-spacing:1px;opacity:.7}
+.title{position:absolute;left:50%;top:330px;transform:translateX(-50%);background:#fff;border:5px solid #e3262f;border-radius:12px;padding:14px 26px 10px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.title .a{font:900 34px IN;color:#e3262f;letter-spacing:.5px}
+.title .b{font:66px/1 AB;color:#111}
+.title .c{font:800 14px IN;color:#555;letter-spacing:1.4px;margin-top:6px}
+.para{position:absolute;left:46px;right:46px;top:300px;background:#fff;border:4px solid #1d3f8f;border-radius:10px;padding:12px 18px 16px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.para .s{font:800 15px IN;color:#555;letter-spacing:1px}
+.para .h{font:900 36px IN;color:#111;margin:4px 0}
+.para .t{font:700 21px IN;color:#222;font-style:italic}
+.stamp{position:absolute;font:52px AB;color:#e3262f;border:7px solid #e3262f;padding:4px 18px;border-radius:8px;background:rgba(255,255,255,.88);transform:rotate(-12deg)}
+.bubble{position:absolute;background:#fff;border-radius:22px;padding:16px 24px;font:900 38px IN;color:#111;box-shadow:0 5px 16px rgba(0,0,0,.5)}
+.bubble:after{content:"";position:absolute;left:60px;bottom:-26px;border:16px solid transparent;border-top:20px solid #fff}
+.quiz{position:absolute;left:40px;right:40px;top:860px;background:#fff;border-radius:12px;padding:16px 20px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.quiz .qq{font:900 22px IN;color:#1f8a4c;margin-bottom:6px}
+.quiz .o{font:800 26px/1.5 IN;color:#111;transition:none}
+.quiz .o b{display:inline-block;width:34px;color:#1f8a4c}
+.pill{display:inline-block;margin-top:10px;background:#e3262f;color:#fff;font:900 20px IN;border-radius:20px;padding:6px 16px}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head>
+<body><canvas id="c" width="720" height="1280"></canvas>
+<div id="ui"><div class="vig"></div><div id="dyn"></div><div id="cap"></div>
+<div class="grain"></div><div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="scene.js"></script>
+</body></html>
