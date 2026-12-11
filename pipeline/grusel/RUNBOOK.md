@@ -31,3 +31,4 @@ Account: TikTok **@gruselgeschichten.automat** (Metricool-Marke blogId **8751731
 | Nr | Datei | Thema / Twist |
 |---|---|---|
 | 01 | grusel/g01-aufzug.mp4 | Aufzug fährt nach Mitternacht auf −7, Flur mit eigenem Namen an jeder Tür; Hausverwaltung begrüßt „neuen Mieter“ |
+| 02 | grusel/g02-maschine-vier.mp4 | Waschkeller im Altbau: Maschine 4 („Nein“ im Waschplan) piept dreimal ohne Lautsprecher, statt Jeans liegt die rote Kinderjacke drin, die der Erzähler mit sieben verloren hat (Name „JONAS“); Zettel in Kinderschrift: „Das ist meine Jacke. Mir ist kalt.“ |
