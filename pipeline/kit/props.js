@@ -87,3 +87,12 @@ function boom(b, t, t0, at, size = 3) {
 }
 // camera shake helper: call after shot(); strength decays from t0
 function camShake(t, t0, amp = 0.25, dur = 0.8) { const k = (t - t0) / dur; if (k < 0 || k > 1) return; const a = amp * (1 - k); camera.position.x += Math.sin(t * 97) * a; camera.position.y += Math.cos(t * 83) * a; }
+// ---------- KIT additions (Folge 15) ----------
+// snow mound (hemisphere) e.g. over a buried car; set .scale yourself (x,y,z radius)
+function makeSnowMound(parent = scene) { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2), mat('#f4f8ff', { r: 0.95 })); m.castShadow = m.receiveShadow = true; parent.add(m); return m; }
+// glass shards bursting from a list of world points along direction dir (call each frame)
+function makeShards(points, per = 8) { const a = []; const m = new THREE.MeshStandardMaterial({ color: '#cfe9ff', roughness: 0.1, metalness: 0.3, transparent: true, opacity: 0.85 });
+  points.forEach((p, j) => { for (let i = 0; i < per; i++) { const s = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.02, 0.12), m); s.visible = false; scene.add(s); s.userData = { p, k: j * per + i }; a.push(s); } }); return a; }
+function shatter(arr, t, t0, dir, speed = 7) { arr.forEach((s) => { const k = t - t0; s.visible = k >= 0 && k < 2.2; if (!s.visible) return; const i = s.userData.k, p = s.userData.p;
+  const v = V(dir.x * speed * (0.5 + rnd(i)) + (rnd(i + 1) - 0.5) * 3, 2 + rnd(i + 2) * 4, dir.z * speed * (0.5 + rnd(i + 3)) + (rnd(i + 4) - 0.5) * 3);
+  s.position.set(p.x + v.x * k, Math.max(0.05, p.y + v.y * k - 4.9 * k * k), p.z + v.z * k); s.rotation.set(k * 9 * rnd(i + 5), k * 7, k * 11 * rnd(i + 6)); }); }
