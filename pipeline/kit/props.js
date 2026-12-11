@@ -56,3 +56,34 @@ function makeShovel(arm) { const s = new THREE.Group(); arm.add(s); s.position.s
 // stream of snow chunks from a world point along a direction (call each frame); n reusable spheres
 function makeStream(n = 70) { const a = []; const m = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 1, transparent: true, opacity: 0.9 }); for (let i = 0; i < n; i++) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.18, 7, 5), m); s.visible = false; scene.add(s); a.push(s); } return a; }
 function blowStream(arr, t, from, dir, len = 14, spread = 1.6, on = true) { arr.forEach((s, i) => { if (!on) { s.visible = false; return; } const k = ((t * 1.3 + rnd(i)) % 1); s.visible = true; const d = len * k; s.position.set(from.x + dir.x * d + (rnd(i + 3) - 0.5) * spread * k, from.y + dir.y * d + (rnd(i + 5) - 0.3) * spread * k - 1.5 * k * k, from.z + dir.z * d + (rnd(i + 7) - 0.5) * spread * k); s.scale.setScalar(0.6 + k * 2.2); }); }
+
+// ---------- ACTION PROPS (11.12.: mehr Spektakel) ----------
+// Fighter jet (nose along +x). Returns group; set .position / .rotation yourself. afterburner(t) flickers the flame.
+function makeJet(col = '#7d8a96') {
+  const g = new THREE.Group(); scene.add(g); const m = mat(col, { m: 0.5, r: 0.4 }), dk = mat('#2a2f36', { m: 0.6 });
+  const body = cyl(0.45, 0.6, 7, m, 0, 0, 0, g, 12); body.rotation.z = Math.PI / 2;
+  const nose = new THREE.Mesh(new THREE.ConeGeometry(0.45, 2.2, 12), m); nose.rotation.z = -Math.PI / 2; nose.position.x = 4.6; g.add(nose);
+  const canopy = new THREE.Mesh(new THREE.SphereGeometry(0.42, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat('#9fd3ff', { t: 0.6, r: 0.1 })); canopy.scale.set(2.2, 1, 1); canopy.position.set(2.2, 0.35, 0); g.add(canopy);
+  const wing = box(2.6, 0.12, 7.5, m, -0.6, -0.1, 0, g); const tail = box(1.4, 0.1, 3.2, m, -3.2, 0.05, 0, g); const fin = box(1.4, 1.8, 0.1, m, -3.2, 0.9, 0, g); fin.rotation.z = 0.35;
+  const flame = new THREE.Mesh(new THREE.ConeGeometry(0.45, 2.4, 12), new THREE.MeshBasicMaterial({ color: '#ffb347', transparent: true, opacity: 0.9 })); flame.rotation.z = Math.PI / 2; flame.position.x = -4.7; g.add(flame);
+  const seat = new THREE.Group(); seat.position.set(2.0, 0.1, 0); g.add(seat); // put a person here: seat.add(p.g)
+  g.userData = { flame, seat };
+  g.afterburner = (t, on = true) => { flame.visible = on; flame.scale.set(1 + Math.sin(t * 60) * 0.15, 1, 1); };
+  return g;
+}
+// Explosion: call every frame with current t, start time t0 and world position. size ~ radius in m.
+const BOOMS = [];
+function makeBoom(n = 26) {
+  const parts = []; for (let i = 0; i < n; i++) { const s = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 1), new THREE.MeshBasicMaterial({ color: '#ffae42', transparent: true })); s.visible = false; scene.add(s); parts.push(s); }
+  const ring = new THREE.Mesh(new THREE.RingGeometry(0.9, 1, 48), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, side: THREE.DoubleSide })); ring.rotation.x = -Math.PI / 2; ring.visible = false; scene.add(ring);
+  const b = { parts, ring }; BOOMS.push(b); return b;
+}
+function boom(b, t, t0, at, size = 3) {
+  const k = (t - t0) / 1.6; const on = k >= 0 && k <= 1; b.ring.visible = on && k < 0.5;
+  if (on && k < 0.5) { b.ring.position.set(at.x, at.y + 0.05, at.z); b.ring.scale.setScalar(size * 0.5 + k * size * 6); b.ring.material.opacity = 1 - k * 2; }
+  b.parts.forEach((s, i) => { s.visible = on; if (!on) return; const d = V(rnd(i) - 0.5, rnd(i + 1) * 0.9 + 0.2, rnd(i + 2) - 0.5).normalize(); const r = size * (0.3 + eob(Math.min(1, k * 2.2)) * (0.6 + rnd(i + 3) * 0.8));
+    s.position.set(at.x + d.x * r, at.y + d.y * r + k * size * 0.8, at.z + d.z * r); s.scale.setScalar(size * (0.35 + rnd(i + 4) * 0.35) * (1 - k * 0.5));
+    s.material.color.set(k < 0.15 ? '#fff6c8' : k < 0.45 ? (i % 3 ? '#ff8a1e' : '#ffd23a') : '#3a3634'); s.material.opacity = k < 0.45 ? 1 : 1 - (k - 0.45) / 0.55; });
+}
+// camera shake helper: call after shot(); strength decays from t0
+function camShake(t, t0, amp = 0.25, dur = 0.8) { const k = (t - t0) / dur; if (k < 0 || k > 1) return; const a = amp * (1 - k); camera.position.x += Math.sin(t * 97) * a; camera.position.y += Math.cos(t * 83) * a; }
