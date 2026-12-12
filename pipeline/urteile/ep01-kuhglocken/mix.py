@@ -27,6 +27,10 @@ bells(Ls[5],Ls[6],0.6,0.08); bells(Ls[6],Ls[7]-0.3,0.7,0.06); bells(Ls[7],Ls[8],
 add(B[1],0.0,0.16); add(B[2],GLO,0.18); add(B[3],GLO+0.35,0.14)
 add(B[1],TOT-1.2,0.16)  # leads into the opening bell when it loops
 for c in [VERK,VER,ZW]: add(bums(),c,0.4); add(knock(),c,0.5)
+add(bums(1.0,110,32),0.0,0.55); add(knock(),0.0,0.6)
+ts=T(1.6); sir=np.sin(2*np.pi*np.cumsum(np.where((ts*2.5).astype(int)%2==0,960,770))/sr)*np.minimum(1,(1.6-ts)*3)
+add(sir,0.05,0.045)
+for k in range(1,4): add(knock(),k*1.2,0.18)
 t=T(0.12); pop=np.sin(2*np.pi*(900-5000*t)*t)*np.exp(-t*40)
 for c in [Ls[1]+0.1,GLO-0.2,Ls[3]+0.2,XW,XD,XG,Ls[5]+0.2,GEST,FLIE,Ls[6]+0.6,Ls[6]+0.9,Ls[6]+1.2,SCHR,Ls[7]+0.2,HOER,Ls[8]+0.4,EIN,DIE+1.2]: add(pop,c,0.2)
 # flies buzz

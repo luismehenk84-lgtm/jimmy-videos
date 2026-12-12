@@ -138,7 +138,7 @@ function frame(t) {
   const heroCalm = () => { hero.neck.rotation.set(0, 0, 0.05); hero.bell.rotation.set(Math.sin(t * 4) * 0.25, 0, 0); };
 
   if (t < L[1]) { // HOOK – hero cow close-up, then the couple at the fence
-    if (t < VERK) { heroCalm(); blink(hero, t, 2.2, 0.8); heroShot(t, 0, VERK, 4.2, 3.7); }
+    if (t < VERK) { heroCalm(); blink(hero, t, 2.2, 0.8); heroShot(t, 0, VERK, 4.2, 3.7); const zk = ease(t / 0.35); camera.fov = lerp(46, 34, zk); camera.updateProjectionMatrix(); shakeT = 0; shakeA = 0.16; }
     else if (t < VERK + 1.1) { heroCalm(); heroShot(t, VERK, VERK + 1.1, 2.7, 2.5); shakeT = VERK; shakeA = 0.12; }
     else { // couple glaring over the fence
       stand(mann, -3, 0.4, Math.PI / 2); stand(frau, -3.1, -0.8, Math.PI / 2); frau.g.scale.setScalar(0.95);
@@ -211,6 +211,12 @@ function yearBadge(t) {
 function ov(t) {
   const o = makeOverlay();
   o.h.push(yearBadge(t));
+  if (t < L[1]) {
+    const al = 0.55 + 0.45 * Math.abs(Math.sin(t * 7));
+    o.h.push(`<div class="alarm" style="opacity:${al}"></div>`);
+    o.h.push(`<div class="ticker"><b>EILMELDUNG</b><div class="tk"><span style="transform:translateX(${-((t * 260) % 1400)}px)">+++ Ehepaar verklagt Kühe +++ 5 Jahre vor Gericht +++ wegen Kuhglocken +++ Richter kommen zur Hörprobe +++ Ehepaar verklagt Kühe +++ 5 Jahre vor Gericht +++ wegen Kuhglocken +++</span></div></div>`);
+    o.h.push(`<div class="wp" style="transform:translateX(-50%) rotate(3deg) scale(${1 + 0.06 * Math.abs(Math.sin(t * 7))})">‼️ WIRKLICH PASSIERT</div>`);
+  }
   if (t < L[1]) { const k = 1 + 0.04 * Math.sin(t * 6); o.h.push(`<div class="real" style="transform:translateX(-50%) scale(${k}) rotate(-2deg)"><span class="dot"></span>ECHTER FALL<small>Oberbayern · vor Gericht 2015–2020</small></div>`); }
   o.stamp(t, VERK, VERK + 1.1, 'VERKLAGT', { left: 160, top: 520, size: 72 });
   o.chip(t, L[1] + 0.1, GLO - 0.4, 'OBERBAYERN', '📍 AM ORTSRAND', { top: 330 });
