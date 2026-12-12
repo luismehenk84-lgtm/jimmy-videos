@@ -23,11 +23,7 @@ Es muss NICHT immer „Jimmy hat ein Problem und will es lösen“ sein. Die For
 Hook-Satz jeweils passend und neu formulieren (nicht immer gleich anfangen). Vor dem Schreiben die letzten 5 Folgen der Episodenliste ansehen und ein anderes Szenario-Muster wählen.
 
 ## 🎬 VORSPANN, SIGNATURE-SPRUCH, LAYOUT (Luis, 12.12.) – Pflicht
-**Vorspann kürzen und nichts verraten.** Der bisherige Vorspann (Flash-Forward vom Höhepunkt + Titelkarte + gesprochenes „Prüfungsfrage.“ + Luftbild) war viel zu lang und hat die Pointe vorweggenommen („da brauche ich das Video ja nicht mehr gucken“). Ab jetzt:
-- Vorspann **max. 1,5 Sekunden**. Kein gesprochenes „Prüfungsfrage.“ mehr, kein Luftbild-Intro.
-- Erster Satz = **Neugier, nicht Auflösung**: Situation + krasse Zahl/Preis/Fakt, aber NICHT was passiert („Jimmy kauft bei Kleinanzeigen einen Kampfjet. 80 Euro VB.“ statt „Jimmy fliegt mit dem Kampfjet durch den Kirchturm“).
-- Flash-Forward höchstens ein **0,5-Sekunden-Blitz**, der nur andeutet (Nachbrenner-Feuer, Schatten, Explosion von hinten) – nie den Höhepunkt zeigen. Titelkarte nur 1 Sekunde, kurzer Text.
-- Danach sofort in die Handlung.
+**KEIN VORSPANN MEHR (Luis, 12.12. 14:32).** Kein Flash-Forward, keine Titelkarte, kein „Prüfungsfrage.“, kein Luftbild, kein „QUIZ AM ENDE“-Chip. Das Video beginnt im ersten Frame direkt mit der Geschichte: Jimmy ist im Bild, und der erste gesprochene Satz ist schon Handlung (Situation + krasse Zahl/Preis, z. B. „Jimmy kauft bei Kleinanzeigen einen Kampfjet. 80 Euro VB.“). Die obere Leiste (Prüfungsfrage-Nr.) bleibt als einziges Erkennungszeichen stehen.
 
 **Jimmys Signature-Spruch: „Kenn isch. Hab isch gesehen.“** (von Luis gewählt)
 - Genau **einmal pro Folge**, immer direkt bevor Jimmy etwas völlig Bescheuertes tut (kurz bevor alles eskaliert) – das ist der Lacher-Auslöser, den die Leute wiedererkennen sollen.
@@ -42,7 +38,7 @@ Hook-Satz jeweils passend und neu formulieren (nicht immer gleich anfangen). Vor
 ## ⚡ HUMOR 2.0 – „STARK AUF STARK“ (Luis, 11.12.) – HAT VORRANG VOR ALLEN ANDEREN HUMOR-REGELN
 Luis: Die Witze geben nicht den Kick. **Mehr übertreiben, krasser, Action – „der kommt im Kampfjet“.** Die bisherigen Folgen waren zu kopflastig (z. B. Parkscheibe: Minuten im Gurkenglas sparen, Urknall verschieben = Gedankenspiele statt Knaller). Ab jetzt:
 - **Action statt Gedankenspiel.** Jeder Gag muss ein BILD sein, das ohne Ton lustig ist: Jimmy rast im Kampfjet zum Bäcker, landet auf dem Dorfplatz, Heinz-Dieters Toupet fliegt weg, der Dorfteich verdampft, Kühe fliegen durchs Bild, das Ortsschild steckt in der Kirchturmspitze. Wortspiele/Rechenwitze höchstens EINER pro Folge.
-- **Sofort Vollgas.** Sekunde 0–3: schon die erste Explosion / der Kampfjet / das Monster-Fahrzeug im Bild. Kein langsamer Aufbau.
+- **Sofort Vollgas.** Ab Frame 1 läuft die Handlung (kein Vorspann). Spätestens in Sekunde 3–5 der erste Knaller. Kein langsamer Aufbau.
 - **Jede Stufe größer und LAUTER:** Stufe 1 schon absurd (Jimmy kauft bei Kleinanzeigen einen ausgemusterten Kampfjet für 80 € VB), Stufe 2 Chaos im Dorf, Stufe 3 Katastrophe in Blockbuster-Größe (Schallmauer durchbrochen → alle Fenster im Landkreis platzen, die Autobahn rollt sich zusammen), Stufe 4 komplett gaga (Weltall, Zeitreise, Godzilla-Kuh). Alle 3–5 Sekunden ein neuer Knaller.
 - **Blockbuster-Parodie:** Zeitlupe, Explosion im Hintergrund während Jimmy cool weggeht, Sonnenbrille aufsetzen, Heldenpose auf dem Autodach, Kamera-Wackler, Fast-&-Furious-Gefühl – aber alles mit Assi-Ausstattung (Badelatschen, Dosenbier, Jogginghose).
 - **Slapstick & Reaktionen:** Figuren werden durch die Luft geschleudert (ohne Verletzung), Frisuren fliegen weg, Kleidung brennt kurz und wird ausgeklopft, alle stehen danach rußgeschwärzt und völlig ungerührt da.
@@ -90,7 +86,7 @@ Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
 - **Keine echten Personen**, keine Marken-Figuren. Saisonal passend (Datum beachten).
 
 ## Lehren aus den Zahlen (nicht verhandelbar)
-- Hook: siehe „VORSPANN“ oben (max. 1,5 s, nichts verraten) – ein starker erster Satz + höchstens ein kurzer Andeutungs-Blitz + Chip „👀 QUIZ AM ENDE“.
+- Hook: KEIN Vorspann (siehe oben) – der erste Satz ist direkt Handlung, Jimmy ist ab Frame 1 im Bild. „👀 QUIZ AM ENDE“.
 - Länge **60–80 s** (Sprechtext ~800–900 Zeichen).
 - Quiz-Frage gern als echte Wissensfrage, deren Antwort im Video vorkam.
 - Stimme **nie schneiden oder beschleunigen** – unbearbeitete Aufnahme, das Video wird an die Stimme angepasst (`tools/timing.py`).
