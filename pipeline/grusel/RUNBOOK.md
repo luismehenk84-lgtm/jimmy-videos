@@ -12,6 +12,16 @@ Account: TikTok **@gruselgeschichten.automat** (Metricool-Marke blogId **8751731
 - Ende: Frage an die Zuschauer als Text (`Würdest du …? 👇`, `Was war da im Keller? 👇`).
 - Bisherige Geschichten (nicht wiederholen): siehe Liste unten.
 
+## 📈 RETENTION-FORMAT (Luis, 12.12. 19:10) – HAT VORRANG, gilt ab sofort
+Problem: Leute steigen nach 7–17 s aus → TikTok spielt nicht weiter aus.
+- **Länge 35–45 s.**
+- **Erster Satz = schon gruselig**, mitten in der Situation (z. B. „Um 3:12 Uhr schrieb mir meine eigene Nummer.“). Kein „Ich war allein zu Hause…“-Aufbau.
+- **Handy-Overlays** (Chat, Kamera-App, Benachrichtigung) in jeder Story, mind. 2.
+- **Etwas Neues alle 1,5–2 s** (Schnitt, Zoom, Text, Geräusch).
+- **Wendung erst in den letzten 3 s.** Danach max. 1 Satz.
+- **Loop:** der letzte Satz führt zurück in den ersten (Story beginnt von vorne – z. B. die Nachricht vom Anfang kommt wieder an). Letztes Bild = erstes Bild.
+- **Kommentar-Frage am Ende** (Text-Chip): „Hättest du die Tür aufgemacht?“ / „Ja oder nein?“
+
 ## 🔥 NEUE GRUSEL-REGELN (Luis, 12.12. abends: „nicht spannend, nicht packend, keine echte Wendung“) – HABEN VORRANG
 1. **Geschichte aus `pipeline/grusel/STORY_BANK.md` nehmen:** immer die nächste noch nicht benutzte (B1, B2, …). Text 1:1 verwenden. Erst wenn alle benutzt sind, neue schreiben – im selben Stil.
 2. **Verbotene Twists (sind verbraucht/zu vorhersehbar):** „Ich bin tot / war schon immer ein Geist“, Grab/Kreuz mit meinem Namen, mein Name an fremden Türen, ein verlorener Gegenstand aus der Kindheit taucht auf, „es war nur ein Traum“. Auch keine vagen Enden, bei denen man nicht versteht, was passiert ist.

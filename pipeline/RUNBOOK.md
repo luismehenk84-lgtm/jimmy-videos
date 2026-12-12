@@ -22,6 +22,17 @@ Es muss NICHT immer „Jimmy hat ein Problem und will es lösen“ sein. Die For
 - **Jimmy erklärt/testet etwas** wie ein Experte („Kenn isch“) und liegt komplett daneben.
 Hook-Satz jeweils passend und neu formulieren (nicht immer gleich anfangen). Vor dem Schreiben die letzten 5 Folgen der Episodenliste ansehen und ein anderes Szenario-Muster wählen.
 
+## 📈 RETENTION-FORMAT (Luis, 12.12. 19:10) – HAT VORRANG, gilt ab sofort
+Problem: Videos 60–90 s, geschaut nur 7–17 s → TikTok spielt nicht weiter aus. Ziel: Leute schauen bis zum Ende, schauen nochmal, kommentieren.
+- **Länge 30–45 s.** Keine Folge über 45 s.
+- **Sekunde 0 = Knaller:** sofort das krasseste/absurdeste Bild + eine Text-Zeile, die eine Frage aufmacht. Keine Einleitung, kein Aufbau.
+- **BUSSGELD-ZÄHLER (Pflicht):** oben rechts läuft live ein Zähler mit, der mit jeder Eskalation hochspringt (Pop-Animation + Ka-ching): z. B. 0 € → 80 € → 12.000 € → 2,4 Mio € → absurder Endwert („3 Ponys“, „ein Dorf“). Darunter Punkte in Flensburg. Die Endsumme wird erst ganz am Ende gezeigt.
+- **Eine Regel pro Folge,** Jimmy eskaliert sie Schritt für Schritt. Etwas Neues alle 1–2 s (Schnitt, Zoom, Explosion, Text-Pop).
+- **ESKALATION ABWECHSELN – NICHT jedes Mal Kampfjet** (Luis): Kampfjet höchstens jede 5. Folge. Andere Eskalationen: Mähdrescher, Hüpfburg, Monstertruck, Kreuzfahrtschiff im Dorfteich, Heißluftballon, Bagger, Rasentraktor-Rennen, Feuerwehr, Blaskapelle, Hubschrauber, Schützenfest-Kanone, 400 Gartenzwerge … Jede Folge eine andere Haupteskalation.
+- **Loop-Ende:** der letzte Satz/das letzte Bild führt direkt in den ersten Satz/das erste Bild zurück (gleiche Kamera, gleiche Pose), damit das Video nahtlos neu startet.
+- **Kommentar-Frage am Ende** mit Ein-Wort-Antwort: „Wie viele Punkte kriegt Jimmy? Schreib's rein.“ / „Schuldig oder nicht?“ – auch als Text-Chip.
+- Der Running Gag „Jimmy ist durchgefallen. Zum <Nr>. Mal.“ bleibt, aber kurz (max. 2 s).
+
 ## 🎬 VORSPANN, SIGNATURE-SPRUCH, LAYOUT (Luis, 12.12.) – Pflicht
 **KEIN VORSPANN MEHR (Luis, 12.12. 14:32).** Kein Flash-Forward, keine Titelkarte, kein „Prüfungsfrage.“, kein Luftbild, kein „QUIZ AM ENDE“-Chip. Das Video beginnt im ersten Frame direkt mit der Geschichte: Jimmy ist im Bild, und der erste gesprochene Satz ist schon Handlung (Situation + krasse Zahl/Preis, z. B. „Jimmy kauft bei Kleinanzeigen einen Kampfjet. 80 Euro VB.“). Die obere Leiste (Prüfungsfrage-Nr.) bleibt als einziges Erkennungszeichen stehen.
 
