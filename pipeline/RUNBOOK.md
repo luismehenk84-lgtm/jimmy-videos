@@ -22,6 +22,23 @@ Es muss NICHT immer „Jimmy hat ein Problem und will es lösen“ sein. Die For
 - **Jimmy erklärt/testet etwas** wie ein Experte („Kenn isch“) und liegt komplett daneben.
 Hook-Satz jeweils passend und neu formulieren (nicht immer gleich anfangen). Vor dem Schreiben die letzten 5 Folgen der Episodenliste ansehen und ein anderes Szenario-Muster wählen.
 
+## 🎬 VORSPANN, SIGNATURE-SPRUCH, LAYOUT (Luis, 12.12.) – Pflicht
+**Vorspann kürzen und nichts verraten.** Der bisherige Vorspann (Flash-Forward vom Höhepunkt + Titelkarte + gesprochenes „Prüfungsfrage.“ + Luftbild) war viel zu lang und hat die Pointe vorweggenommen („da brauche ich das Video ja nicht mehr gucken“). Ab jetzt:
+- Vorspann **max. 1,5 Sekunden**. Kein gesprochenes „Prüfungsfrage.“ mehr, kein Luftbild-Intro.
+- Erster Satz = **Neugier, nicht Auflösung**: Situation + krasse Zahl/Preis/Fakt, aber NICHT was passiert („Jimmy kauft bei Kleinanzeigen einen Kampfjet. 80 Euro VB.“ statt „Jimmy fliegt mit dem Kampfjet durch den Kirchturm“).
+- Flash-Forward höchstens ein **0,5-Sekunden-Blitz**, der nur andeutet (Nachbrenner-Feuer, Schatten, Explosion von hinten) – nie den Höhepunkt zeigen. Titelkarte nur 1 Sekunde, kurzer Text.
+- Danach sofort in die Handlung.
+
+**Jimmys Signature-Spruch: „Kenn isch. Hab isch gesehen.“** (von Luis gewählt)
+- Genau **einmal pro Folge**, immer direkt bevor Jimmy etwas völlig Bescheuertes tut (kurz bevor alles eskaliert) – das ist der Lacher-Auslöser, den die Leute wiedererkennen sollen.
+- Ton: fertige Aufnahme liegt in `pipeline/assets/jimmy_kenn_isch.wav` (Jimmys eigene Stimme, Berliner Kodderschnauze). **Nicht neu generieren**, nur im `mix.py` an der passenden Stelle einmischen (Pause im Sprechtext dafür lassen: im TTS-Text an der Stelle `[pause]` setzen). Lautstärke wie die Erzählstimme.
+- Bild: Jimmy schiebt die Sonnenbrille runter oder nickt cool, Sprechblase `„Kenn isch. Hab isch gesehen.“` (o.add mit class bubble) für ca. 2 s.
+- Im Untertitel steht der Spruch NICHT doppelt – die Sprechblase reicht.
+
+**Verrückte Preise, Zahlen, Fakten:** Jede Folge braucht mind. 3 konkrete, absurde Zahlen/Preise („Kampfjet: 80 € VB“, „Tankfüllung: 14.000 Liter Super“, „Knöllchen: 15 €“) und mind. 1 echten, überraschenden Fakt (per WebSearch geprüft).
+
+**Layout:** Die obere Leiste (`.top`) sitzt jetzt bei 150 px, das Fehlerpunkte-Abzeichen bei 232 px, damit die iPhone-Kamerainsel nichts verdeckt. Chips/Titel/Absätze deshalb **nicht über `top: 310px`** setzen (Standard-Chips ab `top: 320`).
+
 ## ⚡ HUMOR 2.0 – „STARK AUF STARK“ (Luis, 11.12.) – HAT VORRANG VOR ALLEN ANDEREN HUMOR-REGELN
 Luis: Die Witze geben nicht den Kick. **Mehr übertreiben, krasser, Action – „der kommt im Kampfjet“.** Die bisherigen Folgen waren zu kopflastig (z. B. Parkscheibe: Minuten im Gurkenglas sparen, Urknall verschieben = Gedankenspiele statt Knaller). Ab jetzt:
 - **Action statt Gedankenspiel.** Jeder Gag muss ein BILD sein, das ohne Ton lustig ist: Jimmy rast im Kampfjet zum Bäcker, landet auf dem Dorfplatz, Heinz-Dieters Toupet fliegt weg, der Dorfteich verdampft, Kühe fliegen durchs Bild, das Ortsschild steckt in der Kirchturmspitze. Wortspiele/Rechenwitze höchstens EINER pro Folge.
@@ -73,7 +90,7 @@ Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
 - **Keine echten Personen**, keine Marken-Figuren. Saisonal passend (Datum beachten).
 
 ## Lehren aus den Zahlen (nicht verhandelbar)
-- Hook in Sekunde 0: ein starker erster Satz (wechselnd formuliert, siehe „Abwechslung“) + Flash-Forward-Bild vom absurdesten Moment + Titelkarte + Chip „👀 QUIZ AM ENDE“.
+- Hook: siehe „VORSPANN“ oben (max. 1,5 s, nichts verraten) – ein starker erster Satz + höchstens ein kurzer Andeutungs-Blitz + Chip „👀 QUIZ AM ENDE“.
 - Länge **60–80 s** (Sprechtext ~800–900 Zeichen).
 - Quiz-Frage gern als echte Wissensfrage, deren Antwort im Video vorkam.
 - Stimme **nie schneiden oder beschleunigen** – unbearbeitete Aufnahme, das Video wird an die Stimme angepasst (`tools/timing.py`).
