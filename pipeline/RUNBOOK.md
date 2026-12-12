@@ -56,7 +56,7 @@ Aus Jimmys Lösung ergibt sich dann etwas **komplett Verrücktes**. Die Hupen-Fo
 ## LEHRE AUS DEN ZAHLEN (09.12.) – Pflicht
 Am besten liefen Folgen über **Regeln, die jeder aus dem Alltag kennt**: Winterreifen (IG: 40 % Zuschauzeit, wenigste Wischer, meiste Saves/Shares; TikTok: meiste Likes) und Kreisverkehr. Folgen über Regeln, die kaum jemand kennt (Nebelschlussleuchte, Hupen), wurden öfter weggewischt.
 - **Aufhänger = eine Regel, mit der die Zuschauer selbst schon zu tun hatten** (Winterreifen, Parken/Parkscheibe, Blitzer, Kreisverkehr, Rettungsgasse, Tempo 30, Handy am Steuer, Abschleppen, Halteverbot, Tanken, TÜV, Sonntagsruhe/Rasenmähen, Mülltrennung, Silvesterböller). Erst Wiedererkennen, dann Wahnsinn obendrauf.
-- **Die ersten 3 Sekunden entscheiden** (TikTok: Zuschauer im Schnitt nach 7–14 s weg). Satz 1 nennt sofort die bekannte Regel bzw. Situation + das irrste Bild als Flash-Forward. Keine Anlaufzeit.
+- **Die ersten 3 Sekunden entscheiden** (TikTok: Zuschauer im Schnitt nach 7–14 s weg). Satz 1 nennt sofort die bekannte Regel bzw. Situation. Keine Anlaufzeit, kein Vorspann.
 
 ## KURIOSE DEUTSCHE GESETZE (Wunsch von Luis, 09.12.: „so jokes über dumme deutsche Gesetze“) – Kern jeder Folge
 Folge 9 (Hupe) traf genau Luis' Vorstellung: Eine **echte, überraschend kleinliche Regel** (Hupen zum Grüßen kostet 5 €, mit Melodie 10 €) ist der Aufhänger. Jimmy nimmt sie wörtlich, und daraus entsteht der Wahnsinn. Die Bußgeld-Logik wird dann absurd weitergedacht (Porto zum Mars: 4 Mio.).
