@@ -22,6 +22,14 @@ Es muss NICHT immer „Jimmy hat ein Problem und will es lösen“ sein. Die For
 - **Jimmy erklärt/testet etwas** wie ein Experte („Kenn isch“) und liegt komplett daneben.
 Hook-Satz jeweils passend und neu formulieren (nicht immer gleich anfangen). Vor dem Schreiben die letzten 5 Folgen der Episodenliste ansehen und ein anderes Szenario-Muster wählen.
 
+## #️⃣ BESCHREIBUNG & HASHTAGS (Luis, 12.12.) – HAT VORRANG vor allen älteren Hashtag-Angaben
+Instagram erlaubt seit Dez. 2025 nur noch **max. 5 Hashtags** pro Reel; mehr schadet der Reichweite. Gilt für TikTok genauso: **genau 4–5 Hashtags**, nie mehr.
+- **Erste Zeile = Such-Hook:** die Stichworte, nach denen Leute suchen würden, in einem normalen Satz (TikTok/IG werten Beschreibung, gesprochenen Text und Bildtext für die Suche aus). Beispiel: „Ehepaar verklagt Kühe wegen Kuhglocken 😳“.
+- **Zweite Zeile = Kommentar-Frage** (Ein-Wort-Antwort) + 👇.
+- Danach Kennzeichnung (Satire/Fiktion/Echter Fall · Stimme KI-generiert).
+- **Hashtag-Mix (max. 5):** 1 breiter Kategorie-Tag + 2 Nischen-Tags + 1 themenspezifischer Tag zur Folge + 1 fester Serien-Tag. **Kein** #fyp / #foryou / #viral (bringt nichts, verschwendet einen Platz).
+- **Jimmy:** Serien-Tag #prüfungsfrage · Nische #fahrschule, #führerschein · breit #comedy · + 1 Thema der Folge (z. B. #autobahn, #parken, #blitzer, #nachbarn).
+
 ## 📈 RETENTION-FORMAT (Luis, 12.12. 19:10) – HAT VORRANG, gilt ab sofort
 Problem: Videos 60–90 s, geschaut nur 7–17 s → TikTok spielt nicht weiter aus. Ziel: Leute schauen bis zum Ende, schauen nochmal, kommentieren.
 - **Länge 30–45 s.** Keine Folge über 45 s.
@@ -114,7 +122,7 @@ Die Folgen 5 und 6 waren zu brav. Ab jetzt deutlich verrückter:
 7. Voll rendern, 2 Prozesse parallel: `PORT=8911 python3 tools/render.py $EP 0 1 2 3 &` und `PORT=8912 python3 tools/render.py $EP 4 5 6 7 8 &` (300 Frames je Segment, ~4 min pro 4 Segmente). Ton: `episodes/ep06-weihnachtsbaum/mix.py` nach `$EP` kopieren, Cue-Zeiten anpassen, im EP-Ordner ausführen.
 8. `tools/finish.sh $EP "/home/claude/out/Jimmy <Titel>.mp4"`, 2–3 Stichproben-Frames ansehen.
 9. Upload: Video als `epNN-<slug>.mp4` ins Repo-Root, Quellen nach `pipeline/episodes/epNN-<slug>/` (script.py, ep.js, mix.py), Episodenliste ergänzen, commit + `git -c push.negotiate=true push`. Öffentliche URL: `https://raw.githubusercontent.com/luismehenk84-lgtm/jimmy-videos/main/epNN-<slug>.mp4`.
-10. Posten (Beschreibung: Hook-Satz + Emoji + „Nur den Buchstaben in die Kommentare 👇“, Leerzeile, „Prüfungsfrage 0NN – Unterwamberg“, „(Satire. Stimme KI-generiert.)“, 8–10 Hashtags inkl. #fahrschule #führerschein #prüfungsfrage #satire #comedy #jimmy #unterwamberg):
+10. Posten (Beschreibung: Hook-Satz + Emoji + „Nur den Buchstaben in die Kommentare 👇“, Leerzeile, „Prüfungsfrage 0NN – Unterwamberg“, „(Satire. Stimme KI-generiert.)“, max. 5 Hashtags gemäß Abschnitt „BESCHREIBUNG & HASHTAGS“):
     - TikTok: Metricool `createScheduledPost`, blogId `8662907`, providers tiktok, Zeitpunkt = Slot dieses Laufs (falls schon vorbei: jetzt + 3 min), timezone Europe/Berlin, tiktokData mit `title` (Pflicht!) und `isAigc: true`.
     - Instagram: Windsor `execute_action`, connector `instagram`, account `17841457680172556`, action `create_video_post`, `video_url` (raw-URL), `caption`, `is_ai_generated: true`, `share_to_feed: true`. Postet sofort – erst ausführen, wenn der Slot erreicht ist (ggf. `sleep` bis zur Slot-Zeit, max. ~15 min warten), sonst sofort.
 11. Zum Schluss Luis per SendUserMessage + SendUserFile: Titel, Video, „gepostet auf TikTok + Instagram um HH:MM“. Bei Fehlern: Problem in einem Satz, was gepostet wurde und was nicht.

@@ -12,6 +12,14 @@ Account: TikTok **@gruselgeschichten.automat** (Metricool-Marke blogId **8751731
 - Ende: Frage an die Zuschauer als Text (`Würdest du …? 👇`, `Was war da im Keller? 👇`).
 - Bisherige Geschichten (nicht wiederholen): siehe Liste unten.
 
+## #️⃣ BESCHREIBUNG & HASHTAGS (Luis, 12.12.) – HAT VORRANG vor allen älteren Hashtag-Angaben
+Instagram erlaubt seit Dez. 2025 nur noch **max. 5 Hashtags** pro Reel; mehr schadet der Reichweite. Gilt für TikTok genauso: **genau 4–5 Hashtags**, nie mehr.
+- **Erste Zeile = Such-Hook:** die Stichworte, nach denen Leute suchen würden, in einem normalen Satz (TikTok/IG werten Beschreibung, gesprochenen Text und Bildtext für die Suche aus). Beispiel: „Ehepaar verklagt Kühe wegen Kuhglocken 😳“.
+- **Zweite Zeile = Kommentar-Frage** (Ein-Wort-Antwort) + 👇.
+- Danach Kennzeichnung (Satire/Fiktion/Echter Fall · Stimme KI-generiert).
+- **Hashtag-Mix (max. 5):** 1 breiter Kategorie-Tag + 2 Nischen-Tags + 1 themenspezifischer Tag zur Folge + 1 fester Serien-Tag. **Kein** #fyp / #foryou / #viral (bringt nichts, verschwendet einen Platz).
+- **Grusel:** Serien-Tag #gruselgeschichten · Nische #horrorgeschichten, #creepypasta · breit #horror · + 1 Thema der Folge (z. B. #nachtschicht, #aufzug, #familienchat). Die alten Tags #fyp #deutsch #creepy #gruselig #mystery entfallen.
+
 ## 📈 RETENTION-FORMAT (Luis, 12.12. 19:10) – HAT VORRANG, gilt ab sofort
 Problem: Leute steigen nach 7–17 s aus → TikTok spielt nicht weiter aus.
 - **Länge 35–45 s.**
@@ -62,7 +70,7 @@ Die Waschmaschinen-Folge lief gut, aber für echte Viralität braucht jede Gesch
 - Upload: `grusel/gNN-<slug>.mp4` ins Repo, Quellen nach `pipeline/grusel/stories/gNN-<slug>/`, Liste unten ergänzen, commit (Attributionszeilen der Sitzung) + `git -c push.negotiate=true push` (vorher `git pull --rebase`).
 
 ## Posten
-- Beschreibung: 1–2 Hook-Sätze + 🔻 + Frage 👇, Leerzeile, `(Fiktion · Stimme KI-generiert)`, Hashtags: #gruselgeschichten #horror #creepy #gruselig #mystery #fyp #deutsch + 1–2 themenspezifische.
+- Beschreibung: 1–2 Hook-Sätze + 🔻 + Frage 👇, Leerzeile, `(Fiktion · Stimme KI-generiert)`, max. 5 Hashtags gemäß Abschnitt „BESCHREIBUNG & HASHTAGS“.
 - TikTok: Metricool `createScheduledPost`, blogId **8751731**, providers tiktok, `tiktokData.title` (Pflicht), `isAigc: true`, zur Slot-Zeit.
 - Instagram: Windsor `get_connectors` → wenn ein Instagram-Konto mit „grusel“ im Namen verbunden ist, `execute_action` instagram `create_video_post` (video_url raw-URL, caption, is_ai_generated true, share_to_feed true) zur Slot-Zeit. Sonst Instagram auslassen und das in der Nachricht an Luis kurz erwähnen.
 
