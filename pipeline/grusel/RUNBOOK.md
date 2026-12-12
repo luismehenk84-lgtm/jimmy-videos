@@ -12,6 +12,15 @@ Account: TikTok **@gruselgeschichten.automat** (Metricool-Marke blogId **8751731
 - Ende: Frage an die Zuschauer als Text (`Würdest du …? 👇`, `Was war da im Keller? 👇`).
 - Bisherige Geschichten (nicht wiederholen): siehe Liste unten.
 
+## 🔥 NEUE GRUSEL-REGELN (Luis, 12.12. abends: „nicht spannend, nicht packend, keine echte Wendung“) – HABEN VORRANG
+1. **Geschichte aus `pipeline/grusel/STORY_BANK.md` nehmen:** immer die nächste noch nicht benutzte (B1, B2, …). Text 1:1 verwenden. Erst wenn alle benutzt sind, neue schreiben – im selben Stil.
+2. **Verbotene Twists (sind verbraucht/zu vorhersehbar):** „Ich bin tot / war schon immer ein Geist“, Grab/Kreuz mit meinem Namen, mein Name an fremden Türen, ein verlorener Gegenstand aus der Kindheit taucht auf, „es war nur ein Traum“. Auch keine vagen Enden, bei denen man nicht versteht, was passiert ist.
+3. **Gute Twist-Typen:** (a) die Umdeutung – das Unheimliche war die Warnung/der Schutz; (b) die Bedrohung ist näher als gedacht (Außenwand im 5. Stock, eigene Adresse, „2 schauen zu“); (c) der Erzähler ist selbst Teil des Rätsels (eigene Handschrift auf dem Zettel); (d) eine harmlose Zahl/Regel bekommt im letzten Satz eine neue, schreckliche Bedeutung. Der Twist muss **beim ersten Hören** klar sein.
+4. **Tempo:** 40–55 Sekunden. Kurze Sätze, Präsens. TTS mit höchstens 3 `[pause]`, `[whispering]` nur für ersten und letzten Satz – sonst normale, angespannte Erzählweise (Tag `[tense]`). Keine langen Atmosphäre-Beschreibungen.
+5. **Handy-UI als Hingucker:** Jede Geschichte zeigt mind. 2 Handy-Elemente als HTML-Overlay (Klassen in der Vorlage): `.notif` (Benachrichtigung: `<div class="notif" style="STY"><div class="ap">APP · jetzt</div><b>Titel</b><br>Text</div>`), `.cam` (Live-Kamera mit `.live`, `.ts`, `.vw`), `.chat` (Nachrichten, `.m` / `.m.me`), `.stars` (Bewertung), `.paper` (Zettel). Die tragenden Sätze (Twist!) erscheinen zusätzlich als UI-Element oder großer Text.
+6. **Schnitte alle 2–3 Sekunden**, der Twist bekommt ein eigenes Bild + 0,5 s Stille davor + harten Ton-Akzent.
+7. **Zweiteiler (B6/B7):** Teil 1 endet mit dem Text „Teil 2 morgen 18 Uhr 🔻“, Teil 2 am nächsten Tag.
+
 ## 📈 SPANNUNGSKURVE – damit die Leute bis zum Ende bleiben (Luis, 12.12.) – Pflicht
 Die Waschmaschinen-Folge lief gut, aber für echte Viralität braucht jede Geschichte einen klaren Bogen, Druck bis zur letzten Sekunde und ein Ende, über das man reden muss.
 **Länge: 45–60 Sekunden** (Sprechtext ca. 550–700 Zeichen). Kürzer = mehr Leute bis zum Twist.
