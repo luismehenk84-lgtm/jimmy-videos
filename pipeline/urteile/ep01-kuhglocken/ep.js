@@ -211,6 +211,7 @@ function yearBadge(t) {
 function ov(t) {
   const o = makeOverlay();
   o.h.push(yearBadge(t));
+  if (t < L[1]) { const k = 1 + 0.04 * Math.sin(t * 6); o.h.push(`<div class="real" style="transform:translateX(-50%) scale(${k}) rotate(-2deg)"><span class="dot"></span>ECHTER FALL<small>Oberbayern · vor Gericht 2015–2020</small></div>`); }
   o.stamp(t, VERK, VERK + 1.1, 'VERKLAGT', { left: 160, top: 520, size: 72 });
   o.chip(t, L[1] + 0.1, GLO - 0.4, 'OBERBAYERN', '📍 AM ORTSRAND', { top: 330 });
   o.chip(t, GLO - 0.2, L[2], 'AN JEDER KUH', '🔔 GLOCKE', { cls: 'yel', top: 330 });

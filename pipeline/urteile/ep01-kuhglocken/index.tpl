@@ -45,6 +45,9 @@ html,body{margin:0;width:720px;height:1280px;overflow:hidden;background:#000;fon
 .vs .l{border:5px solid #e3262f}.vs .r{border:5px solid #1f8a4c}
 .vs .mid{font:70px AB;color:#ffd21a;-webkit-text-stroke:6px #000;paint-order:stroke fill}
 .pillx{position:absolute;left:50%;margin-left:-250px;width:500px;top:560px;text-align:center;background:#e3262f;color:#fff;font:900 28px IN;border-radius:30px;padding:12px 0;box-shadow:0 5px 16px rgba(0,0,0,.5)}
+.real{position:absolute;left:50%;top:800px;background:#e3262f;color:#fff;font:56px/1 AB;padding:14px 26px 12px;border-radius:14px;border:5px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.55);text-align:center;white-space:nowrap}
+.real small{display:block;font:800 19px IN;letter-spacing:1px;margin-top:8px;opacity:.95}
+.real .dot{display:inline-block;width:26px;height:26px;border-radius:50%;background:#fff;margin-right:14px;vertical-align:4px}
 #flash{position:absolute;inset:0;background:#fff;opacity:0}
 </style></head>
 <body><canvas id="c" width="720" height="1280"></canvas>
