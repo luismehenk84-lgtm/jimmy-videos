@@ -25,11 +25,10 @@ Hook-Satz jeweils passend und neu formulieren (nicht immer gleich anfangen). Vor
 ## 🎬 VORSPANN, SIGNATURE-SPRUCH, LAYOUT (Luis, 12.12.) – Pflicht
 **KEIN VORSPANN MEHR (Luis, 12.12. 14:32).** Kein Flash-Forward, keine Titelkarte, kein „Prüfungsfrage.“, kein Luftbild, kein „QUIZ AM ENDE“-Chip. Das Video beginnt im ersten Frame direkt mit der Geschichte: Jimmy ist im Bild, und der erste gesprochene Satz ist schon Handlung (Situation + krasse Zahl/Preis, z. B. „Jimmy kauft bei Kleinanzeigen einen Kampfjet. 80 Euro VB.“). Die obere Leiste (Prüfungsfrage-Nr.) bleibt als einziges Erkennungszeichen stehen.
 
-**Jimmys Signature-Spruch: „Kenn isch. Hab isch gesehen.“** (von Luis gewählt)
-- Genau **einmal pro Folge**, immer direkt bevor Jimmy etwas völlig Bescheuertes tut (kurz bevor alles eskaliert) – das ist der Lacher-Auslöser, den die Leute wiedererkennen sollen.
-- Ton: fertige Aufnahme liegt in `pipeline/assets/jimmy_kenn_isch.wav` (Jimmys eigene Stimme, Berliner Kodderschnauze). **Nicht neu generieren**, nur im `mix.py` an der passenden Stelle einmischen (Pause im Sprechtext dafür lassen: im TTS-Text an der Stelle `[pause]` setzen). Lautstärke wie die Erzählstimme.
-- Bild: Jimmy schiebt die Sonnenbrille runter oder nickt cool, Sprechblase `„Kenn isch. Hab isch gesehen.“` (o.add mit class bubble) für ca. 2 s.
-- Im Untertitel steht der Spruch NICHT doppelt – die Sprechblase reicht.
+**Running Gag des Sprechers (ersetzt „Kenn isch“ – Luis fand den Spruch sinnlos, 12.12. abends):** Der **Sprecher** sagt in jeder Folge als letzten Satz vor dem Quiz, todernst:
+**„Jimmy ist durchgefallen. Zum <Fragennummer>. Mal.“** – die Zahl ist die Nummer der Prüfungsfrage ohne führende Null (Prüfungsfrage 085 → „Zum fünfundachtzigsten Mal.“, im TTS ausgeschrieben). So zählt der Gag automatisch mit und wird zum Insider.
+- Davor eine kurze `[pause]`. Bild: Jimmy rußgeschwärzt vor dem Chaos, ein roter Stempel „DURCHGEFALLEN #85“ (o.stamp).
+- Die Aufnahme `pipeline/assets/jimmy_kenn_isch.wav` und der Spruch „Kenn isch. Hab isch gesehen.“ werden **nicht mehr verwendet**.
 
 **Verrückte Preise, Zahlen, Fakten:** Jede Folge braucht mind. 3 konkrete, absurde Zahlen/Preise („Kampfjet: 80 € VB“, „Tankfüllung: 14.000 Liter Super“, „Knöllchen: 15 €“) und mind. 1 echten, überraschenden Fakt (per WebSearch geprüft).
 
