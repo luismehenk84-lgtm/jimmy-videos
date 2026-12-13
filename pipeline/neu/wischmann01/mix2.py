@@ -9,8 +9,10 @@ T=lambda s: np.arange(int(s*sr))/sr
 def bp(n,lo,hi): b,a=signal.butter(2,[lo/(sr/2),hi/(sr/2)],'band'); return signal.lfilter(b,a,n)
 def add(x,t,g):
     i=int(t*sr); x=x[:N-i]; fx[i:i+len(x)]+=x*g
-t=T(0.2); f=2300+500*np.sin(np.pi*t/0.2); env=np.minimum(1,t*60)*np.minimum(1,(0.2-t)*40)
-WH=(np.sin(2*np.pi*np.cumsum(f)/sr)+0.15*bp(rng.standard_normal(len(t)),1500,5000))*env   # one short pfiff
+def chirp(d):
+    t=T(d); f=2400+400*np.sin(np.pi*t/d); env=np.minimum(1,t*90)*np.minimum(1,(d-t)*60)
+    return (np.sin(2*np.pi*np.cumsum(f)/sr)+0.35*bp(rng.standard_normal(len(t)),1500,6000))*env
+c=chirp(0.1); WH=np.concatenate([c,np.zeros(int(0.035*sr)),chirp(0.1)])   # pff pff, back to back
 t=T(0.35); SW=bp(rng.standard_normal(len(t)),300,3000)*np.sin(np.pi*t/0.35)**2               # wisch
 t=T(0.5); POOF=(bp(rng.standard_normal(len(t)),200,3000)*np.exp(-t*9)*1.5+np.sin(2*np.pi*np.cumsum(90+200*np.exp(-t*10))/sr)*np.exp(-t*7))
 t=T(0.4); FZ=bp(rng.standard_normal(len(t)),2000,6000)*np.exp(-t*10)*0.6

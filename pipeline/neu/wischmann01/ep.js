@@ -124,7 +124,7 @@ function ov(t) {
   o.h.push(`<div class="prog"><span>✋ PROBLEME GELÖST</span><div class="cells">${[0, 1, 2, 3].map(i => `<i class="${i < solved ? 'on' : ''}${i === 3 && t > POOF[3] + 0.3 ? ' x' : ''}"></i>`).join('')}</div></div>`);
   G.forEach((g, i) => {
     if (t >= g + 0.05 && t < g + 0.6) o.h.push(`<div class="gest" style="transform:translateX(-50%) scale(${eob((t - g - 0.05) / 0.2)})">„HE.“ 👉</div>`);
-    if (t >= g + 0.65 && t < g + 1.25) o.h.push(`<div class="gest" style="transform:translateX(-50%)">*fjt*</div>`);
+    if (t >= g + 0.65 && t < g + 1.25) o.h.push(`<div class="gest" style="transform:translateX(-50%)">*pff pff*</div>`);
     if (t >= g + 1.25 && t < g + 1.65) o.h.push(`<div class="gest" style="transform:translateX(-50%)">✋ *wisch*</div>`);
   });
   o.stamp(t, POOF[0] + 0.1, PB[1], 'GELÖST ✅', { left: 150, top: 860, size: 64, green: true });
