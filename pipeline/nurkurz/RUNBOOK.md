@@ -32,4 +32,4 @@ Müll rausbringen · Paket beim Nachbarn abholen · kurz tanken · kurz zum Brie
 ## Folgenliste
 | Nr | Datei | Thema | gepostet |
 |---|---|---|---|
-| 01 | nk01-broetchen.mp4 | Brötchen holen: Tür zu, Unterhose −7 °C, Nachbar filmt 2,3 Mio., Karte ab 10 € → 41 Brötchen, Taube klaut alle, Müllabfuhr; Pointe: Schlüssel steckte außen | noch nicht |
+| 01 | nk01-broetchen.mp4 | Brötchen holen: Tür zu, Unterhose −7 °C, Nachbar filmt 2,3 Mio., Karte ab 10 € → 41 Brötchen, Taube klaut alle, Müllabfuhr; Pointe: Schlüssel steckte außen | 13.12.2026 19:20 (TikTok + Instagram) |
