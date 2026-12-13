@@ -1,7 +1,7 @@
 # Jimmy – Prüfungsfrage: Produktions-Runbook (automatischer Lauf)
 
 Dieser Lauf produziert **eine** neue Folge komplett selbstständig und veröffentlicht sie auf TikTok und Instagram.
-Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohne Rückfrage**, seit 10.12. 2 Videos pro Tag um 13 und 18 Uhr (Europe/Berlin). Danach nur eine kurze Nachricht mit Video + Link.
+Der Kanalbetreiber (Luis) hat am 08.12.2026 entschieden: **voll automatisch, ohne Rückfrage**, seit 13.12. nur noch 1 Video pro Tag um 13 Uhr (Europe/Berlin). Danach nur eine kurze Nachricht mit Video + Link.
 
 ## ⏰ POSTING (Luis, 13.12.): nur noch 1 Jimmy-Folge pro Tag um 13:00. Die 18-Uhr-Folge entfällt.
 
