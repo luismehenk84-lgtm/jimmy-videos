@@ -4,7 +4,7 @@ const w = (li, wi) => TIM.lines[li].wt[wi][0];
 const lastEnd = li => { const a = TIM.lines[li].wt; return a[a.length - 1][1]; };
 const G = [lastEnd(1) + 0.15, lastEnd(3) + 0.15, lastEnd(5) + 0.15, lastEnd(7) + 0.15]; // gesture starts
 const SOLV = [L[2], L[4], L[6]], PB = [L[1], L[3], L[5], L[7]], FIN = L[8], TOT = TIM.total;
-// gesture phases (relative): 0–0.6 thumb out + "He!", 0.7–1.6 whistle, 1.7–2.1 wipe down, 2.2 poof
+// gesture: 0–0.55 He+thumb, 0.55–1.25 hand up + short whistle, 1.25–1.6 big wipe, 1.6–2.2 poker face, 2.2 poof
 const POOF = G.map(g => g + 2.2);
 iss.visible = false; lane.visible = false; road.visible = false; space.visible = false; stars.visible = false;
 scene.add(sun.target);
@@ -46,12 +46,16 @@ const wife = person({ shirt: '#8a3a5a', pants: '#333', comb: '#5a3a20', shoes: '
 
 // gesture: k = time since gesture start
 function gesture(t, g0) {
-  const k = t - g0; lips.visible = false; thumb.visible = false;
+  const k = t - g0; lips.visible = false; thumb.visible = false; notes.forEach(n => n.visible = false);
   if (k < 0) return 'pre';
-  if (k < 0.7) { thumb.visible = true; const e = ease(k / 0.25); wm.arms[0].rotation.set(0, 0, -1.25 * e); wm.head.rotation.y = -0.35 * e; return 'he'; }
-  if (k < 1.65) { thumb.visible = true; wm.arms[0].rotation.set(0, 0, -1.25); wm.head.rotation.y = 0; lips.visible = true; wm.head.rotation.x = -0.1; notes.forEach((n, i) => { const q = ((k - 0.7) * 1.3 + i * 0.33) % 1; n.visible = true; wm.head.getWorldPosition(n.position); n.position.x += 0.3 + q * 0.5; n.position.y += 0.1 + q * 0.6; n.position.z += 0.3; n.lookAt(camera.position); }); return 'whistle'; }
-  if (k < 2.15) { const e = ease((k - 1.65) / 0.45); wm.arms[0].rotation.set(lerp(-2.9, -1.0, e), 0, 0.35); return 'wipe'; }
-  wm.arms[0].rotation.set(-0.3 * Math.max(0, 1 - (k - 2.15) * 3), 0, 0); return 'done';
+  // 0–0.55: "He" – thumb out to his right, glance right
+  if (k < 0.55) { thumb.visible = true; const e = ease(k / 0.2); wm.arms[0].rotation.set(0, 0, -1.25 * e); wm.head.rotation.y = -0.35 * e; return 'he'; }
+  // 0.55–1.25: hand swings up over the head, lips pursed, one short whistle
+  if (k < 1.25) { const e = ease((k - 0.55) / 0.35); wm.head.rotation.y = -0.35 * (1 - e); lips.visible = true; wm.arms[0].rotation.set(lerp(0, -2.55, e), 0, lerp(-1.25, -0.15, e)); return 'whistle'; }
+  // 1.25–1.6: big diagonal wipe from above-right down across the face
+  if (k < 1.6) { const u = (k - 1.25) / 0.35; lips.visible = u < 0.5; if (u < 0.45) { const e = ease(u / 0.45); wm.arms[0].rotation.set(lerp(-2.55, -2.2, e), 0, lerp(-0.15, 0.65, e)); } else { const e = ease((u - 0.45) / 0.55); wm.arms[0].rotation.set(lerp(-2.2, -0.9, e), 0, lerp(0.65, 0.6, e)); } return 'wipe'; }
+  // 1.6–2.2: poker face, arm drops
+  const e = ease(Math.min(1, (k - 1.6) / 0.3)); wm.arms[0].rotation.set(lerp(-0.9, 0, e), 0, lerp(0.55, 0, e)); wm.head.rotation.set(0, 0, 0); return k < 2.2 ? 'poker' : 'done';
 }
 
 // ================= FRAME =================
@@ -119,9 +123,9 @@ function ov(t) {
   const solved = POOF.slice(0, 3).filter(p => t >= p).length;
   o.h.push(`<div class="prog"><span>✋ PROBLEME GELÖST</span><div class="cells">${[0, 1, 2, 3].map(i => `<i class="${i < solved ? 'on' : ''}${i === 3 && t > POOF[3] + 0.3 ? ' x' : ''}"></i>`).join('')}</div></div>`);
   G.forEach((g, i) => {
-    if (t >= g + 0.1 && t < g + 0.8) o.h.push(`<div class="gest" style="transform:translateX(-50%) scale(${eob((t - g - 0.1) / 0.2)})">„HE!“ 👉</div>`);
-    if (t >= g + 0.8 && t < g + 1.65) o.h.push(`<div class="gest" style="transform:translateX(-50%)">🎵 *pfeif*</div>`);
-    if (t >= g + 1.7 && t < g + 2.2) o.h.push(`<div class="gest" style="transform:translateX(-50%)">✋ *wisch*</div>`);
+    if (t >= g + 0.05 && t < g + 0.6) o.h.push(`<div class="gest" style="transform:translateX(-50%) scale(${eob((t - g - 0.05) / 0.2)})">„HE.“ 👉</div>`);
+    if (t >= g + 0.65 && t < g + 1.25) o.h.push(`<div class="gest" style="transform:translateX(-50%)">*fjt*</div>`);
+    if (t >= g + 1.25 && t < g + 1.65) o.h.push(`<div class="gest" style="transform:translateX(-50%)">✋ *wisch*</div>`);
   });
   o.stamp(t, POOF[0] + 0.1, PB[1], 'GELÖST ✅', { left: 150, top: 860, size: 64, green: true });
   o.stamp(t, POOF[1] + 0.1, PB[2], 'GELÖST ✅', { left: 150, top: 860, size: 64, green: true });
