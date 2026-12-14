@@ -33,3 +33,4 @@ Müll rausbringen · Paket beim Nachbarn abholen · kurz tanken · kurz zum Brie
 | Nr | Datei | Thema | gepostet |
 |---|---|---|---|
 | 01 | nk01-broetchen.mp4 | Brötchen holen: Tür zu, Unterhose −7 °C, Nachbar filmt 2,3 Mio., Karte ab 10 € → 41 Brötchen, Taube klaut alle, Müllabfuhr; Pointe: Schlüssel steckte außen | 13.12.2026 19:20 (TikTok + Instagram) |
+| 02 | nk02-muell.mp4 | Müll rausbringen: Beutel reißt, Spaghetti von vor 9 Tagen auf Socken, in volle Tonne 9 gesprungen, Hausmeister 85 €, 11 Waschbären auf dem Kopf, Tonne rollt bergab mit 48; Pointe: eigene Tonne 7 stand leer neben der Tür | 14.12.2026 18:00 (TikTok + Instagram) |
