@@ -32,6 +32,13 @@ Instagram erlaubt seit Dez. 2025 nur noch **max. 5 Hashtags** pro Reel; mehr sch
 - **Hashtag-Mix (max. 5):** 1 breiter Kategorie-Tag + 2 Nischen-Tags + 1 themenspezifischer Tag zur Folge + 1 fester Serien-Tag. **Kein** #fyp / #foryou / #viral (bringt nichts, verschwendet einen Platz).
 - **Jimmy:** Serien-Tag #prüfungsfrage · Nische #fahrschule, #führerschein · breit #comedy · + 1 Thema der Folge (z. B. #autobahn, #parken, #blitzer, #nachbarn).
 
+## 🟢 EINSTIEG: SITUATION + PRÜFUNGSFRAGE (Luis, 14.12. 13:09) – HAT VORRANG VOR ALLEN ANDEREN EINSTIEGS-REGELN
+Luis: „Am Anfang bitte die Situation und Prüfungsfrage nennen, sonst sind die super.“ Ab sofort beginnt jede Folge so (zusammen max. ca. 5 s):
+1. **Satz 1 = Situation** (Jimmy ist ab Frame 1 im Bild, kein Vorspann): z. B. „Jimmy fährt zum Döner. Mama ruft an.“
+2. **Satz 2 = die Prüfungsfrage**, gesprochen und gleichzeitig als großer Text-Chip im Bild: „Prüfungsfrage: Darf Jimmy das Handy in die Hand nehmen?“ Formuliert als Ja/Nein- oder Wie-viel-Frage, die jeder sofort versteht. Der Chip bleibt danach klein oben unter der Leiste stehen (nicht über `top: 310px`), damit Leute, die später einsteigen, wissen, worum es geht.
+3. Erst danach startet die Eskalation. Das Quiz am Ende bleibt und greift genau diese Frage wieder auf.
+Das ältere Verbot „kein ‚Prüfungsfrage.‘“ aus dem Abschnitt VORSPANN gilt nur für eine leere Titelkarte – die Frage selbst wird jetzt immer am Anfang gesagt.
+
 ## 📈 RETENTION-FORMAT (Luis, 12.12. 19:10) – HAT VORRANG, gilt ab sofort
 Problem: Videos 60–90 s, geschaut nur 7–17 s → TikTok spielt nicht weiter aus. Ziel: Leute schauen bis zum Ende, schauen nochmal, kommentieren.
 - **Länge 30–45 s.** Keine Folge über 45 s.
