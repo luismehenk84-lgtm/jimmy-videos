@@ -1,0 +1,13 @@
+# Accounts (Stand 16.12.2026, 00:41)
+
+Jimmy und „Nur kurz…“ sind seit 16.12. eingestellt (Luis). Ihre täglichen Aufgaben sind deaktiviert.
+
+| Serie | TikTok (Metricool blogId) | Instagram (Windsor account) |
+|---|---|---|
+| Der Wischmann | @derwischmann – blogId 8751731 | @derwischmann – 17841440573967700 |
+| Der Zug, der nie ankommt | @derzugdernieankommt – blogId 8662907 | @derzugdernieankommt – 17841453819109194 |
+
+Instagram ist über Facebook-Login verbunden (beide Konten am selben Meta-Konto; Instagram-Login warf das jeweils andere raus).
+TikTok: persönliche Konten, in Metricool als Business verbunden.
+
+Wischmann-Konzept (Luis 16.12.): Die Geste („He.“ 👉, pff pff, großer Wisch, Pokerface) ist die Reaktion darauf, dass jemand „nicht richtig tickt“ (z. B. fährt total bescheuert) – nicht wie im Pilot als Zauber-Problemlöser.
