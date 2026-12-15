@@ -6,6 +6,7 @@ Jimmy und „Nur kurz…“ sind seit 16.12. eingestellt (Luis). Ihre täglichen
 |---|---|---|
 | Der Wischmann | @derwischmann – blogId 8751731 | @derwischmann – 17841440573967700 |
 | Der Zug, der nie ankommt | @derzugdernieankommt – blogId 8662907 | @derzugdernieankommt – 17841453819109194 |
+| Aufbauanleitung (2D) | @aufbauanleitung.teil1 – blogId 8946619 | @aufbauanleitung.teil1 – 17841463760232959 |
 
 Instagram ist über Facebook-Login verbunden (beide Konten am selben Meta-Konto; Instagram-Login warf das jeweils andere raus).
 TikTok: persönliche Konten, in Metricool als Business verbunden.
