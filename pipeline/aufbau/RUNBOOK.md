@@ -3,6 +3,13 @@
 Account: TikTok **@aufbauanleitung.teil1** (Metricool blogId **8946619**), Instagram **@aufbauanleitung.teil1** (Windsor account **17841463760232959**).
 Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **10:00** und **18:00** (beste Zeiten laut Metricool, Luis 16.12. 13:03) (Europe/Berlin). Jeder Lauf macht GENAU EINE Folge (= nächster „Teil“).
 
+## 🔥 LUIS 16.12. 13:39 – HAT VORRANG: VIEL VERRÜCKTER!
+„Es muss verrückter werden, es muss richtig abgehen, da will ich was sehen. Das war zu stumpf.“ Teil 1 fand er besser als die erste Version von Teil 2.
+- **In der ERSTEN SEKUNDE muss schon etwas passieren** (Schrank vibriert/brennt/hebt ab, Warnschild „NICHT LOSLASSEN“, Explosion). Kein ruhiger Einstieg.
+- Jede Folge eskaliert bis ins völlig Absurde: Weltall, Außerirdische, die Erde zerfällt, Zeitreise, Dinosaurier, Schrank wird Präsident … Klein anfangen (ein Anleitungsschritt), riesig enden.
+- Pro Schritt ein großes Bild-Ereignis (Explosion, Flug, Verwandlung) mit Shake + Effekt-Sound. Nicht nur Figuren, die rumstehen.
+- Vorlage für das Tempo: `teil02/` (v2, Weltall-Folge).
+
 ## Konzept
 2D im Stil einer echten Möbel-Anleitung (Strichmännchen ohne Gesicht, Seiten mit großen Schrittnummern, Symbole statt Mimik). Helmut liest die Anleitung sachlich vor, die Schritte werden immer absurder. Fortlaufend: Kleiderschrank **VERZWEIFELBORG**, 3.000 Schritte, Aufbauzeit laut Anleitung „20 Minuten“.
 - Länge **25–33 s**: Hook („Teil N. Schritt X: …“), 3–4 Schritte mit je einer absurden Wendung, Schluss „Noch <Zahl> Schritte. Bis morgen.“
@@ -37,7 +44,7 @@ Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **10:00** und **18:00** (bes
 
 ## Folgenliste
 - Teil 1 – aufbau01.mp4 – geplant 16.12.2026 16:00 (Jürgen im Karton, Schraube F ist ein Gefühl, 4.200 Teile, Bart 2039, Schrank 12 cm)
-- Teil 2 – aufbau02.mp4 – geplant 16.12.2026 21:00 (keine Wand B, Haus bauen, Schraube zu fest → alles dreht sich, Jürgen zieht mit Kommode aus; noch 2.989 Schritte)
+- Teil 2 – aufbau02b.mp4 – geplant 16.12.2026 18:00 (Schrank loslassen → fliegt als Rakete ins Weltall, Jürgen wohnt mit Außerirdischen darin, Schrank wackelt → Erde wackelt → Erde zerfällt in 4.200 Teile, Schraube F fehlt). Die alte, zu stumpfe Version (aufbau02.mp4) wurde verworfen.
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
