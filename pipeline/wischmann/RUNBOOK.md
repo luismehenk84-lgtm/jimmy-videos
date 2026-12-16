@@ -1,0 +1,53 @@
+# DIE WISCHMANN-DOKU – Runbook für automatische Folgen
+
+Account: TikTok **@derwischmann** (Metricool blogId **8751731**), Instagram **@derwischmann** (Windsor account **17841440573967700**).
+Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **18:00** und **22:00** (Europe/Berlin). Jeder automatische Lauf macht GENAU EINE Folge für seinen Slot.
+
+## Konzept (von Luis abgenommen, 16.12.)
+Helmut erzählt todernst wie in einer Tier-Doku über eine nervige **„Art“ Mensch** aus dem Alltag. Die Situation eskaliert absurd. „Doch dann…“ → Stille → **Wischmann macht die Geste** (die Pointe) → direkt danach machen **alle anderen im Bild die Geste gleichzeitig** (Massen-Geste) → Schlusssatz „Der/Die X. … (trockener Nachsatz)“.
+- Luis: „Der Joke muss drin sein“ – **der Fokus liegt auf der wiederkehrenden Geste.** Nicht als Zauber-Problemlöser (abgelehnt), sondern als Reaktion auf jemanden, der „nicht richtig tickt“.
+- Luis: „Es soll so richtig crazy gehen“ – **jede Folge braucht EINE völlig unrealistische Eskalation** (Beispiele: Zähler rast von 40 auf 100.000 Autos, ein Kreuzfahrtschiff steht im Stau, eine Riesenschnecke auf der linken Spur, die Schnecke macht die Geste mit ihren Fühlern).
+- Länge: **25–32 s** (Sprechtext ~45–55 Wörter + 5,6 s Pause für die Gesten).
+- Ende: Pill „Welche Art kommt als Nächstes? 👇“.
+- Art-Karte im ersten Drittel: Name, erfundener lateinischer Name, „LEBENSRAUM: … · …“.
+
+## DIE GESTE – nie ändern (siehe GESTE.md)
+Ton: **immer `pipeline/wischmann/geste_luis.wav`** (Luis' Originalstimme, 2,07 s). **KEIN Voice Changer** – Luis hat die KI-Version am 16.12. ausdrücklich abgelehnt.
+Animation: `gestureOn(p, t, g0, withProps)` aus `doku01-mittelspur/ep.js` unverändert übernehmen: „Hey“ + Arm/Daumen zur Seite (0–0,85 s), dann **flache Hand vorm Gesicht rechts-links-rechts-links** während „pff pfff“ (0,85–2,15 s), dann Arm runter, Pokerface.
+Wischmann: weißes Hemd, schwarze Weste, Brille, Schnauzer (`person({ shirt: '#f4f4f4', vest: '#222', pants: '#2a2a2a', glasses: true, stache: '#2a1d12', comb: '#1a1a1a', shoes: '#111' })`). Er steht IMMER irgendwo erhöht/daneben und schaut zu (Brücke, Balkon, Bahnsteig gegenüber …).
+
+## Ideen-Pool (der Reihe nach, Erledigtes in der Folgenliste streichen)
+1. Der Laut-Telefonierer (im Zug, Lautsprecher an) – Eskalation: ganzer Zug telefoniert mit, ein Orchester spielt Warteschleifenmusik
+2. Der Einkaufswagen-Stehenlasser – Eskalation: Wagen-Herde wandert über den Parkplatz, ein Wagen landet auf dem Mond
+3. Der Kassen-Portemonnaie-Sucher (merkt erst beim Bezahlen, dass er zahlen muss) – Eskalation: Schlange bis zur Landesgrenze
+4. Der Rolltreppen-Linksstehen-Bleiber – Eskalation: Rolltreppe 4 km lang, Leute campen
+5. Der Doppelparker (parkt quer über 2 Parkplätze) – Eskalation: parkt quer über 4 Parkplätze, einen Helikopterlandeplatz und ein Fußballfeld
+6. Der Sprachnachrichten-Romanschreiber (12-Minuten-Sprachnachricht) – Eskalation: Sprachnachricht dauert 3 Wochen, Hörbuch-Charts
+7. Der Bei-der-Landung-Aufsteher (Flugzeug) – Eskalation: steht schon beim Start, steht auf dem Flügel
+8. Der Sonntagmorgen-Rasenmäher – Eskalation: mäht um 6 Uhr den ganzen Stadtpark, Kühe applaudieren
+9. Der Bürgersteig-Nebeneinanderläufer (4 Leute, ganze Breite) – Eskalation: 400 Leute, Menschenkette bis Italien
+10. Der Fahrstuhl-Knopf-Dauerdrücker – Eskalation: Fahrstuhl fliegt durchs Dach
+11. Der Kino-Raschler – Eskalation: raschelt so laut, dass der Film anhält und der Schauspieler sich umdreht
+12. Der Gruppenchat-Nachts-um-3-Schreiber – Eskalation: 4.000 Nachrichten, das Handy schmilzt
+13. Der Blinker-Verweigerer (Kreisverkehr) – Eskalation: Kreisverkehr mit 60 Ausfahrten
+14. Der Mittelspur-Schleicher ✅ (Folge 01) · 15. Der Drängler ✅ (Folge 02)
+Neue Ideen: alltägliche nervige Typen, die JEDER kennt (Kommentar-Köder „Ich kenne genau so einen 😂“). Keine echten Personen, keine Gruppen/Herkunft/Alter als Witz.
+
+## Technik (Vorlagen: `doku01-mittelspur/` und `doku02-draengler/`)
+0. Setup wie `pipeline/RUNBOOK.md` Schritt 0 (Repo klonen, `cd pipeline/web && npm install`, Chrome/playwright/faster_whisper/scipy prüfen).
+1. `EP=/home/claude/wmNN`, `mkdir -p $EP/web`; `cp pipeline/wischmann/doku02-draengler/index.html $EP/web/` und im `.top`-Block „FOLGE NN“ + Artname eintragen.
+2. `$EP/script.py` (LINES = (szene, Untertitel, None)); Untertitel mit Ziffern („20 Zentimeter“, „100.000“).
+3. Stimme: ElevenLabs `creative_generate_speech`, model `eleven_v3`, voice_id `JiW03c2Gt43XNUQAumRP` (Helmut), **generations_count 1, NIE wiederholen**, Prompt beginnt mit `[ruhig, ehrfürchtig, wie ein Naturfilm-Erzähler]`, vor „Doch dann…“ `[flüsternd]`. Zahlen ausschreiben. Mit `creative_get_generations` die preview_url holen, `curl -o $EP/el_raw.mp3`.
+4. **Pause für die Gesten einfügen:** `tools/voice_prep.sh` auf el_raw (cp el_raw.mp3 el.mp3), Stille nach „Doch dann“ per RMS-Liste finden (siehe Verlauf: Schnitt mitten in die Stille), dann mit ffmpeg `atrim/anullsrc/concat` **5,6 s Stille einfügen** (Stimme NIE schneiden/beschleunigen). Danach `voice_prep.sh`, `transcribe.py`, `timing.py` neu.
+   GW (Wischmann-Geste) = Schnittpunkt + 0,35 s; GC (Massen-Geste) = GW + 2,35 s; Stimme setzt bei Schnitt + 5,6 s wieder ein.
+5. `$EP/ep.js` aus der Vorlage bauen (Autobahn-Welt, makeCar, gestureOn, Wischmann-Block wiederverwenden; neue Sets einfach halten). `tools/build_series.sh $EP 3d`.
+6. EINE Testbild-Runde (`shoot.py`, ~8 Frames, Kontaktabzug ansehen: ist jede Pointe im Bild? Verdeckt nichts die Gesichter?), Korrekturen, dann voll rendern (`render.py`).
+7. Ton: `mix.py` aus `doku02-draengler/` anpassen (GW/GC-Zeiten, Pad-Hüllkurve, Effekte), `geste_luis.wav` bei GW (0,6) und 7-fach verstimmt bei GC (0,26). Dann `tools/finish.sh $EP "/home/claude/out/Wischmann Doku NN <Art>.mp4"`.
+8. Video als `wm-dokuNN.mp4` ins Repo-Root, Quellen nach `pipeline/wischmann/dokuNN-<slug>/`, Folgenliste unten ergänzen, commit (Attributionszeilen der Sitzung), `git pull --rebase`, `git -c push.negotiate=true push`. Prüfen: `curl -sI https://raw.githubusercontent.com/luismehenk84-lgtm/jimmy-videos/main/wm-dokuNN.mp4` → 200.
+9. Posten: TikTok über Metricool `createScheduledPost` (blogId 8751731, Slot-Zeit; falls vorbei: jetzt + 3 Min; tiktokData.title Pflicht, **isAigc true**). Instagram über Windsor `instagram_create_video_post` (account 17841440573967700, **is_ai_generated true**, share_to_feed true) – wenn der Slot weniger als 10 Min entfernt ist, bis zur Slot-Zeit warten, sonst sofort posten.
+   Beschreibung: „Die Wischmann-Doku, Folge NN: der/die gemeine <Art>. <kurzer Witz + Emoji> Welche Art kommt als Nächstes? 👇“ + max. 5 Hashtags: `#wischmann` + 3 themenbezogene + `#comedy` (kein #fyp).
+10. Luis per SendUserMessage + SendUserFile: Titel, Video, wann/wo gepostet. Bei Fehler: ein Satz, was fehlte und was trotzdem gepostet wurde.
+
+## Folgenliste
+- 01 Der Mittelspur-Schleicher – wm-doku01.mp4 – geplant 16.12.2026 18:00
+- 02 Der Drängler – wm-doku02.mp4 – geplant 16.12.2026 22:00

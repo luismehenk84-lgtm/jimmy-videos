@@ -1,0 +1,40 @@
+# AUFBAUANLEITUNG – Runbook für automatische Folgen
+
+Account: TikTok **@aufbauanleitung.teil1** (Metricool blogId **8946619**), Instagram **@aufbauanleitung.teil1** (Windsor account **17841463760232959**).
+Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **16:00** und **21:00** (Europe/Berlin). Jeder Lauf macht GENAU EINE Folge (= nächster „Teil“).
+
+## Konzept
+2D im Stil einer echten Möbel-Anleitung (Strichmännchen ohne Gesicht, Seiten mit großen Schrittnummern, Symbole statt Mimik). Helmut liest die Anleitung sachlich vor, die Schritte werden immer absurder. Fortlaufend: Kleiderschrank **VERZWEIFELBORG**, 3.000 Schritte, Aufbauzeit laut Anleitung „20 Minuten“.
+- Länge **25–33 s**: Hook („Teil N. Schritt X: …“), 3–4 Schritte mit je einer absurden Wendung, Schluss „Noch <Zahl> Schritte. Bis morgen.“
+- Running Gags (weiterführen): **Jürgen** (wohnte im Karton, ist mit einer Kommode ausgezogen), **Schraube F** (fehlt immer, klebt am Rücken), der Bart des Monteurs wächst, Aufbauzeit-Leiste („GEPLANT: 20 MIN · BISHER: …“), Schritt-Zähler „SCHRITT n/3.000“.
+- Kommentar-Pill gegen Ende (Frage an Zuschauer), am Ende „🔧 TEIL N+1 MORGEN“.
+- Kein echtes Möbelhaus nennen, keine echten Produktnamen/Logos.
+
+## Ideen für die nächsten Teile
+- Schritt: „Legen Sie die Teile nach Größe sortiert aus.“ – Teile reichen bis zum Nachbarn / bis zum Horizont
+- „Ziehen Sie die Schutzfolie ab.“ – unter der Folie ist noch eine Folie … 400 Folien, darunter ein kleinerer Schrank
+- „Fragen Sie einen Freund um Hilfe.“ – der Freund ist auch nur eine Anleitung
+- „Drehen Sie den Schrank um 180°.“ – das Haus dreht sich mit
+- Jürgen kommt mit der Kommode zu Besuch, sie haben ein Nachttischchen bekommen
+- Bonus-Teil „Inbusschlüssel“ hat eine eigene Anleitung mit 800 Schritten
+- Schritt: „Lesen Sie die Anleitung.“ – die Anleitung ist auf Schwedisch rückwärts / als Tanz
+- Hotline-Schritt: Warteschleife bis Teil 40
+- Schraube F taucht auf – im Kühlschrank, in einer Zeitkapsel, auf dem Mond
+
+## Technik (Vorlage: `teil02/`)
+0. Setup wie `pipeline/RUNBOOK.md` Schritt 0.
+1. `EP=/home/claude/abNN`; `mkdir -p $EP/web`; `cp pipeline/aufbau/teilNN-1/index.html $EP/web/`, im `.top`-Block „TEIL N“ eintragen.
+2. `script.py` (LINES = (szene, Sprechtext mit ausgeschriebenen Zahlen, Untertitel mit Ziffern)).
+3. Stimme: `creative_generate_speech`, `eleven_v3`, voice_id `JiW03c2Gt43XNUQAumRP`, **generations_count 1, nie wiederholen**. preview_url → `$EP/el.mp3`.
+4. `tools/voice_prep.sh`, `transcribe.py`, `timing.py`.
+5. `ep.js` aus `teil02/ep.js` (Hilfsfunktionen man(), wardrobe(), page(), screw(), plank(), allen(), house(), kommode(), heart() wiederverwenden; neue Requisiten im gleichen Strich-Stil). `tools/build_series.sh $EP 2d`.
+6. EINE Testbild-Runde, dann `render.py`.
+7. Ton: `tools/mixlite.py $EP "pop:…;boom:…;wah:…;splash:…"`, `tools/finish.sh $EP "/home/claude/out/Aufbauanleitung Teil N.mp4"`.
+8. Video als `aufbauNN.mp4` ins Repo-Root, Quellen nach `pipeline/aufbau/teilNN/`, Folgenliste ergänzen, commit, pull --rebase, push, raw-URL prüfen.
+9. Posten: TikTok Metricool (blogId 8946619, title Pflicht, **isAigc true**); Instagram Windsor (account 17841463760232959, **is_ai_generated true**, share_to_feed true; Slot < 10 Min → warten, sonst sofort).
+   Beschreibung: „Teil N: <absurdester Schritt in einem Satz> 🔩 <Frage> 👇“ + max. 5 Hashtags: `#aufbauanleitung #möbel #diy #fail #comedy`.
+10. Luis per SendUserMessage + SendUserFile informieren.
+
+## Folgenliste
+- Teil 1 – aufbau01.mp4 – geplant 16.12.2026 16:00 (Jürgen im Karton, Schraube F ist ein Gefühl, 4.200 Teile, Bart 2039, Schrank 12 cm)
+- Teil 2 – aufbau02.mp4 – geplant 16.12.2026 21:00 (keine Wand B, Haus bauen, Schraube zu fest → alles dreht sich, Jürgen zieht mit Kommode aus; noch 2.989 Schritte)

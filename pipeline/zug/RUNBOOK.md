@@ -1,0 +1,41 @@
+# DER ZUG, DER NIE ANKOMMT – Runbook für automatische Folgen
+
+Account: TikTok **@derzugdernieankommt** (Metricool blogId **8662907**), Instagram **@derzugdernieankommt** (Windsor account **17841453819109194**).
+Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **13:00** und **19:30** (Europe/Berlin). Jeder automatische Lauf macht GENAU EINE Folge (= den nächsten „Tag“).
+
+## Konzept
+Fortlaufende Geschichte: Ein Fahrgast wartet auf Zug **404 Hamburg → München Hbf**. Jede Folge = nächster **Tag N**. Helmut spricht als Bahnsprecher „Durchsagen“, die immer absurder werden. 3D, **Vogelperspektive** (Modellbahn-Look, Luis' Lieblingsformat), ruhige Kamera.
+- Länge **20–30 s**: Hook („Tag N. Zug 404 nach München. …“), 2–3 Durchsagen mit je einer absurden Eskalation, „Neue Ankunftszeit: …“, „Morgen: Tag N+1.“
+- Kontinuität: Was in früheren Tagen passiert ist, bleibt (Kuh mit Anwalt, Fahrgast campt am Bahnsteig, 4-cm-Zug, er trägt den Zug zu Fuß …). Kurz daran anknüpfen, dann Neues.
+- Statusleiste oben: „🚆 ZUG 404 · HAMBURG → MÜNCHEN · STATUS: …“, Tag-Kasten rechts. Kommentar-Pill gegen Ende (z. B. „Würdest DU ihn tragen? 👇“), am Ende „🚆 MORGEN: TAG N+1“.
+- Kein echtes Bahnunternehmen nennen, keine Logos.
+
+## Ideen für die nächsten Tage (frei kombinierbar, absurd steigern)
+- Tag 3: Fahrgast kommt zu Fuß mit dem Mini-Zug an einem Bahnhof an – der Bahnhof fährt weg
+- Der Zug kommt – als Fax / in Einzelteilen per Post / als Hologramm
+- Schienenersatzverkehr: ein Esel / ein Bobbycar / ein Wal
+- Durchsage: „Der Zug wurde in Kanada gesichtet.“ – Fahrgast sieht ihn im Fernsehen
+- Die Kuh (mit Anwalt) übernimmt die Bahn, wird Zugchefin
+- Der Bahnsteig wird zum Wohngebiet, der Fahrgast bekommt eine Hausnummer
+- Ankunftszeit: „wenn der Mond günstig steht“, „nach der WM 2042“
+- Wagenreihung: Wagen 7 fährt voraus, der Rest folgt nächste Woche
+- Weiche verstellt: Zug fährt in ein Wohnzimmer
+Jeden Tag mindestens EIN Bild, das man screenshotten will.
+
+## Technik (Vorlage: `tag02/`, das ist die aktuelle Welt)
+0. Setup wie `pipeline/RUNBOOK.md` Schritt 0.
+1. `EP=/home/claude/zugNN`; `mkdir -p $EP/web`; `cp pipeline/zug/tagNN-1/{world.js,ep_head.js,ep_tail.js,index.html}` als Start; `index.html` → `$EP/web/`, `.q` im Top-Block auf „Tag N: <Untertitel>“.
+2. `script.py` (LINES = (szene, Sprechtext mit ausgeschriebenen Zahlen, Untertitel mit Ziffern oder None)).
+3. Stimme: ElevenLabs `creative_generate_speech`, `eleven_v3`, voice_id `JiW03c2Gt43XNUQAumRP`, **generations_count 1, nie wiederholen**. preview_url → `$EP/el.mp3`.
+4. `tools/voice_prep.sh $EP && python3 tools/transcribe.py $EP && python3 tools/timing.py $EP`; prüfen, dass jede Zeile `wt` hat.
+5. `ep_head.js` (Konstanten/Wortzeiten) + `world.js` (Welt, Zug, Figuren – nur erweitern) + `ep_tail.js` (Frame/Overlay) → `cat ep_head.js world.js ep_tail.js > ep.js`; `tools/build_series.sh $EP 3d`.
+6. EINE Testbild-Runde (`shoot.py`), Kamera so, dass der Gag im Bild ist und nichts (Anzeigetafel!) die Kamera verdeckt; dann `render.py`.
+7. Ton: `python3 tools/mixlite.py $EP "ding:<Durchsage-Starts>;wah:…;pop:…"`; `tools/finish.sh $EP "/home/claude/out/Der Zug der nie ankommt Tag N.mp4"`.
+8. Video als `zugNN.mp4` (zweistellig) ins Repo-Root, Quellen nach `pipeline/zug/tagNN/`, Folgenliste ergänzen, commit + `git pull --rebase` + `git -c push.negotiate=true push`; raw-URL prüfen (200).
+9. Posten: TikTok Metricool (blogId 8662907, Slot-Zeit bzw. jetzt + 3 Min, title Pflicht, **isAigc true**); Instagram Windsor `instagram_create_video_post` (account 17841453819109194, **is_ai_generated true**, share_to_feed true; Slot < 10 Min entfernt → warten, sonst sofort).
+   Beschreibung: „Tag N: <Hook in einem Satz> <Emoji> <Frage an die Zuschauer> 👇“ + max. 5 Hashtags: `#zug #bahn #verspätung #pendler #comedy` (einen davon durch ein Tagesthema ersetzen erlaubt).
+10. Luis per SendUserMessage + SendUserFile informieren.
+
+## Folgenliste
+- Tag 1 – zug01.mp4 – geplant 16.12.2026 13:00 (Kuh mit Anwalt, rückwärts bis Dänemark, Keks-Auktion, Lokführer gründet Familie, März 2028)
+- Tag 2 – zug02.mp4 – geplant 16.12.2026 19:30 (Zug ist 4 cm groß, Fahrgast trägt ihn zu Fuß, Ankunft Ostern)
