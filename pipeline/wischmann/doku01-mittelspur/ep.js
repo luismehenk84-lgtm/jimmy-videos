@@ -47,9 +47,11 @@ function gestureOn(p, t, g0, withProps) {
   const k = t - g0; if (withProps) { lips.visible = false; thumb.visible = false; }
   if (k < 0) return 'pre';
   if (k < 0.85) { if (withProps) thumb.visible = true; const e = ease((k - 0.02) / 0.2); p.arms[0].rotation.set(0, 0, -1.25 * e); p.head.rotation.y = -0.35 * e; return 'he'; }
-  if (k < 2.0) { const e = ease((k - 0.85) / 0.3); p.head.rotation.y = -0.35 * (1 - e); if (withProps) lips.visible = k > 1.05; p.arms[0].rotation.set(lerp(0, -2.55, e), 0, lerp(-1.25, -0.15, e)); return 'pff'; }
-  if (k < 2.4) { const u = (k - 2.0) / 0.4; if (u < 0.45) { const e = ease(u / 0.45); p.arms[0].rotation.set(lerp(-2.55, -2.2, e), 0, lerp(-0.15, 0.65, e)); } else { const e = ease((u - 0.45) / 0.55); p.arms[0].rotation.set(lerp(-2.2, -0.9, e), 0, lerp(0.65, 0.6, e)); } return 'wipe'; }
-  const e = ease((k - 2.4) / 0.35); p.arms[0].rotation.set(lerp(-0.9, 0, e), 0, lerp(0.6, 0, e)); return 'poker';
+  if (k < 2.15) { // flat hand up in front of the face, swinging right-left-right-left while whistling
+    const e = ease((k - 0.85) / 0.25); p.head.rotation.y = -0.35 * (1 - e); if (withProps) lips.visible = k > 1.05;
+    const sw = k > 1.1 ? Math.sin((k - 1.1) * 2 * Math.PI * 1.9) * 0.38 * clamp((2.1 - k) / 0.12) : 0;
+    p.arms[0].rotation.set(lerp(0, -1.95, e), lerp(0, -0.4, e), lerp(-1.25, 0.32, e) + sw); return 'wisch'; }
+    const e = ease((k - 2.15) / 0.35); p.arms[0].rotation.set(lerp(-1.95, 0, e), lerp(-0.4, 0, e), lerp(0.32, 0, e)); return 'poker';
 }
 
 // ================= FRAME =================
@@ -100,7 +102,7 @@ function ov(t) {
   if (t >= w(6, 4) && t < CUT.bridge) o.h.push(`<div class="tag" style="left:380px;top:930px;font-size:34px">😊👋 „Hallo!“</div>`);
   for (const g of [GW, GC]) {
     if (t >= g + 0.1 && t < g + 0.85) o.h.push(`<div class="gest" style="transform:translateX(-50%) scale(${eob((t - g - 0.1) / 0.2)})">„HEY.“ 👉</div>`);
-    if (t >= g + 1.15 && t < g + 2.0) o.h.push(`<div class="gest" style="transform:translateX(-50%)">pff pfff</div>`);
+    if (t >= g + 1.15 && t < g + 2.0) o.h.push(`<div class="gest" style="transform:translateX(-50%)">pff pfff ✋↔️</div>`);
   }
   if (t >= TOT - 2.6) o.h.push(`<div class="pillx" style="top:1060px;transform:scale(${eob((t - TOT + 2.6) / 0.3)})">Welche Art kommt als Nächstes? 👇</div>`);
   finishOverlay(t, o, [w(2, 0), w(5, 0), w(6, 0), CUT.bridge, CUT.crowd, CUT.after], []);
