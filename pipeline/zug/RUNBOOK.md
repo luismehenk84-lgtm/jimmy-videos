@@ -1,7 +1,7 @@
 # DER ZUG, DER NIE ANKOMMT – Runbook für automatische Folgen
 
 Account: TikTok **@derzugdernieankommt** (Metricool blogId **8662907**), Instagram **@derzugdernieankommt** (Windsor account **17841453819109194**).
-Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **13:00** und **19:30** (Europe/Berlin). Jeder automatische Lauf macht GENAU EINE Folge (= den nächsten „Tag“).
+Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **10:00** und **18:00** (beste Zeiten laut Metricool, Luis 16.12. 13:03) (Europe/Berlin). Jeder automatische Lauf macht GENAU EINE Folge (= den nächsten „Tag“).
 
 ## Konzept
 Fortlaufende Geschichte: Ein Fahrgast wartet auf Zug **404 Hamburg → München Hbf**. Jede Folge = nächster **Tag N**. Helmut spricht als Bahnsprecher „Durchsagen“, die immer absurder werden. 3D, **Vogelperspektive** (Modellbahn-Look, Luis' Lieblingsformat), ruhige Kamera.
@@ -39,3 +39,6 @@ Jeden Tag mindestens EIN Bild, das man screenshotten will.
 ## Folgenliste
 - Tag 1 – zug01.mp4 – geplant 16.12.2026 13:00 (Kuh mit Anwalt, rückwärts bis Dänemark, Keks-Auktion, Lokführer gründet Familie, März 2028)
 - Tag 2 – zug02.mp4 – geplant 16.12.2026 19:30 (Zug ist 4 cm groß, Fahrgast trägt ihn zu Fuß, Ankunft Ostern)
+
+## Instagram-Planung
+Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.

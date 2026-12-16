@@ -1,7 +1,7 @@
 # AUFBAUANLEITUNG – Runbook für automatische Folgen
 
 Account: TikTok **@aufbauanleitung.teil1** (Metricool blogId **8946619**), Instagram **@aufbauanleitung.teil1** (Windsor account **17841463760232959**).
-Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **16:00** und **21:00** (Europe/Berlin). Jeder Lauf macht GENAU EINE Folge (= nächster „Teil“).
+Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **10:00** und **18:00** (beste Zeiten laut Metricool, Luis 16.12. 13:03) (Europe/Berlin). Jeder Lauf macht GENAU EINE Folge (= nächster „Teil“).
 
 ## Konzept
 2D im Stil einer echten Möbel-Anleitung (Strichmännchen ohne Gesicht, Seiten mit großen Schrittnummern, Symbole statt Mimik). Helmut liest die Anleitung sachlich vor, die Schritte werden immer absurder. Fortlaufend: Kleiderschrank **VERZWEIFELBORG**, 3.000 Schritte, Aufbauzeit laut Anleitung „20 Minuten“.
@@ -38,3 +38,6 @@ Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **16:00** und **21:00** (Eur
 ## Folgenliste
 - Teil 1 – aufbau01.mp4 – geplant 16.12.2026 16:00 (Jürgen im Karton, Schraube F ist ein Gefühl, 4.200 Teile, Bart 2039, Schrank 12 cm)
 - Teil 2 – aufbau02.mp4 – geplant 16.12.2026 21:00 (keine Wand B, Haus bauen, Schraube zu fest → alles dreht sich, Jürgen zieht mit Kommode aus; noch 2.989 Schritte)
+
+## Instagram-Planung
+Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.

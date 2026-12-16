@@ -1,7 +1,7 @@
 # DIE WISCHMANN-DOKU – Runbook für automatische Folgen
 
 Account: TikTok **@derwischmann** (Metricool blogId **8751731**), Instagram **@derwischmann** (Windsor account **17841440573967700**).
-Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **18:00** und **22:00** (Europe/Berlin). Jeder automatische Lauf macht GENAU EINE Folge für seinen Slot.
+Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **10:00** und **18:00** (beste Zeiten laut Metricool, Luis 16.12. 13:03) (Europe/Berlin). Jeder automatische Lauf macht GENAU EINE Folge für seinen Slot.
 
 ## Konzept (von Luis abgenommen, 16.12.)
 Helmut erzählt todernst wie in einer Tier-Doku über eine nervige **„Art“ Mensch** aus dem Alltag. Die Situation eskaliert absurd. „Doch dann…“ → Stille → **Wischmann macht die Geste** (die Pointe) → direkt danach machen **alle anderen im Bild die Geste gleichzeitig** (Massen-Geste) → Schlusssatz „Der/Die X. … (trockener Nachsatz)“.
@@ -51,3 +51,6 @@ Neue Ideen: alltägliche nervige Typen, die JEDER kennt (Kommentar-Köder „Ich
 ## Folgenliste
 - 01 Der Mittelspur-Schleicher – wm-doku01.mp4 – geplant 16.12.2026 18:00
 - 02 Der Drängler – wm-doku02.mp4 – geplant 16.12.2026 22:00
+
+## Instagram-Planung
+Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
