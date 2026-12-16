@@ -12,3 +12,9 @@ Instagram ist über Facebook-Login verbunden (beide Konten am selben Meta-Konto;
 TikTok: persönliche Konten, in Metricool als Business verbunden.
 
 Wischmann-Konzept (Luis 16.12.): Die Geste („He.“ 👉, pff pff, großer Wisch, Pokerface) ist die Reaktion darauf, dass jemand „nicht richtig tickt“ (z. B. fährt total bescheuert) – nicht wie im Pilot als Zauber-Problemlöser.
+
+## Ideen für später (Luis 16.12.)
+- „Brainrot-Erklärvideos“: Lernvideo-Kanal, der völlig absurde/sinnlose Alltagsdinge todernst erklärt – oder Parodien von Sicherheitsschulungen/Unterweisungen. Gleiche DNA wie die Aufbauanleitung (bekanntes Erklärformat, das eskaliert). Erst angehen, wenn einer der drei aktuellen Accounts läuft.
+
+## Posting-Takt (Luis 16.12.)
+Erste 7–10 Tage: 2 Videos pro Tag pro Account, mind. 4 h Abstand. Zug und Aufbauanleitung ab Folge 2 kürzer (20–30 s). Danach nach Zahlen entscheiden.
