@@ -12,7 +12,7 @@ Tm=lambda d: np.arange(int(d*sr))/sr
 def honk(d,f=420):
     t=Tm(d); s=signal.square(2*np.pi*f*t)*0.5+signal.square(2*np.pi*f*1.26*t)*0.5; return bp(s,300,3000)*np.minimum(1,t*60)*np.minimum(1,(d-t)*40)
 for i in range(14): add(honk(0.15+rng.random()*0.4, 360+rng.random()*200), 12.9+rng.random()*5.0, 0.07)
-lsr,lu=rd('/home/claude/jimmy-videos/pipeline/wischmann/geste_ki.wav')
+lsr,lu=rd('/home/claude/jimmy-videos/pipeline/wischmann/geste_luis.wav')
 if lsr!=sr: lu=signal.resample(lu,int(len(lu)*sr/lsr))
 add(lu,19.8,0.6)
 # ship horn in the jam
