@@ -33,6 +33,17 @@ const opa = person({ shirt: '#c8b38a', pants: '#555', cap: '#6a5a44', glasses: t
 const Q = []; const QC = ['#e3262f', '#1d6fd0', '#ffd21a', '#2f9a4a', '#f08a2a', '#7a3ab0', '#222', '#e8e8e8'];
 for (let i = 0; i < 26; i++) { const laneZ = i % 2 ? -4 : 0; const x = laneZ === 0 ? -7 - Math.floor(i / 2) * 6.2 : -10 - Math.floor(i / 2) * 6.2; const c = makeCar(QC[i % QC.length], true); c.position.set(x, 0, laneZ); const p = person({ shirt: QC[(i + 3) % QC.length], pants: '#333', comb: ['#3a2a1c', '#111', '#c9a06a', '#888'][i % 4], glasses: i % 3 === 0, stache: i % 4 === 1 ? '#3a2a1c' : null }); c.add(p.g); p.g.rotation.order = 'YXZ'; Q.push({ c, p, x, z: laneZ, ph: rnd(i) }); }
 
+
+// ---------- ESCALATION: 100.000 cars + a cruise ship in the jam ----------
+const FAR = new THREE.InstancedMesh(new THREE.BoxGeometry(4, 1.3, 1.8), new THREE.MeshStandardMaterial({ roughness: 0.6 }), 1400); scene.add(FAR);
+{ const m = new THREE.Matrix4(); let n = 0; for (const z of [0, -4]) for (let i = 0; i < 700; i++) { const x = (z === 0 ? -95 : -98) - i * 6.2; m.makeTranslation(x, 0.65, z); FAR.setMatrixAt(n, m); FAR.setColorAt(n, new THREE.Color(QC[(i * 7 + (z ? 3 : 0)) % QC.length])); n++; } FAR.instanceMatrix.needsUpdate = true; FAR.instanceColor.needsUpdate = true; }
+const ship = new THREE.Group(); scene.add(ship); ship.position.set(-62, 0, -5.5);
+box(44, 6, 9, mat('#f4f4f4'), 0, 3.4, 0, ship); box(44, 1.6, 9.1, mat('#1d3f8f'), 0, 1.0, 0, ship); box(26, 3, 7.4, mat('#ffffff'), -4, 7.9, 0, ship); box(14, 2.4, 6, mat('#eef2f6'), -6, 10.6, 0, ship);
+cyl(1.2, 1.4, 4, mat('#e3262f'), -14, 13.2, 0, ship, 14); for (let i = 0; i < 10; i++) box(1.0, 0.7, 0.05, mat('#1c2a3a'), -16 + i * 2.6, 4.6, 4.55, ship);
+const shipName = canvasTex(512, 96, (g, w2, h) => { g.fillStyle = '#fff'; g.fillRect(0, 0, w2, h); g.fillStyle = '#1d3f8f'; g.font = '900 62px IN'; g.textAlign = 'center'; g.fillText('MS MITTELSPUR', w2 / 2, 72); }); plane(14, 2.6, shipName, 6, 2.6, 4.56, 0, ship);
+for (const x of [-21, 21]) for (const z of [-3.2, 3.2]) { const wl = cyl(1.0, 1.0, 0.8, mat('#111'), x, 0.9, z, ship, 12); wl.rotation.x = Math.PI / 2; }
+const pax = []; for (let i = 0; i < 8; i++) { const p = person({ shirt: QC[(i + 2) % QC.length], pants: '#333', comb: ['#3a2a1c', '#c9a06a', '#111'][i % 3], cap: i === 0 ? '#ffffff' : null, stache: i === 0 ? '#ddd' : null }); ship.add(p.g); p.g.rotation.order = 'YXZ'; pax.push({ p, x: 10 + (i % 4) * 2.6, z: i < 4 ? 1.6 : -1.6, ph: rnd(i + 40) }); }
+
 // ---------- Wischmann on the bridge ----------
 const wm = person({ shirt: '#f4f4f4', vest: '#222', pants: '#2a2a2a', glasses: true, stache: '#2a1d12', comb: '#1a1a1a', shoes: '#111' });
 wm.g.rotation.order = 'YXZ';
@@ -76,16 +87,21 @@ function frame(t) {
     q.c.lights.forEach(l => l.material.emissiveIntensity = angry && Math.floor(t * 5 + q.ph * 4) % 2 === 0 ? 3 : 0.4);
     if (t >= CUT.crowd) { q.p.arms[1].rotation.set(-1.3, 0, 0); q.p.arms[0].rotation.set(0, 0, 0); gestureOn(q.p, t, GC + q.ph * 0.06, false); }
   });
+  // ship passengers (deck at y≈9.4) – they join the crowd gesture
+  ship.position.y = Math.sin(t * 1.3) * 0.05;
+  pax.forEach((q, i) => { stand(q.p, q.x, q.z, 0.55); q.p.g.position.y = 6.4; if (t >= CUT.crowd) gestureOn(q.p, t, GC + q.ph * 0.06, false); else if (t > w(5, 0) && t < CUT.bridge) q.p.arms[1].rotation.set(0, 0, 2.6 + Math.sin(t * 11 + i) * 0.3); });
+  scene.fog.far = t > w(5, 0) && t < w(6, 0) ? 2600 : 200; scene.fog.near = t > w(5, 0) && t < w(6, 0) ? 300 : 60;
   // Wischmann
   wm.g.visible = t >= CUT.bridge; stand(wm, WP.x, WP.z, wmFace, t >= CUT.bridge); wm.g.position.y = WP.y;
   const gs = gestureOn(wm, t, GW, true);
   // ---------- camera ----------
   if (t < w(2, 0) - 0.05) shot(t, [[0, [-26, 13, 30], [-1, 0.6, 0], 24], [w(2, 0), [-20, 11, 27], [0, 0.6, 0], 22]]);
   else if (t < w(5, 0) - 0.05) shot(t, [[w(2, 0), [6, 2.4, 11.5], [-0.3, 1.0, 1.2], 36], [w(5, 0), [4.5, 2.5, 11.5], [-1.0, 1.0, 1.2], 38]]);
-  else if (t < w(6, 0) - 0.05) shot(t, [[w(5, 0), [9, 6, 13], [-12, 0.6, -1], 50], [w(6, 0), [10, 11, 16], [-22, 0.4, -2], 52]]);
+  else if (t < w(6, 0) - 0.05) shot(t, [[w(5, 0), [9, 6, 13], [-12, 0.6, -1], 50], [w(5, 2), [12, 14, 22], [-40, 2, -3], 52], [w(6, 0), [60, 150, 190], [-420, 0, -3], 55]]);
   else if (t < CUT.bridge) shot(t, [[w(6, 0), [4.6, 3.3, 5.4], [-0.4, 1.2, 0], 32], [CUT.bridge, [4.3, 3.2, 5.1], [-0.4, 1.25, 0], 30]]);
   else if (t < CUT.crowd) shot(t, [[CUT.bridge, [CAMB.x - 4, CAMB.y + 0.6, CAMB.z + 1.5], [WP.x, WP.y + 1.0, WP.z], 30], [GW - 0.3, [CAMB.x, CAMB.y, CAMB.z], [WP.x, WP.y + 1.0, WP.z], 24], [CUT.crowd, [CAMB.x + 1.5, CAMB.y, CAMB.z - 0.5], [WP.x, WP.y + 1.1, WP.z], 20]]);
-  else if (t < CUT.after) shot(t, [[CUT.crowd, [-4.2, 2.9, 2.6], [-14, 1.5, -1.6], 44], [CUT.after, [-4.6, 3.1, 2.9], [-15, 1.4, -1.6], 46]]);
+  else if (t < GC + 1.05) shot(t, [[CUT.crowd, [-4.2, 2.9, 2.6], [-14, 1.5, -1.6], 44], [GC + 1.05, [-4.4, 3.0, 2.8], [-14.5, 1.45, -1.6], 45]]);
+  else if (t < CUT.after) shot(t, [[GC + 1.05, [-40, 9.2, 7.5], [-47.5, 7.6, -5.5], 46], [CUT.after, [-40.5, 9.0, 7.0], [-47.5, 7.7, -5.5], 44]]);
   else shot(t, [[CUT.after, [4.6, 3.3, 5.4], [-0.4, 1.2, 0], 32], [27.2, [4.4, 3.2, 5.2], [-0.4, 1.25, 0], 30], [TOT, [-22, 15, 28], [2, 0.6, 0], 26]]);
   ov(t, gs); renderer.render(scene, camera);
 }
@@ -98,12 +114,13 @@ function ov(t) {
   if (t >= w(2, 2) && t < w(3, 0)) o.h.push(`<div class="tag" style="left:60px;top:930px;font-size:40px">🐢 90 km/h</div>`);
   if (t >= w(3, 2) && t < w(4, 1) + 0.6) o.h.push(`<div class="tag" style="left:330px;top:1060px;font-size:40px;background:#2f9a4a;color:#fff">⬅ FREI</div>`);
   if (t >= w(4, 1) && t < w(5, 0)) o.h.push(`<div class="tag" style="left:60px;top:930px;font-size:40px">📅 seit 2009</div>`);
-  if (t >= w(5, 2) && t < w(6, 0)) o.h.push(`<div class="tag" style="left:60px;top:930px;font-size:40px;background:#e3262f;color:#fff">🚗 ×40</div>`);
+  if (t >= w(5, 2) && t < w(6, 0)) { const k = clamp((t - w(5, 2) - 0.5) / 1.4); const n = Math.round(40 + (100000 - 40) * k * k); o.h.push(`<div class="tag" style="left:60px;top:930px;font-size:44px;background:#e3262f;color:#fff">🚗 ×${n.toLocaleString('de-DE')}</div>`); if (t > w(5, 2) + 1.2) o.h.push(`<div class="tag" style="left:60px;top:1010px;font-size:34px">+ 1 Kreuzfahrtschiff 🚢</div>`); }
   if (t >= w(6, 4) && t < CUT.bridge) o.h.push(`<div class="tag" style="left:380px;top:930px;font-size:34px">😊👋 „Hallo!“</div>`);
   for (const g of [GW, GC]) {
     if (t >= g + 0.1 && t < g + 0.85) o.h.push(`<div class="gest" style="transform:translateX(-50%) scale(${eob((t - g - 0.1) / 0.2)})">„HEY.“ 👉</div>`);
     if (t >= g + 1.15 && t < g + 2.0) o.h.push(`<div class="gest" style="transform:translateX(-50%)">pff pfff ✋↔️</div>`);
   }
+  if (t >= GC + 1.05 && t < CUT.after) o.h.push(`<div class="tag" style="left:150px;top:420px;font-size:32px">🚢 an Deck der MS Mittelspur</div>`);
   if (t >= TOT - 2.6) o.h.push(`<div class="pillx" style="top:1060px;transform:scale(${eob((t - TOT + 2.6) / 0.3)})">Welche Art kommt als Nächstes? 👇</div>`);
   finishOverlay(t, o, [w(2, 0), w(5, 0), w(6, 0), CUT.bridge, CUT.crowd, CUT.after], []);
 }
