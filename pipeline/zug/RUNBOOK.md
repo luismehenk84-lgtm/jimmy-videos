@@ -38,7 +38,8 @@ Jeden Tag mindestens EIN Bild, das man screenshotten will.
 ## Folgenliste
 - Tag 1 – zug01.mp4 – geplant 16.12.2026 13:00 (Kuh mit Anwalt, rückwärts bis Dänemark, Keks-Auktion, Lokführer gründet Familie, März 2028)
 - Tag 2 – zug02.mp4 – geplant 16.12.2026 19:30 (Zug ist 4 cm groß, Fahrgast trägt ihn zu Fuß, Ankunft Ostern)
-- Tag 3 – zug03.mp4 – geplant 17.12.2026 10:00 (Fahrgast trägt den 4-cm-Zug bis Kassel, Bahnhof Kassel fährt auf Rädern ohne ihn ab – Kuh mit Anwalt fährt mit, Schienenersatzverkehr: ein Wal auf Flachwagen, Ankunft Pfingsten, Wal hält an jedem Teich und bläst Fontäne). Vorlage jetzt `tag03/` (mini-Zug steht in world.js)
+- Tag 3 – zug03.mp4 – geplant 17.12.2026 10:00 (Fahrgast trägt den 4-cm-Zug bis Kassel, Bahnhof Kassel fährt auf Rädern ohne ihn ab – Kuh mit Anwalt fährt mit, Schienenersatzverkehr: ein Wal auf Flachwagen, Ankunft Pfingsten, Wal hält an jedem Teich und bläst Fontäne). 
+- Tag 4 – zug04.mp4 – geplant 17.12.2026 18:00 (Fahrgast reitet auf dem Ersatzverkehr-Wal, Weichenstörung → Wal kracht durch die Wand ins Wohnzimmer einer Familie (Sofa, Opa im Sessel, alle schauen ungerührt weiter fern), Durchsage: der Zug in seinen Armen ist nur ein Modell 1:87, der echte Zug 404 wurde in Kanada gesichtet (live im TV, mit Elch), Ankunft: „wenn der Mond günstig steht“ (Mond mit SALE-Preisschild 2,99 €), Wal bläst Fontäne im Wohnzimmer). Wal steht jetzt im Wohnzimmer bei x=19.5. Vorlage jetzt `tag04/`
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
