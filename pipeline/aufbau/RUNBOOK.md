@@ -45,6 +45,7 @@ Posting (Luis, 16.12.): **2 Folgen pro Tag**, Slots **10:00** und **18:00** (bes
 ## Folgenliste
 - Teil 1 – aufbau01.mp4 – geplant 16.12.2026 16:00 (Jürgen im Karton, Schraube F ist ein Gefühl, 4.200 Teile, Bart 2039, Schrank 12 cm)
 - Teil 2 – aufbau02b.mp4 – geplant 16.12.2026 18:00 (Schrank loslassen → fliegt als Rakete ins Weltall, Jürgen wohnt mit Außerirdischen darin, Schrank wackelt → Erde wackelt → Erde zerfällt in 4.200 Teile, Schraube F fehlt). Die alte, zu stumpfe Version (aufbau02.mp4) wurde verworfen.
+- Teil 3 – aufbau03.mp4 – geplant 17.12.2026 10:00 (Schritte 11–13: Erde aus 4.200 Teilen wieder zusammengebaut → jetzt eckig mit zwei Türen, „Platz für 8 Mrd. Jacken“; Schutzfolie ab → darunter eingeschweißte Dinosaurier, MHD 66 Mio. J. v. Chr.; Hilfe holen → Jürgen kommt auf der Kommode geflogen, Kind = Nachttisch; noch 2.987 Schritte; Schraube F fehlt weiter). Stimme 35 s → Video 36 s (leicht über Ziel).
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
