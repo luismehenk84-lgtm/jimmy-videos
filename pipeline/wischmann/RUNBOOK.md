@@ -17,7 +17,7 @@ Animation: `gestureOn(p, t, g0, withProps)` aus `doku01-mittelspur/ep.js` unver�
 Wischmann: weißes Hemd, schwarze Weste, Brille, Schnauzer (`person({ shirt: '#f4f4f4', vest: '#222', pants: '#2a2a2a', glasses: true, stache: '#2a1d12', comb: '#1a1a1a', shoes: '#111' })`). Er steht IMMER irgendwo erhöht/daneben und schaut zu (Brücke, Balkon, Bahnsteig gegenüber …).
 
 ## Ideen-Pool (der Reihe nach, Erledigtes in der Folgenliste streichen)
-1. Der Laut-Telefonierer (im Zug, Lautsprecher an) – Eskalation: ganzer Zug telefoniert mit, ein Orchester spielt Warteschleifenmusik
+1. ~~Der Laut-Telefonierer~~ ✅ (Folge 03)
 2. Der Einkaufswagen-Stehenlasser – Eskalation: Wagen-Herde wandert über den Parkplatz, ein Wagen landet auf dem Mond
 3. Der Kassen-Portemonnaie-Sucher (merkt erst beim Bezahlen, dass er zahlen muss) – Eskalation: Schlange bis zur Landesgrenze
 4. Der Rolltreppen-Linksstehen-Bleiber – Eskalation: Rolltreppe 4 km lang, Leute campen
@@ -51,6 +51,7 @@ Neue Ideen: alltägliche nervige Typen, die JEDER kennt (Kommentar-Köder „Ich
 ## Folgenliste
 - 01 Der Mittelspur-Schleicher – wm-doku01.mp4 – geplant 16.12.2026 18:00
 - 02 Der Drängler – wm-doku02.mp4 – geplant 16.12.2026 22:00
+- 03 Der Laut-Telefonierer – wm-doku03.mp4 – TikTok geplant 17.12.2026 10:00, Instagram 17.12. ~09:15 (Zug, Orchester steigt zu, Wischmann auf dem Bahnsteig; 37 s – Stimme ohne Gesten-Pause schon 30,6 s)
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
