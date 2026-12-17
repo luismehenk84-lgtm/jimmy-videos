@@ -18,7 +18,7 @@ Wischmann: weißes Hemd, schwarze Weste, Brille, Schnauzer (`person({ shirt: '#f
 
 ## Ideen-Pool (der Reihe nach, Erledigtes in der Folgenliste streichen)
 1. ~~Der Laut-Telefonierer~~ ✅ (Folge 03)
-2. Der Einkaufswagen-Stehenlasser – Eskalation: Wagen-Herde wandert über den Parkplatz, ein Wagen landet auf dem Mond
+2. ~~Der Einkaufswagen-Stehenlasser~~ ✅ (Folge 04) – Eskalation: Wagen-Herde wandert über den Parkplatz, ein Wagen landet auf dem Mond
 3. Der Kassen-Portemonnaie-Sucher (merkt erst beim Bezahlen, dass er zahlen muss) – Eskalation: Schlange bis zur Landesgrenze
 4. Der Rolltreppen-Linksstehen-Bleiber – Eskalation: Rolltreppe 4 km lang, Leute campen
 5. Der Doppelparker (parkt quer über 2 Parkplätze) – Eskalation: parkt quer über 4 Parkplätze, einen Helikopterlandeplatz und ein Fußballfeld
@@ -52,6 +52,7 @@ Neue Ideen: alltägliche nervige Typen, die JEDER kennt (Kommentar-Köder „Ich
 - 01 Der Mittelspur-Schleicher – wm-doku01.mp4 – geplant 16.12.2026 18:00
 - 02 Der Drängler – wm-doku02.mp4 – geplant 16.12.2026 22:00
 - 03 Der Laut-Telefonierer – wm-doku03.mp4 – TikTok geplant 17.12.2026 10:00, Instagram 17.12. ~09:15 (Zug, Orchester steigt zu, Wischmann auf dem Bahnsteig; 37 s – Stimme ohne Gesten-Pause schon 30,6 s)
+- 04 Der Einkaufswagen-Stehenlasser – wm-doku04.mp4 – TikTok geplant 17.12.2026 18:00, Instagram 17.12. via Windsor (Supermarkt-Parkplatz, 400 Wagen wandern nach Süden, einer landet auf dem Mond, Wischmann auf der Laderampe, Schluss: er holt seinen Euro auf dem Mond ab; 30,8 s – ~36 Wörter passen gut)
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
