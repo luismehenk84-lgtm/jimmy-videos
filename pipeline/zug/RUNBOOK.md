@@ -11,7 +11,6 @@ Fortlaufende Geschichte: Ein Fahrgast wartet auf Zug **404 Hamburg → München 
 - Kein echtes Bahnunternehmen nennen, keine Logos.
 
 ## Ideen für die nächsten Tage (frei kombinierbar, absurd steigern)
-- Tag 3: Fahrgast kommt zu Fuß mit dem Mini-Zug an einem Bahnhof an – der Bahnhof fährt weg
 - Der Zug kommt – als Fax / in Einzelteilen per Post / als Hologramm
 - Schienenersatzverkehr: ein Esel / ein Bobbycar / ein Wal
 - Durchsage: „Der Zug wurde in Kanada gesichtet.“ – Fahrgast sieht ihn im Fernsehen
@@ -22,7 +21,7 @@ Fortlaufende Geschichte: Ein Fahrgast wartet auf Zug **404 Hamburg → München 
 - Weiche verstellt: Zug fährt in ein Wohnzimmer
 Jeden Tag mindestens EIN Bild, das man screenshotten will.
 
-## Technik (Vorlage: `tag02/`, das ist die aktuelle Welt)
+## Technik (Vorlage: letzter `tagNN/`, das ist die aktuelle Welt)
 0. Setup wie `pipeline/RUNBOOK.md` Schritt 0.
 1. `EP=/home/claude/zugNN`; `mkdir -p $EP/web`; `cp pipeline/zug/tagNN-1/{world.js,ep_head.js,ep_tail.js,index.html}` als Start; `index.html` → `$EP/web/`, `.q` im Top-Block auf „Tag N: <Untertitel>“.
 2. `script.py` (LINES = (szene, Sprechtext mit ausgeschriebenen Zahlen, Untertitel mit Ziffern oder None)).
@@ -39,6 +38,7 @@ Jeden Tag mindestens EIN Bild, das man screenshotten will.
 ## Folgenliste
 - Tag 1 – zug01.mp4 – geplant 16.12.2026 13:00 (Kuh mit Anwalt, rückwärts bis Dänemark, Keks-Auktion, Lokführer gründet Familie, März 2028)
 - Tag 2 – zug02.mp4 – geplant 16.12.2026 19:30 (Zug ist 4 cm groß, Fahrgast trägt ihn zu Fuß, Ankunft Ostern)
+- Tag 3 – zug03.mp4 – geplant 17.12.2026 10:00 (Fahrgast trägt den 4-cm-Zug bis Kassel, Bahnhof Kassel fährt auf Rädern ohne ihn ab – Kuh mit Anwalt fährt mit, Schienenersatzverkehr: ein Wal auf Flachwagen, Ankunft Pfingsten, Wal hält an jedem Teich und bläst Fontäne). Vorlage jetzt `tag03/` (mini-Zug steht in world.js)
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
