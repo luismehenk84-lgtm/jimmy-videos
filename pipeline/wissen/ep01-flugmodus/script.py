@@ -1,0 +1,15 @@
+LINES = [
+ ('a', 'Warum muss dein Handy im Flugzeug in den Flugmodus?', None),
+ ('a', 'Abstürzen wird das Flugzeug deswegen nicht.', None),
+ ('a', 'Der echte Grund ist ein anderer.', None),
+ ('b', 'Ohne Netz sucht dein Handy ständig nach Funkmasten, und zwar mit voller Sendeleistung.', None),
+ ('c', 'Beim Start und bei der Landung erreicht es die Masten am Boden wieder.', None),
+ ('c', 'Dann sendet es kurze, starke Funksignale.', None),
+ ('d', 'Die können in den Headsets der Piloten als Brummen landen.', None),
+ ('d', 'Wie eine Mücke im Ohr.', None),
+ ('d', 'Und das genau dann, wenn der Tower Anweisungen durchgibt.', None),
+ ('e', 'Ein Handy ist kein Problem.', None),
+ ('e', 'Aber 100 Handys gleichzeitig?', None),
+ ('f', 'Deshalb: Flugmodus.', None),
+ ('f', 'Er schont übrigens auch deinen Akku.', None),
+]
