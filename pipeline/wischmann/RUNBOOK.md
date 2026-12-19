@@ -21,7 +21,7 @@ Wischmann: weißes Hemd, schwarze Weste, Brille, Schnauzer (`person({ shirt: '#f
 2. ~~Der Einkaufswagen-Stehenlasser~~ ✅ (Folge 04) – Eskalation: Wagen-Herde wandert über den Parkplatz, ein Wagen landet auf dem Mond
 3. ~~Der Kassen-Portemonnaie-Sucher~~ ✅ (Folge 05)
 4. ~~Der Rolltreppen-Linksstehen-Bleiber~~ ✅ (Folge 06)
-5. Der Doppelparker (parkt quer über 2 Parkplätze) – Eskalation: parkt quer über 4 Parkplätze, einen Helikopterlandeplatz und ein Fußballfeld
+5. ~~Der Doppelparker~~ ✅ (Folge 07)
 6. Der Sprachnachrichten-Romanschreiber (12-Minuten-Sprachnachricht) – Eskalation: Sprachnachricht dauert 3 Wochen, Hörbuch-Charts
 7. Der Bei-der-Landung-Aufsteher (Flugzeug) – Eskalation: steht schon beim Start, steht auf dem Flügel
 8. Der Sonntagmorgen-Rasenmäher – Eskalation: mäht um 6 Uhr den ganzen Stadtpark, Kühe applaudieren
@@ -55,6 +55,7 @@ Neue Ideen: alltägliche nervige Typen, die JEDER kennt (Kommentar-Köder „Ich
 - 04 Der Einkaufswagen-Stehenlasser – wm-doku04.mp4 – TikTok geplant 17.12.2026 18:00, Instagram 17.12. via Windsor (Supermarkt-Parkplatz, 400 Wagen wandern nach Süden, einer landet auf dem Mond, Wischmann auf der Laderampe, Schluss: er holt seinen Euro auf dem Mond ab; 30,8 s – ~36 Wörter passen gut)
 - 05 Der Kassen-Portemonnaie-Sucher – wm-doku05.mp4 – TikTok geplant 18.12.2026 10:00 (Metricool), Instagram 18.12. via Windsor (Supermarkt-Kasse 1, 12,40 €, Jacke/Hose/Socke → Fahrkarte von 1998, Schlange 80.000 Leute bis zur Landesgrenze, Milch reift zu Käse, Wischmann auf der geschlossenen Kasse 2, Kassiererin + Schlange machen die Geste, Schluss: zahlt mit dem Handy, das er die ganze Zeit in der Hand hatte; 32,1 s – 41 Wörter sind die Obergrenze)
 - 06 Der Rolltreppen-Linksstehen-Bleiber – wm-doku06.mp4 – TikTok geplant 18.12.2026 18:00 (Metricool), Instagram 18.12. ~16:58 via Windsor (Einkaufszentrum, steht links mit 2 Koffern quer, 300 Leute Schlange, Rolltreppe wird 4 km lang durch die Wolken, Zelte auf den Stufen, Wischmann im Obergeschoss, Schlange macht die Geste, Schluss: oben angekommen bleibt er einfach stehen, alle stapeln sich; 30,7 s – 39 Wörter, Stimme 24,2 s + 5,6 s Pause)
+- 07 Der Doppelparker – wm-doku07.mp4 – TikTok geplant 19.12.2026 10:00 (Metricool), Instagram 19.12. ~09:00 via Windsor (Supermarkt-Parkplatz, gelbes Auto quer über 2 → 4 Parkplätze, wächst zum 120-m-Auto über Hubschrauberlandeplatz (Hubschrauber kreist) und Fußballfeld (Ball hüpft aufs Dach), Wischmann auf dem Parkscheinautomaten-Häuschen, Fußballer machen die Geste, Schluss: quetscht sich raus und beschwert sich über zu enge Parkplätze; 28,6 s – 38 Wörter, Stimme 22,0 s + 5,6 s Pause)
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
