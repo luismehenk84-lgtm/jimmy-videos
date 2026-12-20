@@ -23,7 +23,7 @@ Wischmann: weißes Hemd, schwarze Weste, Brille, Schnauzer (`person({ shirt: '#f
 4. ~~Der Rolltreppen-Linksstehen-Bleiber~~ ✅ (Folge 06)
 5. ~~Der Doppelparker~~ ✅ (Folge 07)
 6. ~~Der Sprachnachrichten-Romanschreiber~~ ✅ (Folge 08)
-7. Der Bei-der-Landung-Aufsteher (Flugzeug) – Eskalation: steht schon beim Start, steht auf dem Flügel
+7. ~~Der Bei-der-Landung-Aufsteher~~ ✅ (Folge 09)
 8. Der Sonntagmorgen-Rasenmäher – Eskalation: mäht um 6 Uhr den ganzen Stadtpark, Kühe applaudieren
 9. Der Bürgersteig-Nebeneinanderläufer (4 Leute, ganze Breite) – Eskalation: 400 Leute, Menschenkette bis Italien
 10. Der Fahrstuhl-Knopf-Dauerdrücker – Eskalation: Fahrstuhl fliegt durchs Dach
@@ -57,6 +57,7 @@ Neue Ideen: alltägliche nervige Typen, die JEDER kennt (Kommentar-Köder „Ich
 - 06 Der Rolltreppen-Linksstehen-Bleiber – wm-doku06.mp4 – TikTok geplant 18.12.2026 18:00 (Metricool), Instagram 18.12. ~16:58 via Windsor (Einkaufszentrum, steht links mit 2 Koffern quer, 300 Leute Schlange, Rolltreppe wird 4 km lang durch die Wolken, Zelte auf den Stufen, Wischmann im Obergeschoss, Schlange macht die Geste, Schluss: oben angekommen bleibt er einfach stehen, alle stapeln sich; 30,7 s – 39 Wörter, Stimme 24,2 s + 5,6 s Pause)
 - 07 Der Doppelparker – wm-doku07.mp4 – TikTok geplant 19.12.2026 10:00 (Metricool), Instagram 19.12. ~09:00 via Windsor (Supermarkt-Parkplatz, gelbes Auto quer über 2 → 4 Parkplätze, wächst zum 120-m-Auto über Hubschrauberlandeplatz (Hubschrauber kreist) und Fußballfeld (Ball hüpft aufs Dach), Wischmann auf dem Parkscheinautomaten-Häuschen, Fußballer machen die Geste, Schluss: quetscht sich raus und beschwert sich über zu enge Parkplätze; 28,6 s – 38 Wörter, Stimme 22,0 s + 5,6 s Pause)
 - 08 Der Sprachnachrichten-Romanschreiber – wm-doku08.mp4 – TikTok geplant 19.12.2026 18:00 (Metricool), Instagram 19.12. via Windsor (Bushaltestelle, Aufnahme-Zähler 0:06 → 504 Std., Zeitraffer 3 Wochen mit Schnee + Bart bis zum Boden bei allen Wartenden, grüne Sprachwelle wächst die ganze Straße entlang, Plakat Hörbuch-Charts #1, Wischmann auf dem Kiosk gegenüber, Wartende machen die Geste, Schluss: drückt Senden und fragt per Sprachnachricht, ob sie ankam; 27,1 s – 40 Wörter, Stimme 20,5 s + 5,6 s Pause)
+- 09 Der Bei-der-Landung-Aufsteher – wm-doku09.mp4 – TikTok geplant 20.12.2026 10:00 (Metricool), Instagram 20.12. via Windsor (Flugzeug „DOKU AIR“ als Kabinen-Querschnitt, steht beim Start mit Nackenkissen/Rucksack/Hand am Gepäckfach, Kabine kippt beim Steigflug, er steht in 10.000 m auf dem Flügel (Restflugzeit 3 Std. 40 Min.), Wischmann auf der Besucherterrasse von Terminal 1, Passagiere + Flugbegleiterin machen die Geste, Schluss: als Erster am Gepäckband, wartet 40 Min., sein pinker PRIORITY-Koffer kommt als letzter; 28,1 s – 46 Wörter, Stimme 21,5 s + 5,6 s Pause, Schnitt bei 15,0 s)
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
