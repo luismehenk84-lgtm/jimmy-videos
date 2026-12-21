@@ -26,7 +26,7 @@ Wischmann: weißes Hemd, schwarze Weste, Brille, Schnauzer (`person({ shirt: '#f
 7. ~~Der Bei-der-Landung-Aufsteher~~ ✅ (Folge 09)
 8. ~~Der Sonntagmorgen-Rasenmäher~~ ✅ (Folge 10)
 9. ~~Der Bürgersteig-Nebeneinanderläufer~~ ✅ (Folge 11)
-10. Der Fahrstuhl-Knopf-Dauerdrücker – Eskalation: Fahrstuhl fliegt durchs Dach
+10. ~~Der Fahrstuhl-Knopf-Dauerdrücker~~ ✅ (Folge 12)
 11. Der Kino-Raschler – Eskalation: raschelt so laut, dass der Film anhält und der Schauspieler sich umdreht
 12. Der Gruppenchat-Nachts-um-3-Schreiber – Eskalation: 4.000 Nachrichten, das Handy schmilzt
 13. Der Blinker-Verweigerer (Kreisverkehr) – Eskalation: Kreisverkehr mit 60 Ausfahrten
@@ -61,6 +61,7 @@ Neue Ideen: alltägliche nervige Typen, die JEDER kennt (Kommentar-Köder „Ich
 
 - 10 Der Sonntagmorgen-Rasenmäher – wm-doku10.mp4 – TikTok geplant 20.12.2026 18:00 (Metricool), Instagram 20.12. 16:51 via Windsor (Vorstadtstraße im Morgenrot, Mann im Schlafanzug mit Zipfelmütze, Rasen 3 mm, 98 dB, mäht den Asphalt von der Straße, Stadtpark 40 ha in Streifen mit 900 km/h, 4 Kühe stehen auf und applaudieren, Wischmann auf dem Balkon gegenüber, Kühe (mit dem Huf) + Nachbarn im Schlafanzug machen die Geste, Schluss: Montag 12:00 schläft er neben dem Mäher im Vorgarten; 29,3 s – 37 Wörter, Stimme 22,7 s + 5,6 s Pause, Schnitt bei 17,5 s)
 - 11 Der Bürgersteig-Nebeneinanderläufer – wm-doku11.mp4 – TikTok geplant 21.12.2026 10:00 (Metricool), Instagram 21.12. via Windsor (4 Freunde mit Kaffee auf ganzer Gehwegbreite, Paketbote landet in der Hecke, 8 weitere auf der Straße, 400er-Menschenkette läuft über die Hausdächer und die Alpen, letzter Mann mit Pizza in Italien, Wischmann auf der Litfaßsäule, Fußgänger + Hund machen die Geste, Schluss: Paketbote fliegt wieder in die Hecke, „Passen Sie doch auf!“; 30,0 s – 35 Wörter, Stimme 23,4 s + 5,6 s Pause, Schnitt bei 17,2 s; Tipp: Whisper schreibt Zahlen aus → in elwords.json durch Ziffern ersetzen, dann timing.py neu)
+- 12 Der Fahrstuhl-Knopf-Dauerdrücker – wm-doku12.mp4 – TikTok geplant 21.12.2026 18:00 (Metricool), Instagram 21.12. via Windsor (Hausflur, drückt 400×, Knopf glüht, Fahrstuhl mit Gesicht ist beleidigt, fliegt durchs Dach zum 9.000. Stock im All, Außerirdischer mit Aktentasche steigt ein, Wischmann auf einem Satelliten, Fahrgäste + Außerirdischer machen die Geste, Schluss: Treppe mit 12 Stufen direkt daneben; 33,5 s – 38 Wörter, Stimme 27,5 s wegen langer Sprechpausen + nur 5,0 s Gesten-Pause (reicht), Schnitt bei 21,65 s; Tipp: weniger Ein-Wort-Sätze und [pause]-Tags, dann bleibt es unter 32 s)
 
 ## Instagram-Planung
 Ist Instagram in der Metricool-Marke verbunden (getBrandSettings → networksData enthält instagram), Instagram über Metricool zur Slot-Zeit mitplanen (providers tiktok + instagram, instagramData {type: "REEL", isAiGenerated: true, showReelOnFeed: true}). Sonst Windsor wie oben.
