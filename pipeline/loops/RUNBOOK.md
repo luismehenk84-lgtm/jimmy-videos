@@ -1,0 +1,39 @@
+# Loop-Formate (ab 23.12.2026) – alle 3 Accounts
+
+Luis 22.12.: Humor/Story-Formate liefen nicht (3–10 s Watchtime). Neu: Formate, die man bis zum Ende schauen MUSS (Ausgang offen / Mitraten), ohne Stimme, nur synthetisierte Sounds. Keine echten Personen, Marken, Logos, Vereinswappen.
+
+| Account (alt → neu) | Metricool TikTok blogId | Windsor Instagram account | Format | Skript |
+|---|---|---|---|---|
+| @derzugdernieankommt → „Welches Land gewinnt?“ | 8662907 | 17841453819109194 | Länderkugeln im rotierenden Ring mit Lücke, letzte Kugel gewinnt | `battle.py` + `sfx.py` |
+| @derwischmann → „Sprengt der Ball den Ring?“ | 8751731 | 17841440573967700 | Ball wird bei jedem Aufprall größer, bis der Ring platzt | `grow.py` + `sfx_grow.py` |
+| @aufbauanleitung.teil1 → „Nur 1 % schaffen alle 10“ | 8946619 | 17841463760232959 | 10 Fragen, je 3 s Countdown + Auflösung | `quiz.py` (macht sfx selbst) |
+
+Posting: 2 Videos pro Tag und Account, 10:00 und 18:00 Europe/Berlin. Jeder automatische Lauf macht GENAU EIN Video pro Account (also 3 Videos pro Lauf).
+
+## Ablauf eines Laufs
+Voraussetzung: `pip install --break-system-packages cairocffi opencv-python-headless numpy` (falls fehlt), Font „Inter“ (`fc-list | grep Inter`; sonst `apt-get install -y fonts-inter`).
+Nummer N = nächste Nummer laut Log unten (pro Format eigene Zählung).
+
+1. **Land-Battle:** `python3 battle.py /tmp/land$N <SEED>` mit SEED = N*7+3. Optional Themen-Runde (alle 3–4 Folgen): dritter Parameter Komma-Liste aus den Ländern in `FLAGS` (z. B. nur EU-Nachbarn). Skript sucht selbst einen Seed mit 18–40 s Rennen.
+   `python3 sfx.py /tmp/land$N/events.json /tmp/land$N/sfx.wav`
+   Mux: `ffmpeg -i frames.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest land$N.mp4`
+   Sieger steht in events.json → NIE in die Caption schreiben (Spoiler).
+2. **Ring sprengen:** `python3 grow.py /tmp/ring$N <SEED>` (SEED = N*11+5), `python3 sfx_grow.py events.json sfx.wav`, Mux wie oben → `ring$N.mp4`. Anzahl Aufpralle NICHT in die Caption.
+3. **Quiz:** 10 NEUE Fragen als JSON (Format siehe `quiz/q01.json`; `r` = Index der richtigen Antwort 0–2, richtige Position mischen!). Regeln: Allgemeinwissen, Schwierigkeit steigt, Frage max. ~60 Zeichen, Antworten kurz, **nur 100 % sichere Fakten** (im Zweifel weglassen), keine Politik/Religion/echten Personen/Marken, letzte Frage = Fangfrage. Keine Frage wiederholen (siehe `quiz_used.txt`, neue Fragen dort anhängen). `hue` jedes Mal anders (0–1). Speichern als `quiz/q$N.json`. `python3 quiz.py quiz/q$N.json /tmp/quiz$N`, Mux mit `/tmp/quiz$N/sfx.wav` → `quiz$N.mp4`.
+4. Je 2 Testbilder pro Video ansehen (ffmpeg -ss … -frames:v 1), Länge prüfen (15–50 s).
+5. Videos ins Repo-Root kopieren, committen, pushen (`git pull --rebase` dann `git -c push.negotiate=true push`). URL: `https://raw.githubusercontent.com/luismehenk84-lgtm/jimmy-videos/main/<datei>.mp4`
+6. Posten:
+   - TikTok über Metricool `createScheduledPost` (blogId siehe Tabelle, Zeit = Slot bzw. jetzt + 3 Min falls Slot vorbei, tiktokData.title Pflicht, **isAigc true**).
+   - Instagram über Windsor `instagram_create_video_post` (account siehe Tabelle, **is_ai_generated true**, share_to_feed true) – postet sofort; Slot < 10 Min entfernt → warten, sonst sofort.
+7. Log unten ergänzen, committen, pushen. Luis kurz per SendUserMessage informieren (welche 3 Videos, Zeiten).
+
+## Captions (max. 5 Hashtags, nie #fyp)
+- Land: „Welches Land gewinnt? 🌍 Tipp in die Kommentare, bevor du schaust 👇“ + `#länder #flaggen #simulation #satisfying #welcheslandgewinnt`
+- Ring: „Nach wie vielen Aufprallen platzt der Ring? 💥 Tipp ab! 👇“ + `#satisfying #simulation #physik #oddlysatisfying #ball`
+- Quiz: „Nur 1 % schaffen alle 10 🧠 Wie viele hattest du? 👇“ + `#quiz #allgemeinwissen #wissen #challenge #rätsel`
+Titel (tiktokData.title): erste Satzhälfte der Caption.
+
+## Log
+- Land 01 – land01.mp4 (Pilot, Seed 7, Sieger Schweiz) – liegt im Repo, NOCH NICHT GEPOSTET → der erste Lauf (23.12. 10:00) postet die drei Piloten statt neue zu bauen
+- Ring 01 – ring01.mp4 (Pilot, Seed 1, 45 Aufpralle) – noch nicht gepostet
+- Quiz 01 – quiz01.mp4 (Pilot, quiz/q01.json) – noch nicht gepostet

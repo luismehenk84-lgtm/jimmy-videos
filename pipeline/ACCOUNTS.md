@@ -18,3 +18,11 @@ Wischmann-Konzept (Luis 16.12.): Die Geste („He.“ 👉, pff pff, großer Wis
 
 ## Posting-Takt (Luis 16.12.)
 Erste 7–10 Tage: 2 Videos pro Tag pro Account, mind. 4 h Abstand. Zug und Aufbauanleitung ab Folge 2 kürzer (20–30 s). Danach nach Zahlen entscheiden.
+
+
+## Umstellung 22.12.2026
+Alle drei Accounts laufen jetzt mit Loop-Formaten (ohne Stimme), siehe `pipeline/loops/RUNBOOK.md`:
+- Zug-Account → „Welches Land gewinnt?“
+- Wischmann-Account → „Sprengt der Ball den Ring?“
+- Aufbau-Account → „Nur 1 % schaffen alle 10“ (Quiz)
+Alte Comedy-Tasks sind deaktiviert. Runbooks wischmann/, zug/, aufbau/ nur noch Archiv.
