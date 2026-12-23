@@ -1,0 +1,11 @@
+{"hue":0.31,"q":[
+{"f":"Wie viele Tage hat ein Schaltjahr?","a":["366","365","364"],"r":0},
+{"f":"Welche Farbe entsteht aus Blau und Gelb?","a":["Lila","Orange","Grün"],"r":2},
+{"f":"Bei wie viel Grad Celsius gefriert Wasser?","a":["0 °C","10 °C","-10 °C"],"r":0},
+{"f":"Welcher ist der größte Planet im Sonnensystem?","a":["Saturn","Jupiter","Neptun"],"r":1},
+{"f":"Was ist das chemische Zeichen für Gold?","a":["Au","Ag","Go"],"r":0},
+{"f":"Wie groß ist die Winkelsumme im Dreieck?","a":["90°","180°","360°"],"r":1},
+{"f":"Welches Gas ist am häufigsten in der Luft?","a":["Sauerstoff","Kohlendioxid","Stickstoff"],"r":2},
+{"f":"Welches Säugetier legt Eier?","a":["Fledermaus","Schnabeltier","Delfin"],"r":1},
+{"f":"Was ist die kleinste Primzahl?","a":["1","2","3"],"r":1},
+{"f":"Wie viele Monate haben 28 Tage?","a":["1","6","Alle 12"],"r":2}]}
