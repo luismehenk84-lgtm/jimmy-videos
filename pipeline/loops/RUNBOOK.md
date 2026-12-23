@@ -34,6 +34,7 @@ Nummer N = nächste Nummer laut Log unten (pro Format eigene Zählung).
 Titel (tiktokData.title): erste Satzhälfte der Caption.
 
 ## Log
-- Land 01 – land01.mp4 (Pilot, Seed 7, Sieger Schweiz) – liegt im Repo, NOCH NICHT GEPOSTET → der erste Lauf (23.12. 10:00) postet die drei Piloten statt neue zu bauen
-- Ring 01 – ring01.mp4 (Pilot, Seed 1, 45 Aufpralle) – noch nicht gepostet
-- Quiz 01 – quiz01.mp4 (Pilot, quiz/q01.json) – noch nicht gepostet
+- Land 01 – land01.mp4 (Pilot, Seed 7, Sieger Schweiz) – GEPOSTET 23.12.: TikTok Metricool 481953488 (10:00), IG 18136744621765118 (09:34)
+- Ring 01 – ring01.mp4 (Pilot, Seed 1, 45 Aufpralle) – GEPOSTET 23.12.: TikTok Metricool 481953514 (10:00), IG 18014215643782759 (09:34)
+- Quiz 01 – quiz01.mp4 (Pilot, quiz/q01.json) – GEPOSTET 23.12.: TikTok Metricool 481953531 (10:00), IG 18043164251890569 (09:34)
+→ Nächster Lauf: Land 02, Ring 02, Quiz 02 neu bauen.
