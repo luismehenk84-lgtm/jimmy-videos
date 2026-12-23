@@ -37,4 +37,7 @@ Titel (tiktokData.title): erste Satzhälfte der Caption.
 - Land 01 – land01.mp4 (Pilot, Seed 7, Sieger Schweiz) – GEPOSTET 23.12.: TikTok Metricool 481953488 (10:00), IG 18136744621765118 (09:34)
 - Ring 01 – ring01.mp4 (Pilot, Seed 1, 45 Aufpralle) – GEPOSTET 23.12.: TikTok Metricool 481953514 (10:00), IG 18014215643782759 (09:34)
 - Quiz 01 – quiz01.mp4 (Pilot, quiz/q01.json) – GEPOSTET 23.12.: TikTok Metricool 481953531 (10:00), IG 18043164251890569 (09:34)
-→ Nächster Lauf: Land 02, Ring 02, Quiz 02 neu bauen.
+- Land 02 – land02.mp4 (Seed 17, Sieger Nigeria, 25 s) – GEPOSTET 23.12.: TikTok Metricool 482726140 (18:00), IG 18115508030290050 (17:35)
+- Ring 02 – ring02.mp4 (Seed 27, 40 Aufpralle, 20 s) – GEPOSTET 23.12.: TikTok Metricool 482726178 (18:00), IG 17947936608381349 (17:35)
+- Quiz 02 – quiz02.mp4 (quiz/q02.json, 44 s) – GEPOSTET 23.12.: TikTok Metricool 482726207 (18:00), IG 18205334416381604 (17:35)
+→ Nächster Lauf: Land 03, Ring 03, Quiz 03 neu bauen.
