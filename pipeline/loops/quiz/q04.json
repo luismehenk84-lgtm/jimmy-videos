@@ -1,0 +1,11 @@
+{"hue":0.85,"q":[
+{"f":"Wie viele Tage hat eine Woche?","a":["5","7","6"],"r":1},
+{"f":"Welches Organ pumpt das Blut durch den Körper?","a":["Herz","Lunge","Leber"],"r":0},
+{"f":"Wie viele Beine hat ein Insekt?","a":["8","4","6"],"r":2},
+{"f":"Wie viele Grad hat ein rechter Winkel?","a":["90°","45°","180°"],"r":0},
+{"f":"Welcher ist der größte Ozean der Erde?","a":["Atlantik","Pazifik","Indischer Ozean"],"r":1},
+{"f":"Wie viele Sekunden hat eine Stunde?","a":["360","6000","3600"],"r":2},
+{"f":"Was ist die Hauptstadt von Kanada?","a":["Ottawa","Toronto","Vancouver"],"r":0},
+{"f":"Wie viele Planeten hat unser Sonnensystem?","a":["9","8","7"],"r":1},
+{"f":"Was ist das chemische Zeichen für Silber?","a":["Si","Sr","Ag"],"r":2},
+{"f":"Du überholst den Zweiten. Welcher Platz bist du?","a":["Erster","Zweiter","Dritter"],"r":1}]}
