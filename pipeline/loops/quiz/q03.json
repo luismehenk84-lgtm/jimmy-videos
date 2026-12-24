@@ -1,0 +1,11 @@
+{"hue":0.08,"q":[
+{"f":"Wie viele Seiten hat ein Würfel?","a":["4","6","8"],"r":1},
+{"f":"Wie viele Zentimeter hat ein Meter?","a":["100","10","1000"],"r":0},
+{"f":"Welcher Planet heißt „Roter Planet“?","a":["Venus","Jupiter","Mars"],"r":2},
+{"f":"Bei wie viel Grad kocht Wasser auf Meereshöhe?","a":["90 °C","100 °C","120 °C"],"r":1},
+{"f":"Wie viele Spieler hat ein Fußballteam auf dem Feld?","a":["11","10","12"],"r":0},
+{"f":"Wofür steht die Formel H₂O?","a":["Salz","Wasserstoff","Wasser"],"r":2},
+{"f":"Welches ist das größte Landtier?","a":["Elefant","Giraffe","Nashorn"],"r":0},
+{"f":"Welcher ist der längste Fluss Europas?","a":["Donau","Wolga","Rhein"],"r":1},
+{"f":"Welches Metall ist bei Raumtemperatur flüssig?","a":["Blei","Zinn","Quecksilber"],"r":2},
+{"f":"Von 17 Schafen sterben alle außer 9. Wie viele bleiben?","a":["8","9","0"],"r":1}]}
