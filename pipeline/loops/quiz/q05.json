@@ -1,0 +1,11 @@
+{"hue":0.47,"q":[
+{"f":"Wie viele Ecken hat ein Quadrat?","a":["3","4","5"],"r":1},
+{"f":"Wie viele Minuten hat eine Stunde?","a":["60","100","30"],"r":0},
+{"f":"Wie viele Seiten hat ein Sechseck?","a":["8","5","6"],"r":2},
+{"f":"Wie viele Gramm hat ein Kilogramm?","a":["1000","100","10000"],"r":0},
+{"f":"Was ist die Hauptstadt von Japan?","a":["Osaka","Tokio","Kyoto"],"r":1},
+{"f":"Welches ist das schnellste Landtier?","a":["Löwe","Pferd","Gepard"],"r":2},
+{"f":"Welches Gas geben Pflanzen bei der Photosynthese ab?","a":["Sauerstoff","Stickstoff","Helium"],"r":0},
+{"f":"Wie viele Kammern hat das menschliche Herz?","a":["2","4","3"],"r":1},
+{"f":"Was ist das chemische Zeichen für Natrium?","a":["N","So","Na"],"r":2},
+{"f":"Ein Hahn legt ein Ei aufs Dach. Wohin rollt es?","a":["Gar nicht","Nach links","Nach rechts"],"r":0}]}
