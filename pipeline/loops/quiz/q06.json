@@ -1,0 +1,11 @@
+{"hue":0.18,"q":[
+{"f":"Wie viele Stunden hat ein Tag?","a":["12","24","48"],"r":1},
+{"f":"Wie viele Monate hat ein Jahr?","a":["12","10","13"],"r":0},
+{"f":"Was ist 7 mal 8?","a":["54","64","56"],"r":2},
+{"f":"Wie viele Millimeter hat ein Zentimeter?","a":["10","100","1000"],"r":0},
+{"f":"Was ist die Hauptstadt von Italien?","a":["Mailand","Rom","Neapel"],"r":1},
+{"f":"Welcher Planet ist für seine großen Ringe bekannt?","a":["Mars","Venus","Saturn"],"r":2},
+{"f":"Für welches Element steht das Zeichen O?","a":["Sauerstoff","Gold","Osmium"],"r":0},
+{"f":"Wie viele Grad hat ein voller Kreis?","a":["180","360","400"],"r":1},
+{"f":"Was ist die Hauptstadt von Brasilien?","a":["Rio de Janeiro","São Paulo","Brasília"],"r":2},
+{"f":"Wie oft kann man 10 von 100 abziehen?","a":["Einmal","10-mal","9-mal"],"r":0}]}
