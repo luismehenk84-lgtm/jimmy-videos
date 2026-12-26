@@ -52,4 +52,7 @@ Titel (tiktokData.title): erste Satzhälfte der Caption.
 - Land 06 – land06.mp4 (Seed 45, Sieger Bolivien, 42 s) – GEPOSTET 25.12.: TikTok Metricool 485720440 (18:00), IG 18051175559836687 (17:37)
 - Ring 06 – ring06.mp4 (Seed 73 statt 71, da Seed 71 nur 13 s; 44 Aufpralle, 24 s) – GEPOSTET 25.12.: TikTok Metricool 485720455 (18:00), IG 17973076731247248 (17:37)
 - Quiz 06 – quiz06.mp4 (quiz/q06.json, 44 s) – GEPOSTET 25.12.: TikTok Metricool 485720477 (18:00), IG 17918494002567414 (17:37)
-→ Nächster Lauf: Land 07, Ring 07, Quiz 07 neu bauen. (Ring: wenn Video < 15 s, Seed +1,+2,… probieren.)
+- Land 07 – land07.mp4 (Seed 52 → Skript nahm 1052, Sieger Belgien, 36 s) – GEPOSTET 26.12.: TikTok Metricool 486493275 (10:00), IG 18114693163908902 (09:36)
+- Ring 07 – ring07.mp4 (Seed 82, 45 Aufpralle, 18 s) – GEPOSTET 26.12.: TikTok Metricool 486493311 (10:00), IG 18092569937712545 (09:36)
+- Quiz 07 – quiz07.mp4 (quiz/q07.json, 44 s) – GEPOSTET 26.12.: TikTok Metricool 486493335 (10:00), IG 18107596181531340 (09:36)
+→ Nächster Lauf: Land 08, Ring 08, Quiz 08 neu bauen. (Ring: wenn Video < 15 s, Seed +1,+2,… probieren.)
