@@ -1,0 +1,11 @@
+{"hue":0.95,"q":[
+{"f":"Wie viele Finger hat eine Hand?","a":["4","6","5"],"r":2},
+{"f":"Welche Farbe hat frischer Schnee?","a":["Weiß","Grün","Rot"],"r":0},
+{"f":"Was ist 6 mal 7?","a":["48","42","36"],"r":1},
+{"f":"Wie viele Sekunden hat eine Minute?","a":["60","100","30"],"r":0},
+{"f":"Was ist die Hauptstadt von Frankreich?","a":["Lyon","Marseille","Paris"],"r":2},
+{"f":"Der wievielte Planet von der Sonne ist die Erde?","a":["2.","3.","4."],"r":1},
+{"f":"Für welches Element steht das Zeichen H?","a":["Wasserstoff","Helium","Kohlenstoff"],"r":0},
+{"f":"Was ist die Hauptstadt von Norwegen?","a":["Bergen","Oslo","Stockholm"],"r":1},
+{"f":"Was sind 15 Prozent von 200?","a":["25","35","30"],"r":2},
+{"f":"Wie viel Erde ist in einem 1 m³ großen Loch?","a":["1 m³","Keine","500 kg"],"r":1}]}
