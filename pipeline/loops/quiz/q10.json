@@ -1,0 +1,11 @@
+{"hue":0.55,"q":[
+{"f": "Wie viele Flügel hat ein Vogel?", "a": ["2", "4", "6"], "r": 0},
+{"f": "Was ist 5 plus 7?", "a": ["11", "12", "13"], "r": 1},
+{"f": "Wie viele Tage hat der Monat April?", "a": ["31", "29", "30"], "r": 2},
+{"f": "Was ist 12 mal 12?", "a": ["124", "144", "132"], "r": 1},
+{"f": "Was ist die Hauptstadt von Portugal?", "a": ["Lissabon", "Porto", "Faro"], "r": 0},
+{"f": "Wie viele Minuten haben zwei Stunden?", "a": ["100", "140", "120"], "r": 2},
+{"f": "Für welches Element steht das Zeichen N?", "a": ["Stickstoff", "Natrium", "Neon"], "r": 0},
+{"f": "Was ist die Hauptstadt von Schweden?", "a": ["Oslo", "Stockholm", "Göteborg"], "r": 1},
+{"f": "Wie viele Seiten hat ein Fünfeck?", "a": ["6", "4", "5"], "r": 2},
+{"f": "Nur 1 Streichholz: Kerze oder Ofen – was zuerst?", "a": ["Kerze", "Streichholz", "Ofen"], "r": 1}]}
