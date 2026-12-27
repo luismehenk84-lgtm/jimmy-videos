@@ -1,0 +1,11 @@
+{"hue":0.33,"q":[
+{"f": "Wie viele Beine hat ein Hund?", "a": ["4", "2", "6"], "r": 0},
+{"f": "Welche Farbe hat eine reife Tomate?", "a": ["Blau", "Rot", "Lila"], "r": 1},
+{"f": "Was ist 8 mal 6?", "a": ["42", "54", "48"], "r": 2},
+{"f": "Wie viele Tage hat der Monat Juli?", "a": ["30", "31", "29"], "r": 1},
+{"f": "Was ist die Hauptstadt von Österreich?", "a": ["Wien", "Graz", "Salzburg"], "r": 0},
+{"f": "Wie viele Stunden haben zwei Tage?", "a": ["24", "36", "48"], "r": 2},
+{"f": "Für welches Element steht das Zeichen C?", "a": ["Kalzium", "Kohlenstoff", "Chlor"], "r": 1},
+{"f": "Was ist die Hauptstadt von Ägypten?", "a": ["Kairo", "Alexandria", "Luxor"], "r": 0},
+{"f": "Wie viele Seiten hat ein Achteck?", "a": ["6", "10", "8"], "r": 2},
+{"f": "Welches Wort steht im Duden immer falsch?", "a": ["richtig", "falsch", "Duden"], "r": 1}]}
