@@ -64,4 +64,7 @@ Titel (tiktokData.title): erste Satzhälfte der Caption.
 - Land 10 – land10.mp4 (Seed 73, Sieger Irland, 26 s) – GEPOSTET 27.12.: TikTok Metricool 488429344 (18:00), IG 18205896895388305 (17:36)
 - Ring 10 – ring10.mp4 (Seed 115, 39 Aufpralle, 19 s) – GEPOSTET 27.12.: TikTok Metricool 488429370 (18:00), IG 17988898508903605 (17:36)
 - Quiz 10 – quiz10.mp4 (quiz/q10.json, 44 s) – GEPOSTET 27.12.: TikTok Metricool 488429389 (18:00), IG 18119721893215679 (17:36)
-→ Nächster Lauf: Land 11, Ring 11, Quiz 11 neu bauen. (Ring: wenn Video < 15 s, Seed +1,+2,… probieren.)
+- Land 11 – land11.mp4 (Seed 80, Sieger Nigeria, 35 s) – GEPOSTET 28.12.: TikTok Metricool 489528612 (10:00), IG 18192096745424202 (09:35)
+- Ring 11 – ring11.mp4 (Seed 126, 41 Aufpralle, 22 s) – GEPOSTET 28.12.: TikTok Metricool 489528648 (10:00), IG 17966939750999137 (09:35)
+- Quiz 11 – quiz11.mp4 (quiz/q11.json, 44 s) – GEPOSTET 28.12.: TikTok Metricool 489528683 (10:00), IG 18124986791061267 (09:35)
+→ Nächster Lauf: Land 12, Ring 12, Quiz 12 neu bauen. (Ring: wenn Video < 15 s, Seed +1,+2,… probieren.)
