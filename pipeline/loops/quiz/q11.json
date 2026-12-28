@@ -1,0 +1,11 @@
+{"hue":0.40,"q":[
+{"f": "Wie viele Augen hat ein Mensch?", "a": ["2", "3", "4"], "r": 0},
+{"f": "Was ist 10 minus 4?", "a": ["5", "7", "6"], "r": 2},
+{"f": "Wie viele Tage hat der Monat Juni?", "a": ["31", "30", "29"], "r": 1},
+{"f": "Was ist 11 mal 11?", "a": ["121", "111", "112"], "r": 0},
+{"f": "Was ist die Hauptstadt von Griechenland?", "a": ["Sparta", "Athen", "Korinth"], "r": 1},
+{"f": "Wie viele volle Wochen hat ein Jahr?", "a": ["48", "50", "52"], "r": 2},
+{"f": "Für welches Element steht das Zeichen K?", "a": ["Kalium", "Kohlenstoff", "Kupfer"], "r": 0},
+{"f": "Was ist die Hauptstadt von Finnland?", "a": ["Turku", "Tampere", "Helsinki"], "r": 2},
+{"f": "Wie viele Seiten hat ein Siebeneck?", "a": ["6", "7", "8"], "r": 1},
+{"f": "Marias Vater hat 3 Töchter: Lala, Lele und …?", "a": ["Lili", "Lolo", "Maria"], "r": 2}]}
