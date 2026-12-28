@@ -1,0 +1,11 @@
+{"hue":0.25,"q":[
+{"f": "Wie viele Ohren hat ein Mensch?", "a": ["1", "2", "3"], "r": 1},
+{"f": "Was ist 3 plus 9?", "a": ["12", "11", "13"], "r": 0},
+{"f": "Wie viele Tage hat der Monat März?", "a": ["30", "29", "31"], "r": 2},
+{"f": "Was ist 7 mal 7?", "a": ["47", "49", "56"], "r": 1},
+{"f": "Was ist die Hauptstadt von Polen?", "a": ["Warschau", "Krakau", "Danzig"], "r": 0},
+{"f": "Wie viele Stunden haben drei Tage?", "a": ["36", "48", "72"], "r": 2},
+{"f": "Für welches Element steht das Zeichen S?", "a": ["Silizium", "Schwefel", "Zinn"], "r": 1},
+{"f": "Was ist die Hauptstadt von Irland?", "a": ["Dublin", "Cork", "Galway"], "r": 0},
+{"f": "Wie viele Seiten hat ein Zehneck?", "a": ["9", "12", "10"], "r": 2},
+{"f": "Ein E-Zug fährt nach Norden. Wohin zieht der Rauch?", "a": ["Süden", "Kein Rauch", "Norden"], "r": 1}]}
