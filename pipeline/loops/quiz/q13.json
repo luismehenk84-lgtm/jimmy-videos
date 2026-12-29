@@ -1,0 +1,11 @@
+{"hue":0.83,"q":[
+{"f": "Wie viele Beine hat eine Katze?", "a": ["3", "4", "5"], "r": 1},
+{"f": "Was ist 8 plus 5?", "a": ["13", "12", "14"], "r": 0},
+{"f": "Wie viele Tage hat der Monat Mai?", "a": ["30", "29", "31"], "r": 2},
+{"f": "Was ist 9 mal 6?", "a": ["56", "54", "48"], "r": 1},
+{"f": "Was ist die Hauptstadt von Dänemark?", "a": ["Kopenhagen", "Aarhus", "Odense"], "r": 0},
+{"f": "Wie viele Minuten haben drei Stunden?", "a": ["150", "120", "180"], "r": 2},
+{"f": "Für welches Element steht das Zeichen He?", "a": ["Hafnium", "Helium", "Holmium"], "r": 1},
+{"f": "Was ist die Hauptstadt von Ungarn?", "a": ["Budapest", "Debrecen", "Szeged"], "r": 0},
+{"f": "Wie viele Seiten hat ein Neuneck?", "a": ["10", "8", "9"], "r": 2},
+{"f": "Du nimmst 2 von 3 Äpfeln. Wie viele hast du?", "a": ["1", "2", "3"], "r": 1}]}
