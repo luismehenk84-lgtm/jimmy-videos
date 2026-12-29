@@ -1,0 +1,11 @@
+{"hue":0.12,"q":[
+{"f": "Wie viele Beine hat ein Pferd?", "a": ["4", "2", "6"], "r": 0},
+{"f": "Was ist 4 plus 6?", "a": ["9", "10", "11"], "r": 1},
+{"f": "Wie viele Tage hat der Monat August?", "a": ["30", "29", "31"], "r": 2},
+{"f": "Was ist 8 mal 8?", "a": ["64", "56", "72"], "r": 0},
+{"f": "Was ist die Hauptstadt von Belgien?", "a": ["Antwerpen", "Brüssel", "Gent"], "r": 1},
+{"f": "Wie viele Minuten haben vier Stunden?", "a": ["200", "220", "240"], "r": 2},
+{"f": "Für welches Element steht das Zeichen Ne?", "a": ["Neon", "Nickel", "Natrium"], "r": 0},
+{"f": "Was ist die Hauptstadt von Tschechien?", "a": ["Brünn", "Prag", "Pilsen"], "r": 1},
+{"f": "Wie viele Seiten hat ein Zwölfeck?", "a": ["10", "11", "12"], "r": 2},
+{"f": "Was ist die Hälfte vom Doppelten von 5?", "a": ["10", "5", "2,5"], "r": 1}]}
