@@ -1,0 +1,11 @@
+{"hue":0.67,"q":[
+{"f": "Wie viele Beine hat ein Huhn?", "a": ["4", "2", "6"], "r": 1},
+{"f": "Was ist 9 plus 8?", "a": ["17", "16", "18"], "r": 0},
+{"f": "Wie viele Tage hat der Monat Oktober?", "a": ["30", "29", "31"], "r": 2},
+{"f": "Was ist 7 mal 9?", "a": ["56", "63", "72"], "r": 1},
+{"f": "Was ist die Hauptstadt von Kroatien?", "a": ["Zagreb", "Split", "Rijeka"], "r": 0},
+{"f": "Wie viele Stunden haben vier Tage?", "a": ["84", "92", "96"], "r": 2},
+{"f": "Für welches Element steht das Zeichen Ca?", "a": ["Cadmium", "Calcium", "Kohlenstoff"], "r": 1},
+{"f": "Was ist die Hauptstadt von Rumänien?", "a": ["Bukarest", "Cluj", "Temeswar"], "r": 0},
+{"f": "Wie viele Seiten hat ein Elfeck?", "a": ["10", "12", "11"], "r": 2},
+{"f": "Was ist 2 plus 2 mal 2?", "a": ["8", "6", "4"], "r": 1}]}
