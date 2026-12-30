@@ -1,0 +1,11 @@
+{"hue":0.03,"q":[
+{"f": "Wie viele Beine hat eine Kuh?", "a": ["4", "2", "6"], "r": 0},
+{"f": "Was ist 6 plus 9?", "a": ["14", "16", "15"], "r": 2},
+{"f": "Wie viele Tage hat der Monat September?", "a": ["31", "30", "29"], "r": 1},
+{"f": "Was ist 4 mal 9?", "a": ["32", "45", "36"], "r": 2},
+{"f": "Was ist die Hauptstadt von Bulgarien?", "a": ["Sofia", "Warna", "Plowdiw"], "r": 0},
+{"f": "Wie viele Stunden haben fünf Tage?", "a": ["100", "120", "110"], "r": 1},
+{"f": "Für welches Element steht das Zeichen Mg?", "a": ["Mangan", "Magnesium", "Molybdän"], "r": 1},
+{"f": "Was ist die Hauptstadt von Serbien?", "a": ["Belgrad", "Novi Sad", "Niš"], "r": 0},
+{"f": "Wie viele Kanten hat ein Würfel?", "a": ["8", "6", "12"], "r": 2},
+{"f": "Was ist 10 geteilt durch ein Halb?", "a": ["5", "20", "10"], "r": 1}]}
