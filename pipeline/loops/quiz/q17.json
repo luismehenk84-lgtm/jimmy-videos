@@ -1,0 +1,11 @@
+{"hue":0.58,"q":[
+{"f": "Wie viele Beine hat ein Schaf?", "a": ["2", "4", "6"], "r": 1},
+{"f": "Was ist 7 plus 6?", "a": ["13", "12", "14"], "r": 0},
+{"f": "Wie viele Tage hat der Monat November?", "a": ["31", "29", "30"], "r": 2},
+{"f": "Was ist 3 mal 12?", "a": ["33", "36", "39"], "r": 1},
+{"f": "Was ist die Hauptstadt der Slowakei?", "a": ["Košice", "Žilina", "Bratislava"], "r": 2},
+{"f": "Wie viele Minuten haben fünf Stunden?", "a": ["300", "250", "500"], "r": 0},
+{"f": "Für welches Element steht das Zeichen Zn?", "a": ["Zinn", "Zink", "Zirconium"], "r": 1},
+{"f": "Was ist die Hauptstadt von Slowenien?", "a": ["Ljubljana", "Maribor", "Koper"], "r": 0},
+{"f": "Wie viele Ecken hat ein Würfel?", "a": ["6", "12", "8"], "r": 2},
+{"f": "Was ist 1 plus 1 mal 0?", "a": ["0", "1", "2"], "r": 1}]}
