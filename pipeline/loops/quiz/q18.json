@@ -1,0 +1,11 @@
+{"hue":0.12,"q":[
+{"f": "Wie viele Beine hat eine Ziege?", "a": ["2", "6", "4"], "r": 2},
+{"f": "Was ist 5 plus 8?", "a": ["13", "12", "14"], "r": 0},
+{"f": "Wie viele Tage hat der Monat Dezember?", "a": ["30", "31", "29"], "r": 1},
+{"f": "Was ist 12 mal 5?", "a": ["50", "65", "60"], "r": 2},
+{"f": "Was ist die Hauptstadt von Litauen?", "a": ["Vilnius", "Kaunas", "Klaipėda"], "r": 0},
+{"f": "Wie viele Stunden haben sechs Tage?", "a": ["124", "144", "160"], "r": 1},
+{"f": "Für welches Element steht das Zeichen Al?", "a": ["Argon", "Arsen", "Aluminium"], "r": 2},
+{"f": "Was ist die Hauptstadt von Lettland?", "a": ["Liepāja", "Riga", "Daugavpils"], "r": 1},
+{"f": "Wie viele Flächen hat eine quadratische Pyramide?", "a": ["5", "4", "6"], "r": 0},
+{"f": "Was ist 3 plus 3 geteilt durch 3?", "a": ["2", "3", "4"], "r": 2}]}
