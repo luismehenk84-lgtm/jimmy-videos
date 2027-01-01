@@ -1,0 +1,11 @@
+{"hue":0.37,"q":[
+{"f": "Wie viele Beine hat eine Ente?", "a": ["4", "2", "6"], "r": 1},
+{"f": "Was ist 8 plus 7?", "a": ["15", "14", "16"], "r": 0},
+{"f": "Wie viele Tage haben zwei Wochen?", "a": ["12", "16", "14"], "r": 2},
+{"f": "Was ist 11 mal 6?", "a": ["56", "66", "76"], "r": 1},
+{"f": "Was ist die Hauptstadt von Kenia?", "a": ["Nairobi", "Mombasa", "Kisumu"], "r": 0},
+{"f": "Wie viele Minuten haben sieben Stunden?", "a": ["360", "480", "420"], "r": 2},
+{"f": "Für welches Element steht das Zeichen Pb?", "a": ["Platin", "Blei", "Phosphor"], "r": 1},
+{"f": "Was ist die Hauptstadt von Neuseeland?", "a": ["Auckland", "Christchurch", "Wellington"], "r": 2},
+{"f": "Wie viele Kanten hat ein Tetraeder?", "a": ["6", "4", "8"], "r": 0},
+{"f": "Was ist 5 plus 5 mal 0?", "a": ["0", "5", "10"], "r": 1}]}
