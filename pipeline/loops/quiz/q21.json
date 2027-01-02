@@ -1,0 +1,11 @@
+{"hue":0.81,"q":[
+{"f": "Wie viele Beine hat ein Käfer?", "a": ["4", "8", "6"], "r": 2},
+{"f": "Was ist 6 plus 8?", "a": ["14", "13", "15"], "r": 0},
+{"f": "Wie viele Tage haben drei Wochen?", "a": ["18", "21", "24"], "r": 1},
+{"f": "Was ist 13 mal 3?", "a": ["36", "42", "39"], "r": 2},
+{"f": "Was ist die Hauptstadt von Peru?", "a": ["Lima", "Cusco", "Arequipa"], "r": 0},
+{"f": "Wie viele Sekunden haben zwei Minuten?", "a": ["100", "120", "200"], "r": 1},
+{"f": "Für welches Element steht das Zeichen Sn?", "a": ["Silber", "Schwefel", "Zinn"], "r": 2},
+{"f": "Was ist die Hauptstadt von Marokko?", "a": ["Rabat", "Casablanca", "Marrakesch"], "r": 0},
+{"f": "Wie viele Kanten hat ein Oktaeder?", "a": ["8", "12", "10"], "r": 1},
+{"f": "Was ist 6 minus 2 mal 3?", "a": ["12", "6", "0"], "r": 2}]}
