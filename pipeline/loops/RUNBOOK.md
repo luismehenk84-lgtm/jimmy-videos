@@ -97,4 +97,7 @@ Titel (tiktokData.title): erste Satzhälfte der Caption.
 - Land 21 – land21.mp4 (Seed 150, Sieger Irland, 33 s) – GEPOSTET 02.01.: TikTok Metricool 499090989 (10:00), IG 18069116621637040 (09:36)
 - Ring 21 – ring21.mp4 (Seed 236, 40 Aufpralle, 23 s) – GEPOSTET 02.01.: TikTok Metricool 499091014 (10:00), IG 18105458234455538 (09:36)
 - Quiz 21 – quiz21.mp4 (quiz/q21.json, 44 s) – GEPOSTET 02.01.: TikTok Metricool 499091045 (10:00), IG 18180268624414456 (09:36)
-→ Nächster Lauf: Land 22, Ring 22, Quiz 22 neu bauen. (Ring: wenn Video < 15 s, Seed +1,+2,… probieren.)
+- Land 22 – land22.mp4 (Seed 157, Sieger Sierra Leone, 29 s) – GEPOSTET 02.01.: TikTok Metricool 499750876 (18:00), IG 17944066887418285 (17:37)
+- Ring 22 – ring22.mp4 (Seed 247, 42 Aufpralle, 27 s) – GEPOSTET 02.01.: TikTok Metricool 499750917 (18:00), IG 17918525337668735 (17:37)
+- Quiz 22 – quiz22.mp4 (quiz/q22.json, 44 s) – GEPOSTET 02.01.: TikTok Metricool 499750953 (18:00), IG 18143766025643400 (17:37)
+→ Nächster Lauf: Land 23, Ring 23, Quiz 23 neu bauen. (Ring: wenn Video < 15 s, Seed +1,+2,… probieren.)
