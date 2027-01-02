@@ -1,0 +1,11 @@
+{"hue":0.27,"q":[
+{"f": "Wie viele Beine hat eine Ameise?", "a": ["8", "6", "4"], "r": 1},
+{"f": "Was ist 4 plus 9?", "a": ["13", "12", "14"], "r": 0},
+{"f": "Wie viele Tage haben vier Wochen?", "a": ["24", "30", "28"], "r": 2},
+{"f": "Was ist 14 mal 3?", "a": ["44", "42", "38"], "r": 1},
+{"f": "Was ist die Hauptstadt von Chile?", "a": ["Santiago", "Valparaíso", "Concepción"], "r": 0},
+{"f": "Wie viele Sekunden haben drei Minuten?", "a": ["150", "300", "180"], "r": 2},
+{"f": "Für welches Element steht das Zeichen Cl?", "a": ["Chlor", "Calcium", "Kohlenstoff"], "r": 0},
+{"f": "Was ist die Hauptstadt von Vietnam?", "a": ["Ho-Chi-Minh-Stadt", "Hanoi", "Da Nang"], "r": 1},
+{"f": "Wie viele Ecken hat ein Oktaeder?", "a": ["6", "8", "12"], "r": 0},
+{"f": "Was ist 9 minus 3 mal 3?", "a": ["18", "0", "6"], "r": 1}]}
